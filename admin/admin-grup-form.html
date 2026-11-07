@@ -1,0 +1,989 @@
+<!DOCTYPE html><html lang="tr" class="kit-ipucu-js" data-uye-govde="1" data-kabuk-kimlik="yazildi" data-zil-sayaci="sifir"><head><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="kabuk/kabuk-kimlik.css"><link rel="stylesheet" href="kabuk/zil-sayaci.css"><link rel="stylesheet" href="kabuk/baslik-zemin.css"><link rel="stylesheet" href="kabuk/kart-standart.css"><link rel="stylesheet" href="kabuk/baslik-revize.css"><link rel="stylesheet" href="kabuk/banner-standart.css"><link rel="stylesheet" href="kabuk/magaza-rozeti.css"><link rel="stylesheet" href="kabuk/altbilgi-marka.css"><link rel="stylesheet" href="kabuk/ust-serit-inert.css"><link rel="stylesheet" href="kabuk/gorus-ek.css"><link rel="stylesheet" href="kabuk/basari-bildirimi.css"><link rel="stylesheet" href="kabuk/cekmece-alt-menu.css"><link rel="stylesheet" href="f6/tarif-bildirim.css"><link rel="stylesheet" href="kabuk/menu-gruplari.css"><script src="f5/yonetim-izin.js" defer=""></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Yeni grup — Dada Gourmet Yönetim</title>
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="kanon/tokenlar.css">
+<link rel="stylesheet" href="kanon/markalar/gourmet.css">
+<link rel="stylesheet" href="kanon/bilesenler.css">
+<!-- ADMIN-KIT:CSS:BAS -->
+<link rel="stylesheet" href="vendor/flatpickr/4.6.13/flatpickr.min.css">
+<link rel="stylesheet" href="kanon/admin.css">
+<!-- ADMIN-KIT:CSS:SON -->
+<!-- GASTRO-EK:CSS:BAS -->
+<link rel="stylesheet" href="panel/gastro-ek.css">
+<link rel="stylesheet" href="panel/gastro-ek-a.css">
+<link rel="stylesheet" href="panel/gastro-ek-b.css">
+<link rel="stylesheet" href="panel/gastro-ek-c.css">
+<link rel="stylesheet" href="panel/gastro-ek-d.css">
+<!-- GASTRO-EK:CSS:SON -->
+
+<link rel="stylesheet" href="f5/yonetim-sayfa-form.css">
+
+<link rel="stylesheet" href="f5/yonetim-izin.css">
+<script src="f5/a4-liste.js" defer="" data-a4-surucu=""></script><script src="f5/form-hata-kurtarma.js"></script></head>
+<body class="yetkili is-auth" data-marka="gourmet" style="--kit-cubuk-h: 69px;" data-roles="kullanici yonetici"><aside class="panel-ray" aria-label="Marka rayı">
+  <a class="panel-ray-ikon" href="#" data-eko="fit" aria-label="DadaFit" data-ipucu="Panele geç · DadaFit" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaFit"><i class="fa-solid fa-dumbbell"></i></a>
+  <a class="panel-ray-ikon" href="#" data-eko="gastro" aria-label="DadaGastro" data-ipucu="Panele geç · DadaGastro" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaGastro"><i class="fa-solid fa-utensils"></i></a>
+  <a class="panel-ray-ikon" href="#" data-eko="diet" aria-label="DadaDiet" data-ipucu="Panele geç · DadaDiet" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaDiet"><i class="fa-solid fa-heart-pulse"></i></a>
+  <a class="panel-ray-ikon aktif" href="#" data-eko="gourmet" aria-label="DadaGourmet" data-ipucu="Panele geç · DadaGourmet" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaGourmet"><i class="fa-solid fa-map-location-dot"></i></a>
+  <div class="panel-ray-alt">
+<!-- ADMIN-KIT:IMZA:BAS -->
+    <a class="panel-ray-imza" href="https://gaviaworks.com" target="_blank" rel="noopener" aria-label="Gaviaworks — gaviaworks.com" data-ipucu="Yeni sekmede aç · Gaviaworks" data-ipucu-eylem="Yeni sekmede aç" data-ipucu-nesne="Gaviaworks">
+      <span class="yalniz-okuyucu">Gaviaworks</span>
+    </a>
+<!-- ADMIN-KIT:IMZA:SON -->
+  </div>
+</aside><nav class="panel-menu" id="panelMenu" aria-label="Modüller">
+<!-- ADMIN-KIT:KABUK:BAS -->
+  <div class="panel-menu-bas">
+    <a class="panel-marka" href="admin-genel-bakis.html" aria-label="DadaGourmet yönetim paneli">
+      <span class="yalniz-okuyucu">DadaGourmet · Yönetim paneli</span>
+    </a>
+  </div>
+  <button type="button" class="panel-katla" aria-pressed="false" aria-label="Menüyü daralt" data-ipucu-eylem="Daralt" data-ipucu-nesne="Menü" data-ipucu="Daralt · Menü"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+<!-- ADMIN-KIT:KABUK:SON -->
+  <div class="panel-menu-govde">
+
+    <div class="panel-menu-bolum">01 Genel</div>
+    <a class="panel-menu-link" href="admin-genel-bakis.html" data-ipucu="Git · Genel Bakış" data-ipucu-eylem="Git" data-ipucu-nesne="Genel Bakış"><i class="fa-solid fa-gauge-high"></i>Genel Bakış</a>
+    <a class="panel-menu-link" href="admin-sayfalar.html" data-ipucu="Git · Sayfalar &amp; SEO" data-ipucu-eylem="Git" data-ipucu-nesne="Sayfalar &amp; SEO"><i class="fa-solid fa-file-lines"></i>Sayfalar &amp; SEO</a>
+    <a class="panel-menu-link" href="admin-taksonomi.html" data-ipucu="Git · Taksonomi" data-ipucu-eylem="Git" data-ipucu-nesne="Taksonomi"><i class="fa-solid fa-tags"></i>Taksonomi</a>
+    <a class="panel-menu-link" href="admin-arama-yonetimi.html" data-ipucu="Git · Arama Yönetimi" data-ipucu-eylem="Git" data-ipucu-nesne="Arama Yönetimi"><i class="fa-solid fa-magnifying-glass"></i>Arama Yönetimi</a>
+
+    <div class="panel-menu-bolum">Marka modülleri</div>
+    <a class="panel-menu-link" href="admin-tarifler.html" data-ipucu="Git · Tarifler" data-ipucu-eylem="Git" data-ipucu-nesne="Tarifler"><i class="fa-solid fa-utensils"></i>Tarifler</a>
+    <a class="panel-menu-link" href="admin-puf-noktalari.html" data-ipucu="Git · Püf Noktaları" data-ipucu-eylem="Git" data-ipucu-nesne="Püf Noktaları"><i class="fa-solid fa-lightbulb"></i>Püf Noktaları</a>
+    <div class="menu-grup" data-menu-grup="mutfak-sirlari">
+      <button type="button" class="menu-grup-bas" id="menu-grup-mutfak-sirlari" aria-expanded="true"><i class="fa-solid fa-kitchen-set" aria-hidden="true"></i><span class="menu-grup-ad">Mutfak Sırları</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-mutfak-sirlari" data-baslik="Mutfak Sırları">
+        <a class="panel-menu-link" href="admin-mutfaga-giris.html" data-ipucu="Git · Mutfağa Giriş" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfağa Giriş"><i class="fa-solid fa-graduation-cap"></i>Mutfağa Giriş</a>
+        <a class="panel-menu-link" href="admin-ansiklopedi.html" data-ipucu="Git · Mutfak Ansiklopedisi" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfak Ansiklopedisi"><i class="fa-solid fa-seedling"></i>Mutfak Ansiklopedisi</a>
+        <a class="panel-menu-link" href="admin-sozluk.html" data-ipucu="Git · Mutfak Sözlüğü" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfak Sözlüğü"><i class="fa-solid fa-book-open"></i>Mutfak Sözlüğü</a>
+        <a class="panel-menu-link" href="admin-olcu-birimleri.html" data-ipucu="Git · Ölçü Birimleri" data-ipucu-eylem="Git" data-ipucu-nesne="Ölçü Birimleri"><i class="fa-solid fa-ruler-combined"></i>Ölçü Birimleri</a>
+        <a class="panel-menu-link" href="admin-sofra-duzeni.html" data-ipucu="Git · Sofra Düzeni" data-ipucu-eylem="Git" data-ipucu-nesne="Sofra Düzeni"><i class="fa-solid fa-champagne-glasses"></i>Sofra Düzeni</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-video.html" data-ipucu="Git · Gastro TV" data-ipucu-eylem="Git" data-ipucu-nesne="Gastro TV"><i class="fa-solid fa-clapperboard"></i>Gastro TV</a>
+    <a class="panel-menu-link" href="admin-yemek-modu.html" data-ipucu="Git · Ne Pişirsem?" data-ipucu-eylem="Git" data-ipucu-nesne="Ne Pişirsem?"><i class="fa-solid fa-wand-magic-sparkles"></i>Ne Pişirsem?</a>
+
+    <div class="panel-menu-bolum">02 Operasyon</div>
+    <a class="panel-menu-link aktif" aria-current="page" href="admin-yetkisiz.html" data-ipucu="Git · Üyeler" data-ipucu-eylem="Git" data-ipucu-nesne="Üyeler"><i class="fa-solid fa-users"></i>Üyeler</a>
+    <div class="menu-grup" data-menu-grup="satis-odemeler">
+      <button type="button" class="menu-grup-bas" id="menu-grup-satis-odemeler" aria-expanded="true"><i class="fa-solid fa-cash-register" aria-hidden="true"></i><span class="menu-grup-ad">Satış &amp; Ödemeler</span><span class="menu-grup-toplam">1</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-satis-odemeler" data-baslik="Satış &amp; Ödemeler">
+        <a class="panel-menu-link" href="admin-paket-alimlari.html" data-ipucu="Git · Paket Alımları" data-ipucu-eylem="Git" data-ipucu-nesne="Paket Alımları"><i class="fa-solid fa-credit-card"></i>Paket Alımları</a>
+        <a class="panel-menu-link" href="admin-sef-abonelikleri.html" data-ipucu="Git · Şef Abonelikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Şef Abonelikleri"><i class="fa-solid fa-hand-holding-dollar"></i>Şef Abonelikleri</a>
+        <a class="panel-menu-link" href="admin-odemeler.html" data-ipucu="Git · Ödemeler" data-ipucu-eylem="Git" data-ipucu-nesne="Ödemeler"><i class="fa-solid fa-money-bill-wave"></i>Ödemeler</a>
+        <a class="panel-menu-link" href="admin-faturalar.html" data-ipucu="Git · Faturalar" data-ipucu-eylem="Git" data-ipucu-nesne="Faturalar"><i class="fa-solid fa-file-invoice"></i>Faturalar<span class="sayac">1</span></a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="destek">
+      <button type="button" class="menu-grup-bas" id="menu-grup-destek" aria-expanded="true"><i class="fa-solid fa-headset" aria-hidden="true"></i><span class="menu-grup-ad">Destek</span><span class="menu-grup-toplam">8</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-destek" data-baslik="Destek">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Destek Talepleri" data-ipucu-eylem="Git" data-ipucu-nesne="Destek Talepleri"><i class="fa-solid fa-life-ring"></i>Destek Talepleri<span class="sayac">8</span></a>
+        <a class="panel-menu-link" href="admin-geri-bildirimler.html" data-ipucu="Git · Geri Bildirimler" data-ipucu-eylem="Git" data-ipucu-nesne="Geri Bildirimler"><i class="fa-solid fa-comment-dots"></i>Geri Bildirimler<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-reklam-teklifleri.html" data-ipucu="Git · Reklam Teklifleri" data-ipucu-eylem="Git" data-ipucu-nesne="Reklam Teklifleri"><i class="fa-solid fa-bullhorn"></i>Reklam Teklifleri<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-sss.html" data-ipucu="Git · Sıkça Sorulan Sorular" data-ipucu-eylem="Git" data-ipucu-nesne="Sıkça Sorulan Sorular"><i class="fa-solid fa-circle-question"></i>Sıkça Sorulan Sorular</a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="icerik-denetimi">
+      <button type="button" class="menu-grup-bas" id="menu-grup-icerik-denetimi" aria-expanded="false"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><span class="menu-grup-ad">İçerik Denetimi</span><span class="menu-grup-toplam" hidden="">0</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-icerik-denetimi" data-baslik="İçerik Denetimi" hidden="">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · İçerik Onayları" data-ipucu-eylem="Git" data-ipucu-nesne="İçerik Onayları"><i class="fa-solid fa-circle-check"></i>İçerik Onayları<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-moderasyon.html" data-ipucu="Git · Moderasyon" data-ipucu-eylem="Git" data-ipucu-nesne="Moderasyon"><i class="fa-solid fa-shield-halved"></i>Moderasyon<span class="sayac" hidden="">0</span></a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-ceviri-eksikleri.html" data-ipucu="Git · Çeviri Eksikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Çeviri Eksikleri"><i class="fa-solid fa-language"></i>Çeviri Eksikleri</a>
+    <a class="panel-menu-link" href="admin-rozetler.html" data-ipucu="Git · Rozetler &amp; Kademeler" data-ipucu-eylem="Git" data-ipucu-nesne="Rozetler &amp; Kademeler"><i class="fa-solid fa-medal"></i>Rozetler &amp; Kademeler</a>
+    <div class="menu-grup" data-menu-grup="mobil-uygulama">
+      <button type="button" class="menu-grup-bas" id="menu-grup-mobil-uygulama" aria-expanded="true"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><span class="menu-grup-ad">Mobil Uygulama</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-mobil-uygulama" data-baslik="Mobil Uygulama">
+        <a class="panel-menu-link" href="admin-mobil-ayarlar.html" data-ipucu="Git · Mobil Ayarlar" data-ipucu-eylem="Git" data-ipucu-nesne="Mobil Ayarlar"><i class="fa-solid fa-mobile-screen"></i>Mobil Ayarlar</a>
+        <a class="panel-menu-link" href="admin-ai-isleri.html" data-ipucu="Git · Yapay Zekâ" data-ipucu-eylem="Git" data-ipucu-nesne="Yapay Zekâ"><i class="fa-solid fa-wand-magic-sparkles"></i>Yapay Zekâ</a>
+        <a class="panel-menu-link" href="admin-saklama-sureleri.html" data-ipucu="Git · Saklama Süreleri" data-ipucu-eylem="Git" data-ipucu-nesne="Saklama Süreleri"><i class="fa-solid fa-snowflake"></i>Saklama Süreleri</a>
+        <a class="panel-menu-link" href="admin-barkod-urunleri.html" data-ipucu="Git · Barkod Kataloğu" data-ipucu-eylem="Git" data-ipucu-nesne="Barkod Kataloğu"><i class="fa-solid fa-barcode"></i>Barkod Kataloğu</a>
+        <a class="panel-menu-link" href="admin-dolabim-istatistik.html" data-ipucu="Git · Dolabım İstatistikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Dolabım İstatistikleri"><i class="fa-solid fa-chart-pie"></i>Dolabım İstatistikleri</a>
+        <a class="panel-menu-link" href="admin-acilis-vitrini.html" data-ipucu="Git · Açılış Vitrini" data-ipucu-eylem="Git" data-ipucu-nesne="Açılış Vitrini"><i class="fa-solid fa-images"></i>Açılış Vitrini</a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="kids">
+      <button type="button" class="menu-grup-bas" id="menu-grup-kids" aria-expanded="false"><i class="fa-solid fa-baby-carriage" aria-hidden="true"></i><span class="menu-grup-ad">Dada Gourmet Kids</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-kids" data-baslik="Dada Gourmet Kids" hidden="">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Tarifleri" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Tarifleri"><i class="fa-solid fa-baby"></i>Kids Tarifleri</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Bebek Dolabı Riskli Liste" data-ipucu-eylem="Git" data-ipucu-nesne="Bebek Dolabı Riskli Liste"><i class="fa-solid fa-triangle-exclamation"></i>Bebek Dolabı Riskli Liste</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Malzeme Sözlüğü" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Malzeme Sözlüğü"><i class="fa-solid fa-tags"></i>Kids Malzeme Sözlüğü</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Dönemler" data-ipucu-eylem="Git" data-ipucu-nesne="Dönemler"><i class="fa-solid fa-seedling"></i>Dönemler</a>
+        <a class="panel-menu-link" href="admin-kids__besinler.html" data-ipucu="Git · Besinler" data-ipucu-eylem="Git" data-ipucu-nesne="Besinler"><i class="fa-solid fa-carrot"></i>Besinler</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Güvenli Kesim" data-ipucu-eylem="Git" data-ipucu-nesne="Güvenli Kesim"><i class="fa-solid fa-utensils"></i>Güvenli Kesim</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Mevsim Takvimi" data-ipucu-eylem="Git" data-ipucu-nesne="Mevsim Takvimi"><i class="fa-solid fa-calendar-days"></i>Mevsim Takvimi</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Rehber Yazıları" data-ipucu-eylem="Git" data-ipucu-nesne="Rehber Yazıları"><i class="fa-solid fa-book-open"></i>Rehber Yazıları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Uzmanlar ve İncelemeler" data-ipucu-eylem="Git" data-ipucu-nesne="Uzmanlar ve İncelemeler"><i class="fa-solid fa-user-doctor"></i>Uzmanlar ve İncelemeler</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Vitrini" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Vitrini"><i class="fa-solid fa-star"></i>Kids Vitrini</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Araç Verileri" data-ipucu-eylem="Git" data-ipucu-nesne="Araç Verileri"><i class="fa-solid fa-calculator"></i>Araç Verileri</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-log.html" data-ipucu="Git · Log Kayıtları" data-ipucu-eylem="Git" data-ipucu-nesne="Log Kayıtları"><i class="fa-solid fa-list-check"></i>Log Kayıtları</a>
+    <div class="menu-grup" data-menu-grup="health">
+      <button type="button" class="menu-grup-bas" id="menu-grup-health" aria-expanded="false"><i class="fa-solid fa-staff-snake" aria-hidden="true"></i><span class="menu-grup-ad">Dada Health</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-health" data-baslik="Dada Health" hidden="">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Modlar" data-ipucu-eylem="Git" data-ipucu-nesne="Modlar"><i class="fa-solid fa-heart-pulse"></i>Modlar</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Bilgilendirme Yazıları" data-ipucu-eylem="Git" data-ipucu-nesne="Bilgilendirme Yazıları"><i class="fa-solid fa-book-medical"></i>Bilgilendirme Yazıları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Health SSS" data-ipucu-eylem="Git" data-ipucu-nesne="Health SSS"><i class="fa-solid fa-circle-question"></i>Health SSS</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · İkame Kartları" data-ipucu-eylem="Git" data-ipucu-nesne="İkame Kartları"><i class="fa-solid fa-right-left"></i>İkame Kartları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kurumlar" data-ipucu-eylem="Git" data-ipucu-nesne="Kurumlar"><i class="fa-solid fa-building-columns"></i>Kurumlar</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Tarif İstisnaları" data-ipucu-eylem="Git" data-ipucu-nesne="Tarif İstisnaları"><i class="fa-solid fa-list-check"></i>Tarif İstisnaları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Malzeme Kuyruğu" data-ipucu-eylem="Git" data-ipucu-nesne="Malzeme Kuyruğu"><i class="fa-solid fa-carrot"></i>Malzeme Kuyruğu</a>
+      </div>
+    </div>
+
+    <div class="panel-menu-bolum">03 Yapılandırma</div>
+    <a class="panel-menu-link" href="admin-menu.html" data-ipucu="Git · Menü &amp; Navigasyon" data-ipucu-eylem="Git" data-ipucu-nesne="Menü &amp; Navigasyon"><i class="fa-solid fa-bars"></i>Menü &amp; Navigasyon</a>
+    <a class="panel-menu-link" href="admin-yasal.html" data-ipucu="Git · Yasal Metinler" data-ipucu-eylem="Git" data-ipucu-nesne="Yasal Metinler"><i class="fa-solid fa-scale-balanced"></i>Yasal Metinler</a>
+    <div class="menu-grup" data-menu-grup="satis-ayarlari">
+      <button type="button" class="menu-grup-bas" id="menu-grup-satis-ayarlari" aria-expanded="false"><i class="fa-solid fa-store" aria-hidden="true"></i><span class="menu-grup-ad">Satış Ayarları</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-satis-ayarlari" data-baslik="Satış Ayarları" hidden="">
+        <a class="panel-menu-link" href="admin-paketler.html" data-ipucu="Git · Paketler &amp; Özellikler" data-ipucu-eylem="Git" data-ipucu-nesne="Paketler &amp; Özellikler"><i class="fa-solid fa-layer-group"></i>Paketler &amp; Özellikler</a>
+        <a class="panel-menu-link" href="admin-kuponlar.html" data-ipucu="Git · Kuponlar" data-ipucu-eylem="Git" data-ipucu-nesne="Kuponlar"><i class="fa-solid fa-ticket"></i>Kuponlar</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-reklam.html" data-ipucu="Git · Reklam &amp; Sponsorluk" data-ipucu-eylem="Git" data-ipucu-nesne="Reklam &amp; Sponsorluk"><i class="fa-solid fa-bullhorn"></i>Reklam &amp; Sponsorluk</a>
+    <a class="panel-menu-link" href="admin-raporlar.html" data-ipucu="Git · Raporlar" data-ipucu-eylem="Git" data-ipucu-nesne="Raporlar"><i class="fa-solid fa-chart-line"></i>Raporlar</a>
+    <a class="panel-menu-link" href="admin-ayarlar.html" data-ipucu="Git · Ayarlar" data-ipucu-eylem="Git" data-ipucu-nesne="Ayarlar"><i class="fa-solid fa-sliders"></i>Ayarlar</a>
+    <div class="menu-grup" data-menu-grup="sistem">
+      <button type="button" class="menu-grup-bas" id="menu-grup-sistem" aria-expanded="true"><i class="fa-solid fa-server" aria-hidden="true"></i><span class="menu-grup-ad">Sistem</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-sistem" data-baslik="Sistem">
+        <a class="panel-menu-link" href="admin-entegrasyonlar.html" data-ipucu="Git · Entegrasyonlar" data-ipucu-eylem="Git" data-ipucu-nesne="Entegrasyonlar"><i class="fa-solid fa-plug"></i>Entegrasyonlar</a>
+        <a class="panel-menu-link" href="admin-gorevler.html" data-ipucu="Git · Görevler &amp; Zamanlanmış İşlemler" data-ipucu-eylem="Git" data-ipucu-nesne="Görevler &amp; Zamanlanmış İşlemler"><i class="fa-solid fa-clock"></i>Görevler &amp; Zamanlanmış İşlemler</a>
+        <a class="panel-menu-link" href="admin-sistem-durumu.html" data-ipucu="Git · Sistem Durumu" data-ipucu-eylem="Git" data-ipucu-nesne="Sistem Durumu"><i class="fa-solid fa-heart-pulse"></i>Sistem Durumu</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="panel-menu-alt">
+    <a class="panel-menu-link" href="#" data-ipucu="Gör · Site" data-ipucu-eylem="Gör" data-ipucu-nesne="Site"><i class="fa-solid fa-arrow-up-right-from-square"></i>Siteyi gör</a>
+  </div>
+</nav><script data-menu-konum="">(function () {
+  'use strict';
+
+  var KONUM = 'dm-panel-menu-konum';
+  var GRUPLAR = 'dm-panel-menu-gruplar';
+  var govde = document.querySelector('.panel-menu-govde');
+  if (!govde) return;
+  var kok = document.body;
+  var cekmece = window.matchMedia('(max-width:1100px)');   // kanon §75i; `menu-gruplari.js` ile aynı
+
+  function oku(anahtar) {
+    try { return JSON.parse(sessionStorage.getItem(anahtar) || 'null'); } catch (e) { return null; }
+  }
+  function kip() {
+    if (cekmece.matches) return 'cekmece';
+    return kok.classList.contains('panel-katli') ? 'dar' : 'genis';
+  }
+
+  // 1 · dar kip
+  try { if (localStorage.getItem('dm-admin-menu-katli') === '1') kok.classList.add('panel-katli'); } catch (e) { /* özel pencere */ }
+
+  // 2 · gruplar
+  var gruplar = oku(GRUPLAR);
+  if (gruplar && typeof gruplar === 'object') {
+    govde.querySelectorAll('.menu-grup').forEach(function (grup) {
+      var acik = gruplar[grup.getAttribute('data-menu-grup')];
+      if (typeof acik !== 'boolean' || grup.hasAttribute('data-aktif')) return;
+      var bas = grup.querySelector(':scope > .menu-grup-bas');
+      var g = grup.querySelector(':scope > .menu-grup-govde');
+      if (!bas || !g) return;
+      bas.setAttribute('aria-expanded', String(acik));
+      g.hidden = !acik;
+    });
+  }
+
+  // 3 · konum
+  var konum = oku(KONUM);
+  if (konum && konum.kip === kip() && typeof konum.y === 'number') govde.scrollTop = konum.y;
+  var aktif = govde.querySelector('a.panel-menu-link.aktif');
+  if (aktif && !aktif.getClientRects().length) {
+    var grup = aktif.closest('.menu-grup');
+    aktif = grup ? grup.querySelector(':scope > .menu-grup-bas') : null;
+  }
+  if (aktif) {
+    var k = govde.getBoundingClientRect();
+    var r = aktif.getBoundingClientRect();
+    if (r.top < k.top) govde.scrollTop -= k.top - r.top;
+    else if (r.bottom > k.bottom) govde.scrollTop += Math.min(r.bottom - k.bottom, r.top - k.top);
+  }
+
+  // 4 · çıkarken
+  window.addEventListener('pagehide', function () {
+    try { sessionStorage.setItem(KONUM, JSON.stringify({ kip: kip(), y: govde.scrollTop })); } catch (e) { /* depo kapalı */ }
+  });
+})();</script><header class="panel-ust">
+  <!-- 🔴 Menünün dar ekrandaki TEK kapısı. ≤1100px'te görünür, geniş
+       ekranda basılmaz (menü zaten orada). -->
+  <button class="panel-ust-dugme panel-ac" type="button" aria-expanded="false" aria-controls="panelMenu" aria-label="Modül menüsünü aç" data-ipucu-eylem="Aç" data-ipucu-nesne="Modül menüsü" data-ipucu="Aç · Modül menüsü">
+    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+  </button>
+  <div class="panel-arama">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input type="search" class="panel-arama-girdi" placeholder="Ekran, kayıt ya da kişi ara" role="combobox" autocomplete="off" aria-label="Yönetimde ara" aria-expanded="false" aria-controls="ustAramaAcilir">
+    <div class="acilir-yuzey" id="ustAramaAcilir" role="listbox" aria-label="Arama sonuçları" hidden="">
+      <div class="acilir-bas">Sonuçlar</div>
+      <a class="acilir-kalem" href="admin-yetkisiz.html" role="option"><i class="fa-solid fa-users"></i>Üyeler<span class="yan">Modül</span></a>
+      <a class="acilir-kalem" href="admin-odemeler.html" role="option"><i class="fa-solid fa-credit-card"></i>Ödemeler<span class="yan">Modül</span></a>
+    </div>
+  </div>
+  <div class="panel-ust-sag">
+    <a class="panel-ust-dugme" href="#" aria-label="Yardım" data-ipucu-eylem="Aç" data-ipucu-nesne="Yardım" data-ipucu="Aç · Yardım"><i class="fa-solid fa-circle-question"></i></a>
+    <div class="acilir-kap">
+      <button class="panel-ust-ben" type="button" aria-expanded="false" aria-controls="hesapAcilir">
+        <span class="kisi-avatar" aria-hidden="true">ÖÜ</span>
+        <span><span class="ad">Yönetim Hesabı</span><span class="rol">Yönetici</span></span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </button>
+      <!-- 🔴 BU YÜZEY EKSİKTİ. Düğme `aria-controls="hesapAcilir"` bildiriyordu
+           ama öyle bir eleman yoktu: ekran okuyucuya var olmayan bir açılır
+           vaat ediliyordu. Davranış sınaması yakaladı. -->
+      <div class="acilir-yuzey saga" id="hesapAcilir" role="menu" aria-label="Hesap" hidden="">
+        <div class="acilir-bas">Yönetim Hesabı</div>
+        <a class="acilir-kalem" href="#" role="menuitem"><i class="fa-solid fa-user"></i>Profilim</a>
+        
+        <a class="acilir-kalem" href="#" role="menuitem"><i class="fa-solid fa-right-from-bracket"></i>Çıkış yap</a>
+      </div>
+    </div>
+  </div>
+</header><main class="panel-govde">
+    <div class="panel-sayfa">
+            
+      <a class="geri-bag" href="admin-yetkisiz.html">
+      <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Panel kullanıcıları</a>
+
+    <div class="panel-bas">
+      <div>
+        <h1 id="gfBaslik">Yeni grup</h1>
+                <p>Grubun adı, hangi modüllerde neler yapabileceği ve hangi kişisel verileri açık göreceği. Grubu kişilere üye detayındaki Panel erişimi seçicisi verir.</p>
+              </div>
+      <div class="eylem-satiri">
+        
+      <div class="eylem-tasma" hidden=""><button type="button" class="ikon-dugme" aria-haspopup="true" aria-expanded="false" aria-controls="tasma-gfForm" aria-label="Diğer eylemler" data-ipucu-eylem="Aç" data-ipucu-nesne="Diğer eylemler" data-ipucu="Aç · Diğer eylemler"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i></button><div class="eylem-tasma-yuzey" id="tasma-gfForm" hidden=""></div></div></div>
+    </div>
+
+    
+        
+
+    <form novalidate="" method="POST" data-form-standart="" id="gfForm" action="#" data-bildirim="">
+      <input type="hidden" name="_token" value="" autocomplete="off">
+            <div class="form-duzen">
+
+        <!-- ================= ANA KART ================= -->
+        <div class="kart panel">
+                    <div class="form-bolum">
+            <ol class="adim-serit" role="tablist" aria-label="Grup bölümleri" data-form-serit="">
+                                          <li role="tab" id="gfS-genel" aria-controls="gfP-genel" aria-selected="true" tabindex="0" class="aktif">Genel</li>
+                                          <li role="tab" id="gfS-izinler" aria-controls="gfP-izinler" aria-selected="false" tabindex="-1">İzinler</li>
+                                          <li role="tab" id="gfS-hassas" aria-controls="gfP-hassas" aria-selected="false" tabindex="-1">Hassas veriler</li>
+                                          <li role="tab" id="gfS-uyeler" aria-controls="gfP-uyeler" aria-selected="false" tabindex="-1">Üyeler</li>
+                          </ol>
+          </div>
+          <!-- ═════════ GENEL ═════════ -->
+          <div data-form-panel="genel" id="gfP-genel" role="tabpanel" aria-labelledby="gfS-genel">
+            <div class="form-bolum">
+              <h3 class="form-bolum-bas"><i class="fa-solid fa-id-card" aria-hidden="true"></i> Grup</h3>
+              <div>
+                <div class="alan">
+                  <label for="gfAd" class="alan-etiket">Grup adı <span class="zorunlu">*</span><span class="alan-sayac" data-say-for="gfAd">0 / 60</span></label>
+                  <input class="alan-girdi" id="gfAd" name="ad" type="text" required="" maxlength="60" placeholder="Örn. İçerik editörü" value="">
+                  <div class="alan-yardim"><span>Panel erişimi seçicisinde ve panel kullanıcıları listesinde bu adla görünür.</span></div>
+                                  </div>
+                <div class="alan">
+                  <label for="gfAciklama" class="alan-etiket">Açıklama<span class="alan-sayac" data-say-for="gfAciklama">0 / 160</span></label>
+                  <textarea class="alan-metin" id="gfAciklama" name="aciklama" maxlength="160" placeholder="Örn. İçerik modülleri ve yorum moderasyonu."></textarea>
+                  <div class="alan-yardim"><span>Gruplar listesinde grubun adının altında görünür.</span></div>
+                                  </div>
+                                <p class="bilgi-notu"><i class="fa-solid fa-user-shield" aria-hidden="true"></i> Grupları ve panel erişimini yalnız Yönetici grubu yönetir.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═════════ İZİNLER ═════════
+               Satır = modül (menünün dört bölümüyle öbekli), sütun = Görüntüle · Ekle · Düzenle · Sil · Özel.
+               Modülde olmayan eylem "—". Kutu adı `izinler[]`; sunucu kümeyi `IzinKatalogu::normalize` ile
+               süzer. "Tümü" kutularının adı yok, gönderilmez. Başlıklar `data-kolon-varsayilan="acik"`:
+               kitin sütun disiplini (4'ten fazla veri sütununu gizler) bu tabloda sütun gizlemez. -->
+          <div data-form-panel="izinler" id="gfP-izinler" role="tabpanel" aria-labelledby="gfS-izinler" hidden="">
+            <div class="form-bolum">
+              <h3 class="form-bolum-bas"><i class="fa-solid fa-table-cells" aria-hidden="true"></i> Modül izinleri</h3>
+              <div>
+                                <div class="alan-yardim"><span>Ekleme, düzenleme, silme ya da özel bir izin seçilince o modülde görüntüleme de açılır; görüntüleme kapatılınca modülün bütün izinleri kapanır.</span></div>
+                                                <div class="tablo-kap gomulu" data-izin-kap="">
+                  <table class="tablo panel" id="gfMatris" data-izin-matris="" data-kolon-disiplin="1">
+                    <caption class="yalniz-okuyucu">Modül izinleri</caption>
+                    <thead><tr>
+                      <th scope="col" data-kolon-varsayilan="acik" data-kolon="0">Modül</th>
+                                            <th scope="col" data-kolon-varsayilan="acik" data-izin-sutun="goruntule" data-kolon="1"><label><input type="checkbox" data-izin-tumu="sutun" data-izin-eylem="goruntule" aria-label="Görüntüle: bütün modüller"> Görüntüle</label></th>
+                                            <th scope="col" data-kolon-varsayilan="acik" data-izin-sutun="ekle" data-kolon="2"><label><input type="checkbox" data-izin-tumu="sutun" data-izin-eylem="ekle" aria-label="Ekle: bütün modüller"> Ekle</label></th>
+                                            <th scope="col" data-kolon-varsayilan="acik" data-izin-sutun="duzenle" data-kolon="3"><label><input type="checkbox" data-izin-tumu="sutun" data-izin-eylem="duzenle" aria-label="Düzenle: bütün modüller"> Düzenle</label></th>
+                                            <th scope="col" data-kolon-varsayilan="acik" data-izin-sutun="sil" data-kolon="4"><label><input type="checkbox" data-izin-tumu="sutun" data-izin-eylem="sil" aria-label="Sil: bütün modüller"> Sil</label></th>
+                                            <th scope="col" data-kolon-varsayilan="acik" data-izin-sutun="ozel" data-kolon="5">Özel</th>
+                    </tr></thead>
+                                        <tbody data-izin-bolum="genel">
+                      <tr data-izin-bolum-bas=""><td colspan="6" data-kolon="0"><label><input type="checkbox" data-izin-tumu="bolum" aria-label="01 Genel: bütün izinler"> <b>01 Genel</b></label></td></tr>
+                                            <tr data-izin-modul="genel_bakis">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Genel Bakış: bütün izinler"> <b>Genel Bakış</b></label><small>Her panel kullanıcısı görür</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><span data-ipucu="Her panel kullanıcısı görür" data-ipucu-eylem="Her panel kullanıcısı görür"><label><input type="checkbox" checked="" disabled="" aria-label="Genel Bakış: Görüntüle, her panel kullanıcısı görür"></label></span></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="genel_bakis.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sayfalar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Sayfalar ve SEO: bütün izinler"> <b>Sayfalar ve SEO</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sayfalar.goruntule" data-izin-eylem="goruntule" aria-label="Sayfalar ve SEO: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sayfalar.ekle" data-izin-eylem="ekle" aria-label="Sayfalar ve SEO: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sayfalar.duzenle" data-izin-eylem="duzenle" aria-label="Sayfalar ve SEO: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sayfalar.sil" data-izin-eylem="sil" aria-label="Sayfalar ve SEO: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sayfalar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="taksonomi">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Taksonomi: bütün izinler"> <b>Taksonomi</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="taksonomi.goruntule" data-izin-eylem="goruntule" aria-label="Taksonomi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="taksonomi.ekle" data-izin-eylem="ekle" aria-label="Taksonomi: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="taksonomi.duzenle" data-izin-eylem="duzenle" aria-label="Taksonomi: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="taksonomi.sil" data-izin-eylem="sil" aria-label="Taksonomi: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="taksonomi.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="medya">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Medya Kütüphanesi: bütün izinler"> <b>Medya Kütüphanesi</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="medya.goruntule" data-izin-eylem="goruntule" aria-label="Medya Kütüphanesi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="medya.ekle" data-izin-eylem="ekle" aria-label="Medya Kütüphanesi: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="medya.sil" data-izin-eylem="sil" aria-label="Medya Kütüphanesi: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="medya.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="arama_yonetimi">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Arama Yönetimi: bütün izinler"> <b>Arama Yönetimi</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="arama_yonetimi.goruntule" data-izin-eylem="goruntule" aria-label="Arama Yönetimi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="arama_yonetimi.duzenle" data-izin-eylem="duzenle" aria-label="Arama Yönetimi: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="arama_yonetimi.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="yonlendirmeler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Yönlendirmeler: bütün izinler"> <b>Yönlendirmeler</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="yonlendirmeler.goruntule" data-izin-eylem="goruntule" aria-label="Yönlendirmeler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="yonlendirmeler.ekle" data-izin-eylem="ekle" aria-label="Yönlendirmeler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="yonlendirmeler.duzenle" data-izin-eylem="duzenle" aria-label="Yönlendirmeler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="yonlendirmeler.sil" data-izin-eylem="sil" aria-label="Yönlendirmeler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="yonlendirmeler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                          </tbody>
+                                        <tbody data-izin-bolum="marka">
+                      <tr data-izin-bolum-bas=""><td colspan="6" data-kolon="0"><label><input type="checkbox" data-izin-tumu="bolum" aria-label="Marka modülleri: bütün izinler"> <b>Marka modülleri</b></label></td></tr>
+                                            <tr data-izin-modul="tarifler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Tarifler: bütün izinler"> <b>Tarifler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="tarifler.goruntule" data-izin-eylem="goruntule" aria-label="Tarifler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="tarifler.ekle" data-izin-eylem="ekle" aria-label="Tarifler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="tarifler.duzenle" data-izin-eylem="duzenle" aria-label="Tarifler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="tarifler.sil" data-izin-eylem="sil" aria-label="Tarifler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="tarifler.yayinla" data-izin-eylem="ozel"> Yayına al</label><label><input type="checkbox" name="izinler[]" value="tarifler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="puf_noktalari">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Püf Noktaları: bütün izinler"> <b>Püf Noktaları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="puf_noktalari.goruntule" data-izin-eylem="goruntule" aria-label="Püf Noktaları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="puf_noktalari.ekle" data-izin-eylem="ekle" aria-label="Püf Noktaları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="puf_noktalari.duzenle" data-izin-eylem="duzenle" aria-label="Püf Noktaları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="puf_noktalari.sil" data-izin-eylem="sil" aria-label="Püf Noktaları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="puf_noktalari.yayinla" data-izin-eylem="ozel"> Yayına al</label><label><input type="checkbox" name="izinler[]" value="puf_noktalari.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="ansiklopedi">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Mutfak Ansiklopedisi: bütün izinler"> <b>Mutfak Ansiklopedisi</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="ansiklopedi.goruntule" data-izin-eylem="goruntule" aria-label="Mutfak Ansiklopedisi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="ansiklopedi.ekle" data-izin-eylem="ekle" aria-label="Mutfak Ansiklopedisi: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="ansiklopedi.duzenle" data-izin-eylem="duzenle" aria-label="Mutfak Ansiklopedisi: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="ansiklopedi.sil" data-izin-eylem="sil" aria-label="Mutfak Ansiklopedisi: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="ansiklopedi.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sozluk">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Mutfak Sözlüğü: bütün izinler"> <b>Mutfak Sözlüğü</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sozluk.goruntule" data-izin-eylem="goruntule" aria-label="Mutfak Sözlüğü: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sozluk.ekle" data-izin-eylem="ekle" aria-label="Mutfak Sözlüğü: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sozluk.duzenle" data-izin-eylem="duzenle" aria-label="Mutfak Sözlüğü: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sozluk.sil" data-izin-eylem="sil" aria-label="Mutfak Sözlüğü: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sozluk.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="mutfaga_giris">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Mutfağa Giriş: bütün izinler"> <b>Mutfağa Giriş</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="mutfaga_giris.goruntule" data-izin-eylem="goruntule" aria-label="Mutfağa Giriş: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="mutfaga_giris.ekle" data-izin-eylem="ekle" aria-label="Mutfağa Giriş: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="mutfaga_giris.duzenle" data-izin-eylem="duzenle" aria-label="Mutfağa Giriş: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="mutfaga_giris.sil" data-izin-eylem="sil" aria-label="Mutfağa Giriş: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="mutfaga_giris.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="video">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Gastro TV: bütün izinler"> <b>Gastro TV</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="video.goruntule" data-izin-eylem="goruntule" aria-label="Gastro TV: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="video.ekle" data-izin-eylem="ekle" aria-label="Gastro TV: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="video.duzenle" data-izin-eylem="duzenle" aria-label="Gastro TV: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="video.sil" data-izin-eylem="sil" aria-label="Gastro TV: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="video.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sofra_duzeni">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Sofra Düzeni: bütün izinler"> <b>Sofra Düzeni</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sofra_duzeni.goruntule" data-izin-eylem="goruntule" aria-label="Sofra Düzeni: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sofra_duzeni.ekle" data-izin-eylem="ekle" aria-label="Sofra Düzeni: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sofra_duzeni.duzenle" data-izin-eylem="duzenle" aria-label="Sofra Düzeni: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sofra_duzeni.sil" data-izin-eylem="sil" aria-label="Sofra Düzeni: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sofra_duzeni.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="olcu_birimleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Ölçü Birimleri: bütün izinler"> <b>Ölçü Birimleri</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="olcu_birimleri.goruntule" data-izin-eylem="goruntule" aria-label="Ölçü Birimleri: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="olcu_birimleri.ekle" data-izin-eylem="ekle" aria-label="Ölçü Birimleri: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="olcu_birimleri.duzenle" data-izin-eylem="duzenle" aria-label="Ölçü Birimleri: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="olcu_birimleri.sil" data-izin-eylem="sil" aria-label="Ölçü Birimleri: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="olcu_birimleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="yemek_modu">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Ne Pişirsem?: bütün izinler"> <b>Ne Pişirsem?</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="yemek_modu.goruntule" data-izin-eylem="goruntule" aria-label="Ne Pişirsem?: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="yemek_modu.ekle" data-izin-eylem="ekle" aria-label="Ne Pişirsem?: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="yemek_modu.duzenle" data-izin-eylem="duzenle" aria-label="Ne Pişirsem?: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="yemek_modu.sil" data-izin-eylem="sil" aria-label="Ne Pişirsem?: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><span data-ipucu="Bu modülde özel izin yok" data-ipucu-eylem="Bu modülde özel izin yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde özel izin yok</span></span></td>
+                      </tr>
+                                            <tr data-izin-modul="sefler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Şefler ve Topluluk: bütün izinler"> <b>Şefler ve Topluluk</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sefler.goruntule" data-izin-eylem="goruntule" aria-label="Şefler ve Topluluk: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sefler.duzenle" data-izin-eylem="duzenle" aria-label="Şefler ve Topluluk: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sefler.sil" data-izin-eylem="sil" aria-label="Şefler ve Topluluk: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sefler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="onur_listesi">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Onur Listesi: bütün izinler"> <b>Onur Listesi</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="onur_listesi.goruntule" data-izin-eylem="goruntule" aria-label="Onur Listesi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="onur_listesi.ekle" data-izin-eylem="ekle" aria-label="Onur Listesi: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="onur_listesi.duzenle" data-izin-eylem="duzenle" aria-label="Onur Listesi: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="onur_listesi.sil" data-izin-eylem="sil" aria-label="Onur Listesi: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="onur_listesi.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kids_tarifler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kids · Tarifler: bütün izinler"> <b>Kids · Tarifler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kids_tarifler.goruntule" data-izin-eylem="goruntule" aria-label="Kids · Tarifler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kids_tarifler.ekle" data-izin-eylem="ekle" aria-label="Kids · Tarifler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kids_tarifler.duzenle" data-izin-eylem="duzenle" aria-label="Kids · Tarifler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kids_tarifler.sil" data-izin-eylem="sil" aria-label="Kids · Tarifler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kids_tarifler.yayinla" data-izin-eylem="ozel"> Yayına al</label><label><input type="checkbox" name="izinler[]" value="kids_tarifler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kids_bilgi">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kids · Bilgi Tabloları: bütün izinler"> <b>Kids · Bilgi Tabloları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kids_bilgi.goruntule" data-izin-eylem="goruntule" aria-label="Kids · Bilgi Tabloları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kids_bilgi.ekle" data-izin-eylem="ekle" aria-label="Kids · Bilgi Tabloları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kids_bilgi.duzenle" data-izin-eylem="duzenle" aria-label="Kids · Bilgi Tabloları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kids_bilgi.sil" data-izin-eylem="sil" aria-label="Kids · Bilgi Tabloları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kids_bilgi.yayinla" data-izin-eylem="ozel"> Yayına al</label><label><input type="checkbox" name="izinler[]" value="kids_bilgi.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kids_rehber">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kids · Rehber Yazıları: bütün izinler"> <b>Kids · Rehber Yazıları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kids_rehber.goruntule" data-izin-eylem="goruntule" aria-label="Kids · Rehber Yazıları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kids_rehber.ekle" data-izin-eylem="ekle" aria-label="Kids · Rehber Yazıları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kids_rehber.duzenle" data-izin-eylem="duzenle" aria-label="Kids · Rehber Yazıları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kids_rehber.sil" data-izin-eylem="sil" aria-label="Kids · Rehber Yazıları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kids_rehber.yayinla" data-izin-eylem="ozel"> Yayına al</label><label><input type="checkbox" name="izinler[]" value="kids_rehber.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kids_uzman">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kids · Uzmanlar ve İncelemeler: bütün izinler"> <b>Kids · Uzmanlar ve İncelemeler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kids_uzman.goruntule" data-izin-eylem="goruntule" aria-label="Kids · Uzmanlar ve İncelemeler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kids_uzman.ekle" data-izin-eylem="ekle" aria-label="Kids · Uzmanlar ve İncelemeler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kids_uzman.duzenle" data-izin-eylem="duzenle" aria-label="Kids · Uzmanlar ve İncelemeler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kids_uzman.sil" data-izin-eylem="sil" aria-label="Kids · Uzmanlar ve İncelemeler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kids_uzman.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kids_vitrin">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kids · Vitrin: bütün izinler"> <b>Kids · Vitrin</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kids_vitrin.goruntule" data-izin-eylem="goruntule" aria-label="Kids · Vitrin: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kids_vitrin.ekle" data-izin-eylem="ekle" aria-label="Kids · Vitrin: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kids_vitrin.duzenle" data-izin-eylem="duzenle" aria-label="Kids · Vitrin: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kids_vitrin.sil" data-izin-eylem="sil" aria-label="Kids · Vitrin: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kids_vitrin.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_modlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Modlar: bütün izinler"> <b>Health · Modlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_modlar.goruntule" data-izin-eylem="goruntule" aria-label="Health · Modlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_modlar.duzenle" data-izin-eylem="duzenle" aria-label="Health · Modlar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_modlar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_yazilar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Bilgilendirme yazıları: bütün izinler"> <b>Health · Bilgilendirme yazıları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_yazilar.goruntule" data-izin-eylem="goruntule" aria-label="Health · Bilgilendirme yazıları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="health_yazilar.ekle" data-izin-eylem="ekle" aria-label="Health · Bilgilendirme yazıları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_yazilar.duzenle" data-izin-eylem="duzenle" aria-label="Health · Bilgilendirme yazıları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="health_yazilar.sil" data-izin-eylem="sil" aria-label="Health · Bilgilendirme yazıları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_yazilar.hukuki_onay" data-izin-eylem="ozel"> Hukuki onay</label><label><input type="checkbox" name="izinler[]" value="health_yazilar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_sss">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Sıkça sorulan sorular: bütün izinler"> <b>Health · Sıkça sorulan sorular</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_sss.goruntule" data-izin-eylem="goruntule" aria-label="Health · Sıkça sorulan sorular: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="health_sss.ekle" data-izin-eylem="ekle" aria-label="Health · Sıkça sorulan sorular: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_sss.duzenle" data-izin-eylem="duzenle" aria-label="Health · Sıkça sorulan sorular: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="health_sss.sil" data-izin-eylem="sil" aria-label="Health · Sıkça sorulan sorular: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_sss.hukuki_onay" data-izin-eylem="ozel"> Hukuki onay</label><label><input type="checkbox" name="izinler[]" value="health_sss.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_ikame">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · İkame kartları: bütün izinler"> <b>Health · İkame kartları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_ikame.goruntule" data-izin-eylem="goruntule" aria-label="Health · İkame kartları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_ikame.duzenle" data-izin-eylem="duzenle" aria-label="Health · İkame kartları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_ikame.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_kurumlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Kurumlar: bütün izinler"> <b>Health · Kurumlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_kurumlar.goruntule" data-izin-eylem="goruntule" aria-label="Health · Kurumlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="health_kurumlar.ekle" data-izin-eylem="ekle" aria-label="Health · Kurumlar: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_kurumlar.duzenle" data-izin-eylem="duzenle" aria-label="Health · Kurumlar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="health_kurumlar.sil" data-izin-eylem="sil" aria-label="Health · Kurumlar: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_kurumlar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_istisnalar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Tarif istisnaları: bütün izinler"> <b>Health · Tarif istisnaları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_istisnalar.goruntule" data-izin-eylem="goruntule" aria-label="Health · Tarif istisnaları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="health_istisnalar.ekle" data-izin-eylem="ekle" aria-label="Health · Tarif istisnaları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_istisnalar.duzenle" data-izin-eylem="duzenle" aria-label="Health · Tarif istisnaları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="health_istisnalar.sil" data-izin-eylem="sil" aria-label="Health · Tarif istisnaları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_istisnalar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="health_malzemeler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Health · Malzeme kuyruğu: bütün izinler"> <b>Health · Malzeme kuyruğu</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="health_malzemeler.goruntule" data-izin-eylem="goruntule" aria-label="Health · Malzeme kuyruğu: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="health_malzemeler.duzenle" data-izin-eylem="duzenle" aria-label="Health · Malzeme kuyruğu: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="health_malzemeler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                          </tbody>
+                                        <tbody data-izin-bolum="operasyon">
+                      <tr data-izin-bolum-bas=""><td colspan="6" data-kolon="0"><label><input type="checkbox" data-izin-tumu="bolum" aria-label="02 Operasyon: bütün izinler"> <b>02 Operasyon</b></label></td></tr>
+                                            <tr data-izin-modul="uyeler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Üyeler: bütün izinler"> <b>Üyeler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="uyeler.goruntule" data-izin-eylem="goruntule" aria-label="Üyeler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="uyeler.duzenle" data-izin-eylem="duzenle" aria-label="Üyeler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="uyeler.hesap_islemleri" data-izin-eylem="ozel"> Hesap işlemleri</label><label><input type="checkbox" name="izinler[]" value="uyeler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="paket_alimlari">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Paket Alımları: bütün izinler"> <b>Paket Alımları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="paket_alimlari.goruntule" data-izin-eylem="goruntule" aria-label="Paket Alımları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="paket_alimlari.duzenle" data-izin-eylem="duzenle" aria-label="Paket Alımları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="paket_alimlari.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sef_abonelikleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Şef Abonelikleri: bütün izinler"> <b>Şef Abonelikleri</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sef_abonelikleri.goruntule" data-izin-eylem="goruntule" aria-label="Şef Abonelikleri: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sef_abonelikleri.ekle" data-izin-eylem="ekle" aria-label="Şef Abonelikleri: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sef_abonelikleri.duzenle" data-izin-eylem="duzenle" aria-label="Şef Abonelikleri: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sef_abonelikleri.sil" data-izin-eylem="sil" aria-label="Şef Abonelikleri: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sef_abonelikleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="odemeler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Ödemeler: bütün izinler"> <b>Ödemeler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="odemeler.goruntule" data-izin-eylem="goruntule" aria-label="Ödemeler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="odemeler.iade" data-izin-eylem="ozel"> İade</label><label><input type="checkbox" name="izinler[]" value="odemeler.iade_karari" data-izin-eylem="ozel"> İade talebi kararı</label><label><input type="checkbox" name="izinler[]" value="odemeler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="faturalar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Faturalar: bütün izinler"> <b>Faturalar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="faturalar.goruntule" data-izin-eylem="goruntule" aria-label="Faturalar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="faturalar.duzenle" data-izin-eylem="duzenle" aria-label="Faturalar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="faturalar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="destek">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Destek Talepleri: bütün izinler"> <b>Destek Talepleri</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="destek.goruntule" data-izin-eylem="goruntule" aria-label="Destek Talepleri: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="destek.duzenle" data-izin-eylem="duzenle" aria-label="Destek Talepleri: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="destek.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sss">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Sıkça Sorulan Sorular: bütün izinler"> <b>Sıkça Sorulan Sorular</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sss.goruntule" data-izin-eylem="goruntule" aria-label="Sıkça Sorulan Sorular: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sss.ekle" data-izin-eylem="ekle" aria-label="Sıkça Sorulan Sorular: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sss.duzenle" data-izin-eylem="duzenle" aria-label="Sıkça Sorulan Sorular: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sss.sil" data-izin-eylem="sil" aria-label="Sıkça Sorulan Sorular: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sss.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="moderasyon">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Moderasyon: bütün izinler"> <b>Moderasyon</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="moderasyon.goruntule" data-izin-eylem="goruntule" aria-label="Moderasyon: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="moderasyon.duzenle" data-izin-eylem="duzenle" aria-label="Moderasyon: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="moderasyon.hesap_karari" data-izin-eylem="ozel"> Hesaba karar</label><label><input type="checkbox" name="izinler[]" value="moderasyon.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="rozetler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Rozetler ve Kademeler: bütün izinler"> <b>Rozetler ve Kademeler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="rozetler.goruntule" data-izin-eylem="goruntule" aria-label="Rozetler ve Kademeler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="rozetler.ekle" data-izin-eylem="ekle" aria-label="Rozetler ve Kademeler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="rozetler.duzenle" data-izin-eylem="duzenle" aria-label="Rozetler ve Kademeler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="rozetler.sil" data-izin-eylem="sil" aria-label="Rozetler ve Kademeler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="rozetler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="log">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Log Kayıtları: bütün izinler"> <b>Log Kayıtları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="log.goruntule" data-izin-eylem="goruntule" aria-label="Log Kayıtları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="log.duzenle" data-izin-eylem="duzenle" aria-label="Log Kayıtları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="log.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="formlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Formlar ve Başvurular: bütün izinler"> <b>Formlar ve Başvurular</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="formlar.goruntule" data-izin-eylem="goruntule" aria-label="Formlar ve Başvurular: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="formlar.ekle" data-izin-eylem="ekle" aria-label="Formlar ve Başvurular: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="formlar.duzenle" data-izin-eylem="duzenle" aria-label="Formlar ve Başvurular: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="formlar.sil" data-izin-eylem="sil" aria-label="Formlar ve Başvurular: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><span data-ipucu="Bu modülde özel izin yok" data-ipucu-eylem="Bu modülde özel izin yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde özel izin yok</span></span></td>
+                      </tr>
+                                            <tr data-izin-modul="geri_bildirimler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Geri Bildirimler: bütün izinler"> <b>Geri Bildirimler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="geri_bildirimler.goruntule" data-izin-eylem="goruntule" aria-label="Geri Bildirimler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="geri_bildirimler.duzenle" data-izin-eylem="duzenle" aria-label="Geri Bildirimler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="geri_bildirimler.sil" data-izin-eylem="sil" aria-label="Geri Bildirimler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><span data-ipucu="Bu modülde özel izin yok" data-ipucu-eylem="Bu modülde özel izin yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde özel izin yok</span></span></td>
+                      </tr>
+                                            <tr data-izin-modul="icerik_onaylari">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="İçerik Onayları: bütün izinler"> <b>İçerik Onayları</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="icerik_onaylari.goruntule" data-izin-eylem="goruntule" aria-label="İçerik Onayları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="icerik_onaylari.duzenle" data-izin-eylem="duzenle" aria-label="İçerik Onayları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="icerik_onaylari.sil" data-izin-eylem="sil" aria-label="İçerik Onayları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="icerik_onaylari.karar" data-izin-eylem="ozel"> Karar ver</label><label><input type="checkbox" name="izinler[]" value="icerik_onaylari.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="duyurular">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Duyurular: bütün izinler"> <b>Duyurular</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="duyurular.goruntule" data-izin-eylem="goruntule" aria-label="Duyurular: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="duyurular.ekle" data-izin-eylem="ekle" aria-label="Duyurular: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="duyurular.duzenle" data-izin-eylem="duzenle" aria-label="Duyurular: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="duyurular.sil" data-izin-eylem="sil" aria-label="Duyurular: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="duyurular.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="iletisim_kayitlari">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="E-posta ve İletişim Kayıtları: bütün izinler"> <b>E-posta ve İletişim Kayıtları</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="iletisim_kayitlari.goruntule" data-izin-eylem="goruntule" aria-label="E-posta ve İletişim Kayıtları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="iletisim_kayitlari.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="ai_isleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Yapay Zekâ: bütün izinler"> <b>Yapay Zekâ</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="ai_isleri.goruntule" data-izin-eylem="goruntule" aria-label="Yapay Zekâ: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="ai_isleri.foto" data-izin-eylem="ozel"> Girdi fotoğrafını gör</label><label><input type="checkbox" name="izinler[]" value="ai_isleri.ayarlar" data-izin-eylem="ozel"> Sağlayıcı ve kota ayarları</label><label><input type="checkbox" name="izinler[]" value="ai_isleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="saklama_sureleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Dolabım · Saklama Süreleri: bütün izinler"> <b>Dolabım · Saklama Süreleri</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.goruntule" data-izin-eylem="goruntule" aria-label="Dolabım · Saklama Süreleri: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.ekle" data-izin-eylem="ekle" aria-label="Dolabım · Saklama Süreleri: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.duzenle" data-izin-eylem="duzenle" aria-label="Dolabım · Saklama Süreleri: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.sil" data-izin-eylem="sil" aria-label="Dolabım · Saklama Süreleri: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.iceri_aktar" data-izin-eylem="ozel"> CSV içe aktar</label><label><input type="checkbox" name="izinler[]" value="saklama_sureleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="barkod_urunleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Dolabım · Barkod Kataloğu: bütün izinler"> <b>Dolabım · Barkod Kataloğu</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.goruntule" data-izin-eylem="goruntule" aria-label="Dolabım · Barkod Kataloğu: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.ekle" data-izin-eylem="ekle" aria-label="Dolabım · Barkod Kataloğu: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.duzenle" data-izin-eylem="duzenle" aria-label="Dolabım · Barkod Kataloğu: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.sil" data-izin-eylem="sil" aria-label="Dolabım · Barkod Kataloğu: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.dogrula" data-izin-eylem="ozel"> Önerileri doğrula</label><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.iceri_aktar" data-izin-eylem="ozel"> CSV içe aktar</label><label><input type="checkbox" name="izinler[]" value="barkod_urunleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="dolabim_istatistik">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Dolabım · İstatistikler: bütün izinler"> <b>Dolabım · İstatistikler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="dolabim_istatistik.goruntule" data-izin-eylem="goruntule" aria-label="Dolabım · İstatistikler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="dolabim_istatistik.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="acilis_vitrini">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Mobil · Açılış Vitrini: bütün izinler"> <b>Mobil · Açılış Vitrini</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="acilis_vitrini.goruntule" data-izin-eylem="goruntule" aria-label="Mobil · Açılış Vitrini: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="acilis_vitrini.ekle" data-izin-eylem="ekle" aria-label="Mobil · Açılış Vitrini: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="acilis_vitrini.duzenle" data-izin-eylem="duzenle" aria-label="Mobil · Açılış Vitrini: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="acilis_vitrini.sil" data-izin-eylem="sil" aria-label="Mobil · Açılış Vitrini: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><span data-ipucu="Bu modülde özel izin yok" data-ipucu-eylem="Bu modülde özel izin yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde özel izin yok</span></span></td>
+                      </tr>
+                                          </tbody>
+                                        <tbody data-izin-bolum="yapilandirma">
+                      <tr data-izin-bolum-bas=""><td colspan="6" data-kolon="0"><label><input type="checkbox" data-izin-tumu="bolum" aria-label="03 Yapılandırma: bütün izinler"> <b>03 Yapılandırma</b></label></td></tr>
+                                            <tr data-izin-modul="menu">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Menü ve Navigasyon: bütün izinler"> <b>Menü ve Navigasyon</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="menu.goruntule" data-izin-eylem="goruntule" aria-label="Menü ve Navigasyon: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="menu.duzenle" data-izin-eylem="duzenle" aria-label="Menü ve Navigasyon: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="menu.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="paketler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Paketler ve Özellikler: bütün izinler"> <b>Paketler ve Özellikler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="paketler.goruntule" data-izin-eylem="goruntule" aria-label="Paketler ve Özellikler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="paketler.ekle" data-izin-eylem="ekle" aria-label="Paketler ve Özellikler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="paketler.duzenle" data-izin-eylem="duzenle" aria-label="Paketler ve Özellikler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="paketler.sil" data-izin-eylem="sil" aria-label="Paketler ve Özellikler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="paketler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="kuponlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Kuponlar: bütün izinler"> <b>Kuponlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="kuponlar.goruntule" data-izin-eylem="goruntule" aria-label="Kuponlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="kuponlar.ekle" data-izin-eylem="ekle" aria-label="Kuponlar: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="kuponlar.duzenle" data-izin-eylem="duzenle" aria-label="Kuponlar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="kuponlar.sil" data-izin-eylem="sil" aria-label="Kuponlar: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="kuponlar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="bildirim_sablonlari">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Bildirim Şablonları: bütün izinler"> <b>Bildirim Şablonları</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="bildirim_sablonlari.goruntule" data-izin-eylem="goruntule" aria-label="Bildirim Şablonları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="bildirim_sablonlari.ekle" data-izin-eylem="ekle" aria-label="Bildirim Şablonları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="bildirim_sablonlari.duzenle" data-izin-eylem="duzenle" aria-label="Bildirim Şablonları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="bildirim_sablonlari.sil" data-izin-eylem="sil" aria-label="Bildirim Şablonları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="bildirim_sablonlari.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="reklam">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Reklam ve Sponsorluk: bütün izinler"> <b>Reklam ve Sponsorluk</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="reklam.goruntule" data-izin-eylem="goruntule" aria-label="Reklam ve Sponsorluk: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="reklam.ekle" data-izin-eylem="ekle" aria-label="Reklam ve Sponsorluk: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="reklam.duzenle" data-izin-eylem="duzenle" aria-label="Reklam ve Sponsorluk: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="reklam.sil" data-izin-eylem="sil" aria-label="Reklam ve Sponsorluk: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="reklam.kampanya_onayi" data-izin-eylem="ozel"> Kampanya onayı</label><label><input type="checkbox" name="izinler[]" value="reklam.kreatif_sil" data-izin-eylem="ozel"> Kreatif sil</label><label><input type="checkbox" name="izinler[]" value="reklam.sunum_ayarlari" data-izin-eylem="ozel"> Kurallar</label><label><input type="checkbox" name="izinler[]" value="reklam.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label><label><input type="checkbox" name="izinler[]" value="reklam.rapor_gonder" data-izin-eylem="ozel"> Reklam verene rapor gönder</label><label><input type="checkbox" name="izinler[]" value="reklam.alan_katalogu" data-izin-eylem="ozel"> Alan kataloğu</label><label><input type="checkbox" name="izinler[]" value="reklam.fiyat" data-izin-eylem="ozel"> Fiyat, çarpan ve paketler</label><label><input type="checkbox" name="izinler[]" value="reklam.komisyon" data-izin-eylem="ozel"> Komisyon defteri</label><label><input type="checkbox" name="izinler[]" value="reklam.demo_gorur" data-izin-eylem="ozel"> Demo reklam görür</label></td>
+                      </tr>
+                                            <tr data-izin-modul="raporlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Raporlar: bütün izinler"> <b>Raporlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="raporlar.goruntule" data-izin-eylem="goruntule" aria-label="Raporlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="raporlar.tazele" data-izin-eylem="ozel"> Veriyi yenile</label><label><input type="checkbox" name="izinler[]" value="raporlar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="yasal">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Yasal Metinler: bütün izinler"> <b>Yasal Metinler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="yasal.goruntule" data-izin-eylem="goruntule" aria-label="Yasal Metinler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="yasal.ekle" data-izin-eylem="ekle" aria-label="Yasal Metinler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="yasal.duzenle" data-izin-eylem="duzenle" aria-label="Yasal Metinler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="yasal.sil" data-izin-eylem="sil" aria-label="Yasal Metinler: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="yasal.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="ayarlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Ayarlar: bütün izinler"> <b>Ayarlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="ayarlar.goruntule" data-izin-eylem="goruntule" aria-label="Ayarlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="ayarlar.duzenle" data-izin-eylem="duzenle" aria-label="Ayarlar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="ayarlar.mobil" data-izin-eylem="ozel"> Mobil uygulama ayarları</label></td>
+                      </tr>
+                                            <tr data-izin-modul="dil_ceviri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Dil ve Çeviri Yönetimi: bütün izinler"> <b>Dil ve Çeviri Yönetimi</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="dil_ceviri.goruntule" data-izin-eylem="goruntule" aria-label="Dil ve Çeviri Yönetimi: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="dil_ceviri.duzenle" data-izin-eylem="duzenle" aria-label="Dil ve Çeviri Yönetimi: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="dil_ceviri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="entegrasyonlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Entegrasyonlar: bütün izinler"> <b>Entegrasyonlar</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="entegrasyonlar.goruntule" data-izin-eylem="goruntule" aria-label="Entegrasyonlar: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="entegrasyonlar.duzenle" data-izin-eylem="duzenle" aria-label="Entegrasyonlar: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="entegrasyonlar.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="ice_disa_aktarim">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="İçe / Dışa Aktarım: bütün izinler"> <b>İçe / Dışa Aktarım</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="ice_disa_aktarim.goruntule" data-izin-eylem="goruntule" aria-label="İçe / Dışa Aktarım: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="ice_disa_aktarim.duzenle" data-izin-eylem="duzenle" aria-label="İçe / Dışa Aktarım: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="ice_disa_aktarim.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sistem_bildirimleri">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Sistem Bildirimleri: bütün izinler"> <b>Sistem Bildirimleri</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sistem_bildirimleri.goruntule" data-izin-eylem="goruntule" aria-label="Sistem Bildirimleri: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sistem_bildirimleri.duzenle" data-izin-eylem="duzenle" aria-label="Sistem Bildirimleri: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sistem_bildirimleri.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="gorevler">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Görevler ve Zamanlanmış İşlemler: bütün izinler"> <b>Görevler ve Zamanlanmış İşlemler</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="gorevler.goruntule" data-izin-eylem="goruntule" aria-label="Görevler ve Zamanlanmış İşlemler: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="gorevler.ekle" data-izin-eylem="ekle" aria-label="Görevler ve Zamanlanmış İşlemler: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="gorevler.duzenle" data-izin-eylem="duzenle" aria-label="Görevler ve Zamanlanmış İşlemler: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="gorevler.calistir" data-izin-eylem="ozel"> Çalıştır</label><label><input type="checkbox" name="izinler[]" value="gorevler.disa_aktar" data-izin-eylem="ozel"> Dışa aktar</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sistem_durumu">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Sistem Durumu: bütün izinler"> <b>Sistem Durumu</b></label></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sistem_durumu.goruntule" data-izin-eylem="goruntule" aria-label="Sistem Durumu: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><span data-ipucu="Bu modülde ekle yok" data-ipucu-eylem="Bu modülde ekle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde ekle yok</span></span></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><span data-ipucu="Bu modülde düzenle yok" data-ipucu-eylem="Bu modülde düzenle yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde düzenle yok</span></span></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><span data-ipucu="Bu modülde sil yok" data-ipucu-eylem="Bu modülde sil yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde sil yok</span></span></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><label><input type="checkbox" name="izinler[]" value="sistem_durumu.kontrol" data-izin-eylem="ozel"> Yeniden kontrol et</label></td>
+                      </tr>
+                                            <tr data-izin-modul="sablonlar">
+                        <td data-kolon="0"><label><input type="checkbox" data-izin-tumu="satir" aria-label="Metin Şablonları: bütün izinler"> <b>Metin Şablonları</b></label><small>Menüde kapalı</small></td>
+                                                <td data-izin-hucre="goruntule" data-kolon="1"><label><input type="checkbox" name="izinler[]" value="sablonlar.goruntule" data-izin-eylem="goruntule" aria-label="Metin Şablonları: Görüntüle"></label></td>
+                                                <td data-izin-hucre="ekle" data-kolon="2"><label><input type="checkbox" name="izinler[]" value="sablonlar.ekle" data-izin-eylem="ekle" aria-label="Metin Şablonları: Ekle"></label></td>
+                                                <td data-izin-hucre="duzenle" data-kolon="3"><label><input type="checkbox" name="izinler[]" value="sablonlar.duzenle" data-izin-eylem="duzenle" aria-label="Metin Şablonları: Düzenle"></label></td>
+                                                <td data-izin-hucre="sil" data-kolon="4"><label><input type="checkbox" name="izinler[]" value="sablonlar.sil" data-izin-eylem="sil" aria-label="Metin Şablonları: Sil"></label></td>
+                                                <td data-izin-hucre="ozel" data-kolon="5"><span data-ipucu="Bu modülde özel izin yok" data-ipucu-eylem="Bu modülde özel izin yok"><span aria-hidden="true">—</span><span class="yalniz-okuyucu">Bu modülde özel izin yok</span></span></td>
+                      </tr>
+                                          </tbody>
+                                      </table>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═════════ HASSAS VERİLER ═════════ (donör: admin-uye-form `.ayar-liste` + `label.anahtar`) -->
+          <div data-form-panel="hassas" id="gfP-hassas" role="tabpanel" aria-labelledby="gfS-hassas" hidden="">
+            <div class="form-bolum">
+              <h3 class="form-bolum-bas"><i class="fa-solid fa-user-lock" aria-hidden="true"></i> Hassas veriler</h3>
+              <div>
+                <div class="alan-yardim"><span>Açık olan alanı bu gruptakiler olduğu gibi görür.</span></div>
+                <div class="ayar-liste" data-izin-hassas="">
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>E-posta</b><span>Üye listesi ve detayı, Genel Bakış, destek, finans, iletişim kayıtları, geri bildirimler ve panel kullanıcıları.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.eposta" aria-label="E-posta açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>Telefon</b><span>Üye detayı, üye formu ve geri bildirimler.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.telefon" aria-label="Telefon açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>IP adresi</b><span>Panel kullanıcılarının son oturumları ve log kayıtları.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.ip" aria-label="IP adresi açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>Fatura ve vergi bilgisi</b><span>Unvan, vergi dairesi ve numarası, fatura adresi: paket alımları ve faturalar.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.fatura" aria-label="Fatura ve vergi bilgisi açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>IBAN ve ödeme bilgisi</b><span>IBAN ve ödeme bilgisi: şef abonelikleri ve ödemeler.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.odeme" aria-label="IBAN ve ödeme bilgisi açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                    <div class="ayar-satir">
+                    <span class="as-metin"><b>Üye iç notu</b><span>Üye detayındaki ve üye formundaki iç not.</span></span>
+                    <label class="anahtar">
+                      <input type="checkbox" name="izinler[]" value="hassas.ic_not" aria-label="Üye iç notu açık görünsün">
+                      <span class="anahtar-ray"></span>
+                    </label>
+                  </div>
+                                  </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ═════════ ÜYELER ═════════ (donör: admin-uyeler `pk-yonetici` kişi tablosu) -->
+          <div data-form-panel="uyeler" id="gfP-uyeler" role="tabpanel" aria-labelledby="gfS-uyeler" hidden="">
+            <div class="form-bolum">
+              <h3 class="form-bolum-bas"><i class="fa-solid fa-users" aria-hidden="true"></i> Bu gruptakiler</h3>
+              <div>
+                                <div class="bos-durum kart-ici">
+                  <span class="bos-ikon"><i class="fa-solid fa-user-slash" aria-hidden="true"></i></span>
+                  <h3>Grup henüz kaydedilmedi</h3>
+                  <p>Grup kaydedildikten sonra üye detayındaki Panel erişimi seçicisinde görünür.</p>
+                </div>
+                              </div>
+            </div>
+          </div>
+          
+          <div class="kart-alt form-eylem cubuk-sabit">
+            <a class="dugme hayalet" href="admin-yetkisiz.html">İptal</a>
+            <button class="dugme birincil" type="submit" form="gfForm" id="gfKaydet"><i class="fa-solid fa-floppy-disk" aria-hidden="true"></i> Kaydet</button>
+          </div>
+        </div>
+
+        <!-- ================= YAN KARTLAR ================= -->
+        
+                <aside class="form-yan">
+          <div class="kart panel">
+            <div class="kart-bas"><h2 class="kart-baslik"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Özet</h2></div>
+            <div class="kart-govde">
+              <div class="ayar-liste" data-izin-ozet="">
+                  <div class="ayar-satir"><span class="as-metin"><b data-izin-ozet-modul="">0</b><span>Modül</span></span></div>
+                  <div class="ayar-satir"><span class="as-metin"><b data-izin-ozet-izin="">0</b><span>İzin</span></span></div>
+                  <div class="ayar-satir"><span class="as-metin"><b data-izin-ozet-hassas="">0</b><span>Hassas alan</span></span></div>
+                  <div class="ayar-satir"><span class="as-metin"><b>0</b><span>Kişi</span></span></div>
+                </div>
+            </div>
+            
+          </div>
+        </aside>
+        
+      </div>
+    </form>
+    </div>
+  </main><script src="panel/panel.js" defer=""></script><script src="vendor/tinymce/7.3.0/tinymce.min.js"></script><script src="vendor/flatpickr/4.6.13/flatpickr.min.js"></script><script src="vendor/flatpickr/4.6.13/l10n/tr.js"></script><script src="kanon/admin-editor-tr.js"></script><script src="kanon/admin-ikon-kutuphane.js" defer=""></script><script src="kanon/admin-veri.js" defer=""></script><script src="panel/panel-dilleri.js" defer=""></script><script src="kanon/admin-kit.js" defer=""></script><script src="kanon/admin-editor.js" defer=""></script><script src="kanon/admin-tarih.js" defer=""></script><script src="panel/gastro-ek.js" defer=""></script><script src="panel/gastro-ek-a.js" defer=""></script><script src="panel/gastro-ek-b.js" defer=""></script><script src="panel/gastro-ek-c.js" defer=""></script><script src="panel/gastro-ek-d.js" defer=""></script>
+<!-- ═══ GASTRO ADMIN · KANONİK KABUK — lead üretti, agent DEĞİŞTİRMEZ.
+     Kaynak: deneme/admin-fit/_ortak/kabuk.html · üretim: scripts/olcum/gadm-kabuk-uret.mjs
+     Şerh ve ikon kaynakları: deneme/admin-gastro/_ortak/kabuk-serh.txt ═══ -->
+<!-- ── SOL EKOSİSTEM RAYI ─────────────────────────────────────────── -->
+
+
+<!-- ── MODÜL MENÜSÜ · DÖRT KATEGORİ ───────────────────────────────── -->
+
+
+<!-- ── ÜST ÇUBUK ──────────────────────────────────────────────────── -->
+
+
+
+<!-- gastro-ceviri:uygulandi -->
+<!-- ADMIN-KIT:JS:BAS -->
+
+
+
+
+
+
+
+
+
+<!-- ADMIN-KIT:JS:SON -->
+<!-- GASTRO-EK:JS:BAS -->
+
+
+
+
+
+<!-- GASTRO-EK:JS:SON -->
+
+
+
+<div data-prototip-ornegi style="position:fixed;right:12px;bottom:12px;z-index:9999;background:#fff;color:#5b1a6e;border:1px solid #5b1a6e;border-radius:999px;padding:6px 12px;font:600 12px/1 system-ui,sans-serif">prototip örneği</div></body></html>

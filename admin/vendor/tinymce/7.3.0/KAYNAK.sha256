@@ -1,0 +1,15 @@
+# kaynak: https://cdnjs.cloudflare.com/ajax/libs/tinymce/7.3.0/ — bayt kopya (curl, 2026-10-19), panel plan §1.1 / karar K4
+# biçim: <sha256>  <yol>; doğrulama: grep -v '^#' KAYNAK.sha256 | shasum -a 256 -c
+428e14436da65ed8602348917b385b77980ba836f3279e8208fbb83c6a77bc14  icons/default/icons.min.js
+f263110d7ccb270ef9f958c8c94eb0dda0ed33dabfdefaecbfaac813fa65126f  models/dom/model.min.js
+8dd0a94dc69939d816dfdc93afc8c64d7df3d78ef8551c0c95e9b3a655250a86  plugins/advlist/plugin.min.js
+fd446956da4cdf400430c9ab1e7bfedbd2686014ab9e07d80e79c673ef46368d  plugins/autolink/plugin.min.js
+ce48df2d0b66e3fb8f8e79e5da65e65257b314907006d2b914ce9b7f2464c639  plugins/code/plugin.min.js
+672be7b5c753ddc6a76515b1642805bfa24d03fdd2a82f939541c213b86f1dcb  plugins/fullscreen/plugin.min.js
+c15993a4b7c705821e78384c84e89f2fe01955fc0d986b56b9d18c73c44ae3dc  plugins/link/plugin.min.js
+58eb36754f82b002d07bbbf9b1b24d4e04bf7b47bf5ed0a5f842302596c5a2ae  plugins/lists/plugin.min.js
+3bad73f06fa1690d8020b6f5577eeb504c37b43b6b02b1c71a8276229340ad03  plugins/table/plugin.min.js
+64aa106ac1ab7a9c8d4bf6c489abf7444fa3dc8bcbbaae91d1d56bb47805c11b  skins/ui/oxide/content.min.css
+25a0ad0dedf0b378abf6f1bc081fd5c71fad14f6affe27bfb073a40c762e52b0  skins/ui/oxide/skin.min.css
+582850a091ec5593348002964d4d7c97f9eca4e93d772d859267539bb2957bd5  themes/silver/theme.min.js
+19433a7fb75b03cdcd2528beacb0324372654eb8eba154158b26ceac9551940a  tinymce.min.js

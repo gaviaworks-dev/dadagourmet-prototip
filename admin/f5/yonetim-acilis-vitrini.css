@@ -1,0 +1,22 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   admin-acilis-vitrini · panel liste standardı — sayfanın ekleri (patron, 15 Eki).
+   Sofra Düzeni / Tarifler / Püf Noktaları listelerinin satır önizlemesi kalıbı;
+   kanon dosyaları değişmez, ölçüler kanonun jetonlarından.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ── Satır önizlemesi ──────────────────────────────────────────────────────
+   Kare, görsel ortalanıp kaplanır; adres `data-gorsel`de ve arka planı sayfa
+   betiği kurar. Görseli olmayan satırda (eksik yuva dahil) sade yer tutucu. */
+.yetkili .vitrin-hucre{ display:flex; align-items:center; gap:var(--kit-satir); min-width:0; }
+.yetkili .vitrin-onizleme{
+  flex:none; width:40px; height:40px;
+  display:grid; place-items:center;
+  border-radius:var(--yuvarlak-md);
+  background-color:var(--zemin-2);
+  background-position:center; background-size:cover; background-repeat:no-repeat;
+  color:var(--metin-ucuncul); font-size:var(--yazi-14);
+}
+
+/* Metin sütunu: özel başlığın altındaki alt metin kanonun hücre içi `b + small`ı gibi alt satırda (kanon kuralı);
+   başlık yoksa tek başına duran "Uygulamanın kendi metni" ikincil tonda. */
+.yetkili [data-vitrin-liste] td[data-kolon="2"] > small:only-child{ color:var(--metin-ikincil); }

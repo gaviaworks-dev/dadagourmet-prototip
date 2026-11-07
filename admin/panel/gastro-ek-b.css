@@ -1,0 +1,96 @@
+
+
+
+.oneri-listesi { display: flex; flex-direction: column; gap: var(--bosluk-8); }
+
+.oneri-satiri {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--bosluk-12);
+  padding: var(--bosluk-12) var(--bosluk-16);
+  border: 1px dashed var(--cizgi);
+  border-radius: 12px;
+  background: var(--zemin-ikincil, var(--kagit));
+}
+
+.oneri-metin { display: flex; flex-direction: column; gap: var(--bosluk-4); min-width: 0; }
+.oneri-metin b { font-size: var(--yazi-14); font-weight: 700; color: var(--murekkep); }
+.oneri-metin small { font-size: var(--yazi-13); color: var(--metin-ikincil); }
+
+.oneri-bos,
+.oneri-kaynak {
+  margin: 0;
+  font-size: var(--yazi-13);
+  color: var(--metin-ikincil);
+}
+.oneri-kaynak { margin-top: var(--bosluk-4); }
+
+.oneri-ekle[disabled] { opacity: .6; cursor: default; }
+
+.yetkili a.ayar-satir { position: relative; isolation: isolate; }
+
+.yetkili a.ayar-satir::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--kit-atom) calc(-1 * var(--kit-grup));
+  border-radius: var(--yuvarlak-md);
+  transition: background var(--sure-cabuk) var(--yumusama);
+}
+
+.yetkili a.ayar-satir:hover { background: none; }
+.yetkili a.ayar-satir:hover::before { background: var(--aksan-yikama-2); }
+
+@media (min-width: 1100px) {
+  .yetkili .suzgec-cubuk > .alan:not(:has(input[type=search])) { flex: 0 0 auto; }
+}
+
+.yetkili .suzgec-tasma-yuzey .alan-secim { min-width: max-content; }
+
+.yetkili .alan-izgara:has(> .alan > .anahtar):not(:has(> .alan > :is(input, select, textarea, .alan-girdi, .alan-secim, .alan-metin, .girdi-kap, .cipler, .coklu-secim))) {
+  grid-template-columns: none;
+  grid-template-rows: none;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-rows: auto;
+  column-gap: var(--kit-bolum);
+  row-gap: var(--kit-bagli);
+}
+
+.yetkili .alan:has(> .anahtar):has(+ .alan > .anahtar),
+.yetkili .alan:has(> .anahtar) + .alan:has(> .anahtar) {
+  display: grid;
+  grid-row: auto;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: none;
+  align-items: center;
+  column-gap: var(--kit-bagli);
+  row-gap: 0;
+}
+
+.yetkili .alan:has(> .anahtar):has(+ .alan > .anahtar) > .anahtar,
+.yetkili .alan:has(> .anahtar) + .alan:has(> .anahtar) > .anahtar { grid-column: 1; grid-row: 1; margin: 0; }
+
+.yetkili .alan:has(> .anahtar):has(+ .alan > .anahtar) > :not(.anahtar, .alan-yardim, .alan-hata),
+.yetkili .alan:has(> .anahtar) + .alan:has(> .anahtar) > :not(.anahtar, .alan-yardim, .alan-hata) {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  margin: 0;
+}
+
+.yetkili .alan:has(> .anahtar):has(+ .alan > .anahtar) > :is(.alan-yardim, .alan-hata),
+.yetkili .alan:has(> .anahtar) + .alan:has(> .anahtar) > :is(.alan-yardim, .alan-hata) {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  align-self: start;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .yetkili .alan-izgara:has(> .alan > .anahtar):not(:has(> .alan > :is(input, select, textarea, .alan-girdi, .alan-secim, .alan-metin, .girdi-kap, .cipler, .coklu-secim))) {
+    grid-auto-flow: row;
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

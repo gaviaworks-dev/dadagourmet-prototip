@@ -1,0 +1,665 @@
+{
+ "kaynak": "DadaGastro@6700538df4",
+ "alindi": "2026-11-07T15:00:18+03:00",
+ "yontem": "git archive, demo tohum, yerel Chromium, JS sonrası DOM",
+ "kit": {
+  "admin-editor-tr.js": "df29684849a3cd55",
+  "admin-editor.js": "4412b802f8ee88a7",
+  "admin-ikon-kutuphane.js": "891e48f93dc0d45e",
+  "admin-kit.js": "fe886346a4e03984",
+  "admin-tarih.js": "d26ba373b033bcf1",
+  "admin-terimler.js": "100ab994c3afbc23",
+  "admin-veri.js": "b2a9b3ced3e44384",
+  "admin.css": "2850d2d501e612b5",
+  "alt-cubuk.css": "b53373bc1985753b",
+  "bilesenler.css": "e94a751ed66c2d90",
+  "hero.css": "929cc6badc8e6979",
+  "kopru-diet.css": "ebf08f74dc140654",
+  "panel-giris-woff2.css": "57f80f16678e160c",
+  "tokenlar.css": "fb3b665f089b6b90"
+ },
+ "ekranlar": [
+  {
+   "dosya": "admin-acilis-vitrini.html",
+   "rota": "/yonetim/acilis-vitrini",
+   "hal": "dolu",
+   "baslik": "Açılış Vitrini · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-acilis-vitrini-form.html",
+   "rota": "/yonetim/acilis-vitrini-form",
+   "hal": "dolu",
+   "baslik": "Yeni vitrin kalemi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ai-ayarlari.html",
+   "rota": "/yonetim/ai-ayarlari",
+   "hal": "dolu",
+   "baslik": "Yapay zekâ ayarları · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ai-isleri.html",
+   "rota": "/yonetim/ai-isleri",
+   "hal": "dolu",
+   "baslik": "Yapay Zekâ · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ansiklopedi.html",
+   "rota": "/yonetim/ansiklopedi",
+   "hal": "dolu",
+   "baslik": "Mutfak Ansiklopedisi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ansiklopedi-form.html",
+   "rota": "/yonetim/ansiklopedi-form",
+   "hal": "dolu",
+   "baslik": "Yeni madde · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-arama-yonetimi.html",
+   "rota": "/yonetim/arama-yonetimi",
+   "hal": "dolu",
+   "baslik": "Arama Yönetimi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ayarlar.html",
+   "rota": "/yonetim/ayarlar",
+   "hal": "dolu",
+   "baslik": "Ayarlar · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-barkod-urunleri.html",
+   "rota": "/yonetim/barkod-urunleri",
+   "hal": "dolu",
+   "baslik": "Barkod Kataloğu · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-barkod-urunu-form.html",
+   "rota": "/yonetim/barkod-urunu-form",
+   "hal": "dolu",
+   "baslik": "Yeni barkod · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-ceviri-eksikleri.html",
+   "rota": "/yonetim/ceviri-eksikleri",
+   "hal": "dolu",
+   "baslik": "Çeviri Eksikleri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-destek-talep.html",
+   "rota": "/yonetim/destek-talep",
+   "hal": "dolu",
+   "baslik": "Talep DG-2026-H2RCV7 — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-dolabim-istatistik.html",
+   "rota": "/yonetim/dolabim-istatistik",
+   "hal": "dolu",
+   "baslik": "Dolabım İstatistikleri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-entegrasyonlar.html",
+   "rota": "/yonetim/entegrasyonlar",
+   "hal": "dolu",
+   "baslik": "Entegrasyonlar · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-fatura-detay.html",
+   "rota": "/yonetim/fatura-detay",
+   "hal": "dolu",
+   "baslik": "Fatura DGA-2026-004150 — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-faturalar.html",
+   "rota": "/yonetim/faturalar",
+   "hal": "dolu",
+   "baslik": "Faturalar — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-genel-bakis.html",
+   "rota": "/yonetim/genel-bakis",
+   "hal": "dolu",
+   "baslik": "Genel Bakış · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-geri-bildirimler.html",
+   "rota": "/yonetim/geri-bildirimler",
+   "hal": "dolu",
+   "baslik": "Geri Bildirimler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-giris.html",
+   "rota": "/yonetim/giris",
+   "hal": "dolu",
+   "baslik": "Yönetim paneli · Giriş — DadaGourmet"
+  },
+  {
+   "dosya": "admin-giris--hata.html",
+   "rota": "/yonetim/giris",
+   "hal": "hata",
+   "baslik": "Yönetim paneli · Giriş — DadaGourmet"
+  },
+  {
+   "dosya": "admin-gorev-form.html",
+   "rota": "/yonetim/gorev-form",
+   "hal": "dolu",
+   "baslik": "Yeni yayın planı · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-gorevler.html",
+   "rota": "/yonetim/gorevler",
+   "hal": "dolu",
+   "baslik": "Görevler & Zamanlanmış İşlemler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-grup-form.html",
+   "rota": "/yonetim/grup-form",
+   "hal": "dolu",
+   "baslik": "Yeni grup — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-grup-form--duzenle.html",
+   "rota": "/yonetim/grup-form?grup=editor",
+   "hal": "duzenle",
+   "baslik": "Panel grubu — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-grup-form--hata.html",
+   "rota": "/yonetim/grup-form",
+   "hal": "hata",
+   "baslik": "Yeni grup — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-hazir-menu-form.html",
+   "rota": "/yonetim/hazir-menu-form",
+   "hal": "dolu",
+   "baslik": "Yeni hazır menü · Hazır Menüler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-hazir-menuler.html",
+   "rota": "/yonetim/hazir-menuler",
+   "hal": "dolu",
+   "baslik": "Hazır Menüler — Ne Pişirsem? — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-kids__besinler.html",
+   "rota": "/yonetim/kids/besinler",
+   "hal": "dolu",
+   "baslik": "Kids · Besinler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-kids__besinler--bos.html",
+   "rota": "/yonetim/kids/besinler?q=zzzzqqq",
+   "hal": "bos",
+   "baslik": "Kids · Besinler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-kids__besinler__form.html",
+   "rota": "/yonetim/kids/besinler/form",
+   "hal": "dolu",
+   "baslik": "Yeni Kids besini · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-kupon-form.html",
+   "rota": "/yonetim/kupon-form",
+   "hal": "dolu",
+   "baslik": "Yeni kupon · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-kuponlar.html",
+   "rota": "/yonetim/kuponlar",
+   "hal": "dolu",
+   "baslik": "Kuponlar · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-log.html",
+   "rota": "/yonetim/log",
+   "hal": "dolu",
+   "baslik": "Log Kayıtları · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-log--bos.html",
+   "rota": "/yonetim/log?ara=zzzzqqq",
+   "hal": "bos",
+   "baslik": "Log Kayıtları · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-log-ayrinti.html",
+   "rota": "/yonetim/log/1",
+   "hal": "dolu",
+   "baslik": "Güncelledi · Log Kayıtları · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-menu.html",
+   "rota": "/yonetim/menu",
+   "hal": "dolu",
+   "baslik": "Menü & Navigasyon · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-mobil-ayarlar.html",
+   "rota": "/yonetim/mobil-ayarlar",
+   "hal": "dolu",
+   "baslik": "Mobil Ayarlar · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-moderasyon.html",
+   "rota": "/yonetim/moderasyon",
+   "hal": "dolu",
+   "baslik": "Yorum Moderasyonu — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-mutfaga-giris.html",
+   "rota": "/yonetim/mutfaga-giris",
+   "hal": "dolu",
+   "baslik": "Mutfağa Giriş · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-mutfaga-giris-form.html",
+   "rota": "/yonetim/mutfaga-giris-form",
+   "hal": "dolu",
+   "baslik": "Yeni ders · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-mutfaga-giris-konu.html",
+   "rota": "/yonetim/mutfaga-giris-konu",
+   "hal": "dolu",
+   "baslik": "Mutfağa Giriş · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-mutfaga-giris-konu-form.html",
+   "rota": "/yonetim/mutfaga-giris-konu-form",
+   "hal": "dolu",
+   "baslik": "Yeni konu · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-odemeler.html",
+   "rota": "/yonetim/odemeler",
+   "hal": "dolu",
+   "baslik": "Ödemeler — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-olcu-birimleri.html",
+   "rota": "/yonetim/olcu-birimleri",
+   "hal": "dolu",
+   "baslik": "Ölçü Birimleri — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-olcu-birimleri-form.html",
+   "rota": "/yonetim/olcu-birimleri-form",
+   "hal": "dolu",
+   "baslik": "Yeni dönüşüm · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-paket-alim-detay.html",
+   "rota": "/yonetim/paket-alim-detay",
+   "hal": "dolu",
+   "baslik": "Abonelik ABN-2026-0412 — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-paket-alimlari.html",
+   "rota": "/yonetim/paket-alimlari",
+   "hal": "dolu",
+   "baslik": "Paket Alımları — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-paket-form.html",
+   "rota": "/yonetim/paket-form",
+   "hal": "dolu",
+   "baslik": "Yeni paket · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-paketler.html",
+   "rota": "/yonetim/paketler",
+   "hal": "dolu",
+   "baslik": "Paketler & Özellikler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-puf-noktalari.html",
+   "rota": "/yonetim/puf-noktalari",
+   "hal": "dolu",
+   "baslik": "Püf Noktaları · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-puf-noktalari-form.html",
+   "rota": "/yonetim/puf-noktalari-form",
+   "hal": "dolu",
+   "baslik": "Yeni püf noktası · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-raporlar.html",
+   "rota": "/yonetim/raporlar",
+   "hal": "dolu",
+   "baslik": "Raporlar · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-reklam.html",
+   "rota": "/yonetim/reklam",
+   "hal": "dolu",
+   "baslik": "Reklam & Sponsorluk · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-reklam-alan-form.html",
+   "rota": "/yonetim/reklam-alan-form",
+   "hal": "dolu",
+   "baslik": "Yeni reklam alanı · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-reklam-kampanya-form.html",
+   "rota": "/yonetim/reklam-kampanya-form",
+   "hal": "dolu",
+   "baslik": "Yeni kampanya · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-reklam-teklifleri.html",
+   "rota": "/yonetim/reklam-teklifleri",
+   "hal": "dolu",
+   "baslik": "Reklam Teklifleri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-rozet-form.html",
+   "rota": "/yonetim/rozet-form",
+   "hal": "dolu",
+   "baslik": "Yeni rozet · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-rozetler.html",
+   "rota": "/yonetim/rozetler",
+   "hal": "dolu",
+   "baslik": "Rozetler ve Kademeler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-saklama-sureleri.html",
+   "rota": "/yonetim/saklama-sureleri",
+   "hal": "dolu",
+   "baslik": "Saklama Süreleri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-saklama-suresi-form.html",
+   "rota": "/yonetim/saklama-suresi-form",
+   "hal": "dolu",
+   "baslik": "Yeni saklama süresi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sayfa-form.html",
+   "rota": "/yonetim/sayfa-form",
+   "hal": "dolu",
+   "baslik": "Yeni sayfa · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sayfalar.html",
+   "rota": "/yonetim/sayfalar",
+   "hal": "dolu",
+   "baslik": "Sayfalar ve SEO · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sef-abonelik-form.html",
+   "rota": "/yonetim/sef-abonelik-form",
+   "hal": "dolu",
+   "baslik": "Yeni şef abonelik planı · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sef-abonelikleri.html",
+   "rota": "/yonetim/sef-abonelikleri",
+   "hal": "dolu",
+   "baslik": "Şef Abonelikleri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sefler-form.html",
+   "rota": "/yonetim/sefler-form",
+   "hal": "dolu",
+   "baslik": "Şef profili · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sistem-durumu.html",
+   "rota": "/yonetim/sistem-durumu",
+   "hal": "dolu",
+   "baslik": "Sistem Durumu · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sofra-duzeni.html",
+   "rota": "/yonetim/sofra-duzeni",
+   "hal": "dolu",
+   "baslik": "Sofra Düzeni — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sofra-duzeni-form.html",
+   "rota": "/yonetim/sofra-duzeni-form",
+   "hal": "dolu",
+   "baslik": "Yeni sofra düzeni · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sozluk.html",
+   "rota": "/yonetim/sozluk",
+   "hal": "dolu",
+   "baslik": "Mutfak Sözlüğü · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sozluk-form.html",
+   "rota": "/yonetim/sozluk-form",
+   "hal": "dolu",
+   "baslik": "Yeni terim · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sss.html",
+   "rota": "/yonetim/sss",
+   "hal": "dolu",
+   "baslik": "Sıkça Sorulan Sorular — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sss-form.html",
+   "rota": "/yonetim/sss-form",
+   "hal": "dolu",
+   "baslik": "Yeni soru — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-sss-konu-form.html",
+   "rota": "/yonetim/sss-konu-form",
+   "hal": "dolu",
+   "baslik": "Yeni konu — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-taksonomi.html",
+   "rota": "/yonetim/taksonomi",
+   "hal": "dolu",
+   "baslik": "Taksonomi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-taksonomi-form.html",
+   "rota": "/yonetim/taksonomi-form",
+   "hal": "dolu",
+   "baslik": "Yeni kategori · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-tarifler.html",
+   "rota": "/yonetim/tarifler",
+   "hal": "dolu",
+   "baslik": "Tarif Kütüphanesi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-tarifler--bos.html",
+   "rota": "/yonetim/tarifler?ara=zzzzqqq",
+   "hal": "bos",
+   "baslik": "Tarif Kütüphanesi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-tarifler--salt-okunur.html",
+   "rota": "/yonetim/tarifler",
+   "hal": "salt-okunur",
+   "baslik": "Tarif Kütüphanesi · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-tarifler-form.html",
+   "rota": "/yonetim/tarifler-form",
+   "hal": "dolu",
+   "baslik": "Yeni tarif · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-uye-detay.html",
+   "rota": "/yonetim/uye-detay/1",
+   "hal": "dolu",
+   "baslik": "Demo Üye · Üyeler — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-uye-form.html",
+   "rota": "/yonetim/uye-form/1",
+   "hal": "dolu",
+   "baslik": "Üye düzenle — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-uyeler.html",
+   "rota": "/yonetim/uyeler",
+   "hal": "dolu",
+   "baslik": "Üyeler — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-uyeler--bos.html",
+   "rota": "/yonetim/uyeler?ara=zzzzqqq",
+   "hal": "bos",
+   "baslik": "Üyeler — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-video.html",
+   "rota": "/yonetim/video",
+   "hal": "dolu",
+   "baslik": "Gastro TV — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-video-form.html",
+   "rota": "/yonetim/video-form",
+   "hal": "dolu",
+   "baslik": "Yeni video · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-video-kurgu.html",
+   "rota": "/yonetim/video-kurgu",
+   "hal": "dolu",
+   "baslik": "Seri kurgusu · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-video-seri.html",
+   "rota": "/yonetim/video-seri",
+   "hal": "dolu",
+   "baslik": "Gastro TV — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-video-seri-form.html",
+   "rota": "/yonetim/video-seri-form",
+   "hal": "dolu",
+   "baslik": "Yeni seri · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-yasal.html",
+   "rota": "/yonetim/yasal",
+   "hal": "dolu",
+   "baslik": "Yasal Metinler · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-yasal-form.html",
+   "rota": "/yonetim/yasal-form",
+   "hal": "dolu",
+   "baslik": "Yeni yasal metin · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-yemek-modu.html",
+   "rota": "/yonetim/yemek-modu",
+   "hal": "dolu",
+   "baslik": "Ne Pişirsem? — Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-yemek-modu-form.html",
+   "rota": "/yonetim/yemek-modu-form",
+   "hal": "dolu",
+   "baslik": "Yeni mod · Dada Gourmet Yönetim"
+  },
+  {
+   "dosya": "admin-yetkisiz.html",
+   "rota": "/yonetim/uyeler",
+   "hal": "dolu",
+   "baslik": "Üyeler · Dada Gourmet Yönetim"
+  }
+ ],
+ "kapali_ekranlar": [
+  {
+   "ekran": "admin-bildirim",
+   "yol": "/yonetim/bildirim",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-bildirim-form",
+   "yol": "/yonetim/bildirim-form",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-dil-ceviri",
+   "yol": "/yonetim/dil-ceviri",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-duyurular",
+   "yol": "/yonetim/duyurular",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-formlar",
+   "yol": "/yonetim/formlar",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-iletisim-kayitlari",
+   "yol": "/yonetim/iletisim-kayitlari",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-medya",
+   "yol": "/yonetim/medya",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-onur-listesi",
+   "yol": "/yonetim/onur-listesi",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-onur-listesi-form",
+   "yol": "/yonetim/onur-listesi-form",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-sablon-form",
+   "yol": "/yonetim/sablon-form",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-sefler",
+   "yol": "/yonetim/sefler",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-sistem-bildirimleri",
+   "yol": "/yonetim/sistem-bildirimleri",
+   "son": "/yonetim/genel-bakis"
+  },
+  {
+   "ekran": "admin-yonlendirmeler",
+   "yol": "/yonetim/yonlendirmeler",
+   "son": "/yonetim/genel-bakis"
+  }
+ ],
+ "alinamayan_ekranlar": [
+  {
+   "ekran": "admin-destek",
+   "yol": "/yonetim/destek",
+   "kod": 500
+  },
+  {
+   "ekran": "admin-icerik-onaylari",
+   "yol": "/yonetim/icerik-onaylari",
+   "kod": 500
+  }
+ ],
+ "kopyalanamayan_varliklar": [
+  "varliklar/img/dadagourmet-paylasim.png",
+  "varliklar/storage/pagedef/mutfaga-giris/liste/kPAi6mqcCnvpeieziNH2pA4vzbUywk4a8PAUxVTw.webp"
+ ],
+ "not": "Örnek veridir. Kişi adları, e-postalar, IP ve telefonlar değiştirildi. Görseller boşaltıldı. tasks/reklam-donor/dom bu sete girmedi."
+}

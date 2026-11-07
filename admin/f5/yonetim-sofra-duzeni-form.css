@@ -1,0 +1,15 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   admin-sofra-duzeni-form · panel form standardı (patron, marka modülleri 05)
+   ───────────────────────────────────────────────────────────────────────
+   ADIM AÇIKLAMASI YALNIZ KALIN VE İTALİK TAŞIR. Kurulum sihirbazı adım
+   metnini tek paragraf basar ve yalnız <strong>/<em> açar
+   (`GuvenliZenginMetin::vurgu`); liste ve bağlantı orada düz metne döner.
+   Kitin sade editörü bu iki düğme grubunu da taşıyor; bu alanda gizlenir
+   ki basılan düğmenin sonucu kaydedilince kaybolmasın. Sunucu aynı kuralı
+   uygular (`SofraDuzeniFormu::vurguMetni`): yapıştırılan liste de düz
+   metne iner. Editörün kabı textarea'nın hemen ardından gelir.
+   ═══════════════════════════════════════════════════════════════════════ */
+.yetkili [data-sofra-vurgu] + .tox .tox-toolbar__group:has([data-mce-name="bullist"]),
+.yetkili [data-sofra-vurgu] + .tox .tox-toolbar__group:has([data-mce-name="link"]){
+  display:none;
+}

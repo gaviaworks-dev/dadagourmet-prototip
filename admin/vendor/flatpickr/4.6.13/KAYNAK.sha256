@@ -1,0 +1,8 @@
+# kaynak: https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/ — bayt kopya (curl, 2026-10-19), panel plan §1.1 / karar K4; l10n/de·es·ru 2026-10-25 (revize m.6, üye/public tarih seçicisi)
+# biçim: <sha256>  <yol>; doğrulama: grep -v '^#' KAYNAK.sha256 | shasum -a 256 -c
+1b34a42552c96f10e4dfaaa4a367276b03868aacff63c1ac42ffe331352bc754  flatpickr.min.css
+1eeab1cb779471a0b0aaa93dd91c2eb1aa537d696f01ab05ea9dabc55e8525a1  flatpickr.min.js
+d14f62d02aa45f08d81f271f8b8d99d094a9f738096e788fc8c69a341d094c5a  l10n/tr.js
+8bcf8bfb7d68b2c8b99d2082257c5ef523c8c1afc62c94f6aa9aeb6fb77b9338  l10n/de.js
+1b96fff57937da386abf4186e9970d6a53d0fa587f00d1062c7615e812e4b08c  l10n/es.js
+e1043834bf163481f328858bd4b39cb267e276a2a285d076790799047b014f9d  l10n/ru.js

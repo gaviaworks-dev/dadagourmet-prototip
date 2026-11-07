@@ -1,0 +1,472 @@
+<!DOCTYPE html><html lang="tr" class="kit-ipucu-js" data-uye-govde="1" data-kabuk-kimlik="yazildi" data-zil-sayaci="sifir"><head><meta name="robots" content="noindex,nofollow"><link rel="stylesheet" href="kabuk/kabuk-kimlik.css"><link rel="stylesheet" href="kabuk/zil-sayaci.css"><link rel="stylesheet" href="kabuk/baslik-zemin.css"><link rel="stylesheet" href="kabuk/kart-standart.css"><link rel="stylesheet" href="kabuk/baslik-revize.css"><link rel="stylesheet" href="kabuk/banner-standart.css"><link rel="stylesheet" href="kabuk/magaza-rozeti.css"><link rel="stylesheet" href="kabuk/altbilgi-marka.css"><link rel="stylesheet" href="kabuk/ust-serit-inert.css"><link rel="stylesheet" href="kabuk/gorus-ek.css"><link rel="stylesheet" href="kabuk/basari-bildirimi.css"><link rel="stylesheet" href="kabuk/cekmece-alt-menu.css"><link rel="stylesheet" href="f6/tarif-bildirim.css"><link rel="stylesheet" href="kabuk/menu-gruplari.css"><script src="f5/yonetim-olcu-birimleri-form.js" defer=""></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Yeni dönüşüm · Dada Gourmet Yönetim</title>
+<link rel="stylesheet" href="kanon/tokenlar.css">
+<link rel="stylesheet" href="kanon/markalar/gourmet.css">
+<link rel="stylesheet" href="kanon/bilesenler.css">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<!-- ADMIN-KIT:CSS:BAS -->
+<link rel="stylesheet" href="vendor/flatpickr/4.6.13/flatpickr.min.css">
+<link rel="stylesheet" href="kanon/admin.css">
+<!-- ADMIN-KIT:CSS:SON -->
+<!-- GASTRO-EK:CSS:BAS -->
+<link rel="stylesheet" href="panel/gastro-ek.css">
+<link rel="stylesheet" href="panel/gastro-ek-a.css">
+<link rel="stylesheet" href="panel/gastro-ek-b.css">
+<link rel="stylesheet" href="panel/gastro-ek-c.css">
+<link rel="stylesheet" href="panel/gastro-ek-d.css">
+<!-- GASTRO-EK:CSS:SON -->
+
+<link rel="stylesheet" href="f5/yonetim-sayfa-form.css">
+<script src="f5/form-hata-kurtarma.js"></script></head>
+<body class="yetkili is-auth" data-marka="gourmet" style="--kit-cubuk-h: 69px;" data-roles="kullanici yonetici"><aside class="panel-ray" aria-label="Marka rayı">
+  <a class="panel-ray-ikon" href="#" data-eko="fit" aria-label="DadaFit" data-ipucu="Panele geç · DadaFit" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaFit"><i class="fa-solid fa-dumbbell"></i></a>
+  <a class="panel-ray-ikon" href="#" data-eko="gastro" aria-label="DadaGastro" data-ipucu="Panele geç · DadaGastro" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaGastro"><i class="fa-solid fa-utensils"></i></a>
+  <a class="panel-ray-ikon" href="#" data-eko="diet" aria-label="DadaDiet" data-ipucu="Panele geç · DadaDiet" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaDiet"><i class="fa-solid fa-heart-pulse"></i></a>
+  <a class="panel-ray-ikon aktif" href="#" data-eko="gourmet" aria-label="DadaGourmet" data-ipucu="Panele geç · DadaGourmet" data-ipucu-eylem="Panele geç" data-ipucu-nesne="DadaGourmet"><i class="fa-solid fa-map-location-dot"></i></a>
+  <div class="panel-ray-alt">
+<!-- ADMIN-KIT:IMZA:BAS -->
+    <a class="panel-ray-imza" href="https://gaviaworks.com" target="_blank" rel="noopener" aria-label="Gaviaworks — gaviaworks.com" data-ipucu="Yeni sekmede aç · Gaviaworks" data-ipucu-eylem="Yeni sekmede aç" data-ipucu-nesne="Gaviaworks">
+      <span class="yalniz-okuyucu">Gaviaworks</span>
+    </a>
+<!-- ADMIN-KIT:IMZA:SON -->
+  </div>
+</aside><nav class="panel-menu" id="panelMenu" aria-label="Modüller">
+<!-- ADMIN-KIT:KABUK:BAS -->
+  <div class="panel-menu-bas">
+    <a class="panel-marka" href="admin-genel-bakis.html" aria-label="DadaGourmet yönetim paneli">
+      <span class="yalniz-okuyucu">DadaGourmet · Yönetim paneli</span>
+    </a>
+  </div>
+  <button type="button" class="panel-katla" aria-pressed="false" aria-label="Menüyü daralt" data-ipucu-eylem="Daralt" data-ipucu-nesne="Menü" data-ipucu="Daralt · Menü"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+<!-- ADMIN-KIT:KABUK:SON -->
+  <div class="panel-menu-govde">
+
+    <div class="panel-menu-bolum">01 Genel</div>
+    <a class="panel-menu-link" href="admin-genel-bakis.html" data-ipucu="Git · Genel Bakış" data-ipucu-eylem="Git" data-ipucu-nesne="Genel Bakış"><i class="fa-solid fa-gauge-high"></i>Genel Bakış</a>
+    <a class="panel-menu-link" href="admin-sayfalar.html" data-ipucu="Git · Sayfalar &amp; SEO" data-ipucu-eylem="Git" data-ipucu-nesne="Sayfalar &amp; SEO"><i class="fa-solid fa-file-lines"></i>Sayfalar &amp; SEO</a>
+    <a class="panel-menu-link" href="admin-taksonomi.html" data-ipucu="Git · Taksonomi" data-ipucu-eylem="Git" data-ipucu-nesne="Taksonomi"><i class="fa-solid fa-tags"></i>Taksonomi</a>
+    <a class="panel-menu-link" href="admin-arama-yonetimi.html" data-ipucu="Git · Arama Yönetimi" data-ipucu-eylem="Git" data-ipucu-nesne="Arama Yönetimi"><i class="fa-solid fa-magnifying-glass"></i>Arama Yönetimi</a>
+
+    <div class="panel-menu-bolum">Marka modülleri</div>
+    <a class="panel-menu-link" href="admin-tarifler.html" data-ipucu="Git · Tarifler" data-ipucu-eylem="Git" data-ipucu-nesne="Tarifler"><i class="fa-solid fa-utensils"></i>Tarifler</a>
+    <a class="panel-menu-link" href="admin-puf-noktalari.html" data-ipucu="Git · Püf Noktaları" data-ipucu-eylem="Git" data-ipucu-nesne="Püf Noktaları"><i class="fa-solid fa-lightbulb"></i>Püf Noktaları</a>
+    <div class="menu-grup" data-menu-grup="mutfak-sirlari" data-aktif="">
+      <button type="button" class="menu-grup-bas" id="menu-grup-mutfak-sirlari" aria-expanded="true"><i class="fa-solid fa-kitchen-set" aria-hidden="true"></i><span class="menu-grup-ad">Mutfak Sırları</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-mutfak-sirlari" data-baslik="Mutfak Sırları">
+        <a class="panel-menu-link" href="admin-mutfaga-giris.html" data-ipucu="Git · Mutfağa Giriş" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfağa Giriş"><i class="fa-solid fa-graduation-cap"></i>Mutfağa Giriş</a>
+        <a class="panel-menu-link" href="admin-ansiklopedi.html" data-ipucu="Git · Mutfak Ansiklopedisi" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfak Ansiklopedisi"><i class="fa-solid fa-seedling"></i>Mutfak Ansiklopedisi</a>
+        <a class="panel-menu-link" href="admin-sozluk.html" data-ipucu="Git · Mutfak Sözlüğü" data-ipucu-eylem="Git" data-ipucu-nesne="Mutfak Sözlüğü"><i class="fa-solid fa-book-open"></i>Mutfak Sözlüğü</a>
+        <a class="panel-menu-link aktif" aria-current="page" href="admin-olcu-birimleri.html" data-ipucu="Git · Ölçü Birimleri" data-ipucu-eylem="Git" data-ipucu-nesne="Ölçü Birimleri"><i class="fa-solid fa-ruler-combined"></i>Ölçü Birimleri</a>
+        <a class="panel-menu-link" href="admin-sofra-duzeni.html" data-ipucu="Git · Sofra Düzeni" data-ipucu-eylem="Git" data-ipucu-nesne="Sofra Düzeni"><i class="fa-solid fa-champagne-glasses"></i>Sofra Düzeni</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-video.html" data-ipucu="Git · Gastro TV" data-ipucu-eylem="Git" data-ipucu-nesne="Gastro TV"><i class="fa-solid fa-clapperboard"></i>Gastro TV</a>
+    <a class="panel-menu-link" href="admin-yemek-modu.html" data-ipucu="Git · Ne Pişirsem?" data-ipucu-eylem="Git" data-ipucu-nesne="Ne Pişirsem?"><i class="fa-solid fa-wand-magic-sparkles"></i>Ne Pişirsem?</a>
+
+    <div class="panel-menu-bolum">02 Operasyon</div>
+    <a class="panel-menu-link" href="admin-yetkisiz.html" data-ipucu="Git · Üyeler" data-ipucu-eylem="Git" data-ipucu-nesne="Üyeler"><i class="fa-solid fa-users"></i>Üyeler</a>
+    <div class="menu-grup" data-menu-grup="satis-odemeler">
+      <button type="button" class="menu-grup-bas" id="menu-grup-satis-odemeler" aria-expanded="true"><i class="fa-solid fa-cash-register" aria-hidden="true"></i><span class="menu-grup-ad">Satış &amp; Ödemeler</span><span class="menu-grup-toplam">1</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-satis-odemeler" data-baslik="Satış &amp; Ödemeler">
+        <a class="panel-menu-link" href="admin-paket-alimlari.html" data-ipucu="Git · Paket Alımları" data-ipucu-eylem="Git" data-ipucu-nesne="Paket Alımları"><i class="fa-solid fa-credit-card"></i>Paket Alımları</a>
+        <a class="panel-menu-link" href="admin-sef-abonelikleri.html" data-ipucu="Git · Şef Abonelikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Şef Abonelikleri"><i class="fa-solid fa-hand-holding-dollar"></i>Şef Abonelikleri</a>
+        <a class="panel-menu-link" href="admin-odemeler.html" data-ipucu="Git · Ödemeler" data-ipucu-eylem="Git" data-ipucu-nesne="Ödemeler"><i class="fa-solid fa-money-bill-wave"></i>Ödemeler</a>
+        <a class="panel-menu-link" href="admin-faturalar.html" data-ipucu="Git · Faturalar" data-ipucu-eylem="Git" data-ipucu-nesne="Faturalar"><i class="fa-solid fa-file-invoice"></i>Faturalar<span class="sayac">1</span></a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="destek">
+      <button type="button" class="menu-grup-bas" id="menu-grup-destek" aria-expanded="true"><i class="fa-solid fa-headset" aria-hidden="true"></i><span class="menu-grup-ad">Destek</span><span class="menu-grup-toplam">8</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-destek" data-baslik="Destek">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Destek Talepleri" data-ipucu-eylem="Git" data-ipucu-nesne="Destek Talepleri"><i class="fa-solid fa-life-ring"></i>Destek Talepleri<span class="sayac">8</span></a>
+        <a class="panel-menu-link" href="admin-geri-bildirimler.html" data-ipucu="Git · Geri Bildirimler" data-ipucu-eylem="Git" data-ipucu-nesne="Geri Bildirimler"><i class="fa-solid fa-comment-dots"></i>Geri Bildirimler<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-reklam-teklifleri.html" data-ipucu="Git · Reklam Teklifleri" data-ipucu-eylem="Git" data-ipucu-nesne="Reklam Teklifleri"><i class="fa-solid fa-bullhorn"></i>Reklam Teklifleri<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-sss.html" data-ipucu="Git · Sıkça Sorulan Sorular" data-ipucu-eylem="Git" data-ipucu-nesne="Sıkça Sorulan Sorular"><i class="fa-solid fa-circle-question"></i>Sıkça Sorulan Sorular</a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="icerik-denetimi">
+      <button type="button" class="menu-grup-bas" id="menu-grup-icerik-denetimi" aria-expanded="false"><i class="fa-solid fa-clipboard-check" aria-hidden="true"></i><span class="menu-grup-ad">İçerik Denetimi</span><span class="menu-grup-toplam" hidden="">0</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-icerik-denetimi" data-baslik="İçerik Denetimi" hidden="">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · İçerik Onayları" data-ipucu-eylem="Git" data-ipucu-nesne="İçerik Onayları"><i class="fa-solid fa-circle-check"></i>İçerik Onayları<span class="sayac" hidden="">0</span></a>
+        <a class="panel-menu-link" href="admin-moderasyon.html" data-ipucu="Git · Moderasyon" data-ipucu-eylem="Git" data-ipucu-nesne="Moderasyon"><i class="fa-solid fa-shield-halved"></i>Moderasyon<span class="sayac" hidden="">0</span></a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-ceviri-eksikleri.html" data-ipucu="Git · Çeviri Eksikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Çeviri Eksikleri"><i class="fa-solid fa-language"></i>Çeviri Eksikleri</a>
+    <a class="panel-menu-link" href="admin-rozetler.html" data-ipucu="Git · Rozetler &amp; Kademeler" data-ipucu-eylem="Git" data-ipucu-nesne="Rozetler &amp; Kademeler"><i class="fa-solid fa-medal"></i>Rozetler &amp; Kademeler</a>
+    <div class="menu-grup" data-menu-grup="mobil-uygulama">
+      <button type="button" class="menu-grup-bas" id="menu-grup-mobil-uygulama" aria-expanded="true"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i><span class="menu-grup-ad">Mobil Uygulama</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-mobil-uygulama" data-baslik="Mobil Uygulama">
+        <a class="panel-menu-link" href="admin-mobil-ayarlar.html" data-ipucu="Git · Mobil Ayarlar" data-ipucu-eylem="Git" data-ipucu-nesne="Mobil Ayarlar"><i class="fa-solid fa-mobile-screen"></i>Mobil Ayarlar</a>
+        <a class="panel-menu-link" href="admin-ai-isleri.html" data-ipucu="Git · Yapay Zekâ" data-ipucu-eylem="Git" data-ipucu-nesne="Yapay Zekâ"><i class="fa-solid fa-wand-magic-sparkles"></i>Yapay Zekâ</a>
+        <a class="panel-menu-link" href="admin-saklama-sureleri.html" data-ipucu="Git · Saklama Süreleri" data-ipucu-eylem="Git" data-ipucu-nesne="Saklama Süreleri"><i class="fa-solid fa-snowflake"></i>Saklama Süreleri</a>
+        <a class="panel-menu-link" href="admin-barkod-urunleri.html" data-ipucu="Git · Barkod Kataloğu" data-ipucu-eylem="Git" data-ipucu-nesne="Barkod Kataloğu"><i class="fa-solid fa-barcode"></i>Barkod Kataloğu</a>
+        <a class="panel-menu-link" href="admin-dolabim-istatistik.html" data-ipucu="Git · Dolabım İstatistikleri" data-ipucu-eylem="Git" data-ipucu-nesne="Dolabım İstatistikleri"><i class="fa-solid fa-chart-pie"></i>Dolabım İstatistikleri</a>
+        <a class="panel-menu-link" href="admin-acilis-vitrini.html" data-ipucu="Git · Açılış Vitrini" data-ipucu-eylem="Git" data-ipucu-nesne="Açılış Vitrini"><i class="fa-solid fa-images"></i>Açılış Vitrini</a>
+      </div>
+    </div>
+    <div class="menu-grup" data-menu-grup="kids">
+      <button type="button" class="menu-grup-bas" id="menu-grup-kids" aria-expanded="true"><i class="fa-solid fa-baby-carriage" aria-hidden="true"></i><span class="menu-grup-ad">Dada Gourmet Kids</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-kids" data-baslik="Dada Gourmet Kids">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Tarifleri" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Tarifleri"><i class="fa-solid fa-baby"></i>Kids Tarifleri</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Bebek Dolabı Riskli Liste" data-ipucu-eylem="Git" data-ipucu-nesne="Bebek Dolabı Riskli Liste"><i class="fa-solid fa-triangle-exclamation"></i>Bebek Dolabı Riskli Liste</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Malzeme Sözlüğü" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Malzeme Sözlüğü"><i class="fa-solid fa-tags"></i>Kids Malzeme Sözlüğü</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Dönemler" data-ipucu-eylem="Git" data-ipucu-nesne="Dönemler"><i class="fa-solid fa-seedling"></i>Dönemler</a>
+        <a class="panel-menu-link" href="admin-kids__besinler.html" data-ipucu="Git · Besinler" data-ipucu-eylem="Git" data-ipucu-nesne="Besinler"><i class="fa-solid fa-carrot"></i>Besinler</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Güvenli Kesim" data-ipucu-eylem="Git" data-ipucu-nesne="Güvenli Kesim"><i class="fa-solid fa-utensils"></i>Güvenli Kesim</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Mevsim Takvimi" data-ipucu-eylem="Git" data-ipucu-nesne="Mevsim Takvimi"><i class="fa-solid fa-calendar-days"></i>Mevsim Takvimi</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Rehber Yazıları" data-ipucu-eylem="Git" data-ipucu-nesne="Rehber Yazıları"><i class="fa-solid fa-book-open"></i>Rehber Yazıları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Uzmanlar ve İncelemeler" data-ipucu-eylem="Git" data-ipucu-nesne="Uzmanlar ve İncelemeler"><i class="fa-solid fa-user-doctor"></i>Uzmanlar ve İncelemeler</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kids Vitrini" data-ipucu-eylem="Git" data-ipucu-nesne="Kids Vitrini"><i class="fa-solid fa-star"></i>Kids Vitrini</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Araç Verileri" data-ipucu-eylem="Git" data-ipucu-nesne="Araç Verileri"><i class="fa-solid fa-calculator"></i>Araç Verileri</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-log.html" data-ipucu="Git · Log Kayıtları" data-ipucu-eylem="Git" data-ipucu-nesne="Log Kayıtları"><i class="fa-solid fa-list-check"></i>Log Kayıtları</a>
+    <div class="menu-grup" data-menu-grup="health">
+      <button type="button" class="menu-grup-bas" id="menu-grup-health" aria-expanded="false"><i class="fa-solid fa-staff-snake" aria-hidden="true"></i><span class="menu-grup-ad">Dada Health</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-health" data-baslik="Dada Health" hidden="">
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Modlar" data-ipucu-eylem="Git" data-ipucu-nesne="Modlar"><i class="fa-solid fa-heart-pulse"></i>Modlar</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Bilgilendirme Yazıları" data-ipucu-eylem="Git" data-ipucu-nesne="Bilgilendirme Yazıları"><i class="fa-solid fa-book-medical"></i>Bilgilendirme Yazıları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Health SSS" data-ipucu-eylem="Git" data-ipucu-nesne="Health SSS"><i class="fa-solid fa-circle-question"></i>Health SSS</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · İkame Kartları" data-ipucu-eylem="Git" data-ipucu-nesne="İkame Kartları"><i class="fa-solid fa-right-left"></i>İkame Kartları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Kurumlar" data-ipucu-eylem="Git" data-ipucu-nesne="Kurumlar"><i class="fa-solid fa-building-columns"></i>Kurumlar</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Tarif İstisnaları" data-ipucu-eylem="Git" data-ipucu-nesne="Tarif İstisnaları"><i class="fa-solid fa-list-check"></i>Tarif İstisnaları</a>
+        <a class="panel-menu-link" href="#" data-ipucu="Git · Malzeme Kuyruğu" data-ipucu-eylem="Git" data-ipucu-nesne="Malzeme Kuyruğu"><i class="fa-solid fa-carrot"></i>Malzeme Kuyruğu</a>
+      </div>
+    </div>
+
+    <div class="panel-menu-bolum">03 Yapılandırma</div>
+    <a class="panel-menu-link" href="admin-menu.html" data-ipucu="Git · Menü &amp; Navigasyon" data-ipucu-eylem="Git" data-ipucu-nesne="Menü &amp; Navigasyon"><i class="fa-solid fa-bars"></i>Menü &amp; Navigasyon</a>
+    <a class="panel-menu-link" href="admin-yasal.html" data-ipucu="Git · Yasal Metinler" data-ipucu-eylem="Git" data-ipucu-nesne="Yasal Metinler"><i class="fa-solid fa-scale-balanced"></i>Yasal Metinler</a>
+    <div class="menu-grup" data-menu-grup="satis-ayarlari">
+      <button type="button" class="menu-grup-bas" id="menu-grup-satis-ayarlari" aria-expanded="true"><i class="fa-solid fa-store" aria-hidden="true"></i><span class="menu-grup-ad">Satış Ayarları</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-satis-ayarlari" data-baslik="Satış Ayarları">
+        <a class="panel-menu-link" href="admin-paketler.html" data-ipucu="Git · Paketler &amp; Özellikler" data-ipucu-eylem="Git" data-ipucu-nesne="Paketler &amp; Özellikler"><i class="fa-solid fa-layer-group"></i>Paketler &amp; Özellikler</a>
+        <a class="panel-menu-link" href="admin-kuponlar.html" data-ipucu="Git · Kuponlar" data-ipucu-eylem="Git" data-ipucu-nesne="Kuponlar"><i class="fa-solid fa-ticket"></i>Kuponlar</a>
+      </div>
+    </div>
+    <a class="panel-menu-link" href="admin-reklam.html" data-ipucu="Git · Reklam &amp; Sponsorluk" data-ipucu-eylem="Git" data-ipucu-nesne="Reklam &amp; Sponsorluk"><i class="fa-solid fa-bullhorn"></i>Reklam &amp; Sponsorluk</a>
+    <a class="panel-menu-link" href="admin-raporlar.html" data-ipucu="Git · Raporlar" data-ipucu-eylem="Git" data-ipucu-nesne="Raporlar"><i class="fa-solid fa-chart-line"></i>Raporlar</a>
+    <a class="panel-menu-link" href="admin-ayarlar.html" data-ipucu="Git · Ayarlar" data-ipucu-eylem="Git" data-ipucu-nesne="Ayarlar"><i class="fa-solid fa-sliders"></i>Ayarlar</a>
+    <div class="menu-grup" data-menu-grup="sistem">
+      <button type="button" class="menu-grup-bas" id="menu-grup-sistem" aria-expanded="true"><i class="fa-solid fa-server" aria-hidden="true"></i><span class="menu-grup-ad">Sistem</span><i class="fa-solid fa-chevron-down menu-grup-ok" aria-hidden="true"></i></button>
+      <div class="menu-grup-govde" role="group" aria-labelledby="menu-grup-sistem" data-baslik="Sistem">
+        <a class="panel-menu-link" href="admin-entegrasyonlar.html" data-ipucu="Git · Entegrasyonlar" data-ipucu-eylem="Git" data-ipucu-nesne="Entegrasyonlar"><i class="fa-solid fa-plug"></i>Entegrasyonlar</a>
+        <a class="panel-menu-link" href="admin-gorevler.html" data-ipucu="Git · Görevler &amp; Zamanlanmış İşlemler" data-ipucu-eylem="Git" data-ipucu-nesne="Görevler &amp; Zamanlanmış İşlemler"><i class="fa-solid fa-clock"></i>Görevler &amp; Zamanlanmış İşlemler</a>
+        <a class="panel-menu-link" href="admin-sistem-durumu.html" data-ipucu="Git · Sistem Durumu" data-ipucu-eylem="Git" data-ipucu-nesne="Sistem Durumu"><i class="fa-solid fa-heart-pulse"></i>Sistem Durumu</a>
+      </div>
+    </div>
+
+  </div>
+  <div class="panel-menu-alt">
+    <a class="panel-menu-link" href="#" data-ipucu="Gör · Site" data-ipucu-eylem="Gör" data-ipucu-nesne="Site"><i class="fa-solid fa-arrow-up-right-from-square"></i>Siteyi gör</a>
+  </div>
+</nav><script data-menu-konum="">(function () {
+  'use strict';
+
+  var KONUM = 'dm-panel-menu-konum';
+  var GRUPLAR = 'dm-panel-menu-gruplar';
+  var govde = document.querySelector('.panel-menu-govde');
+  if (!govde) return;
+  var kok = document.body;
+  var cekmece = window.matchMedia('(max-width:1100px)');   // kanon §75i; `menu-gruplari.js` ile aynı
+
+  function oku(anahtar) {
+    try { return JSON.parse(sessionStorage.getItem(anahtar) || 'null'); } catch (e) { return null; }
+  }
+  function kip() {
+    if (cekmece.matches) return 'cekmece';
+    return kok.classList.contains('panel-katli') ? 'dar' : 'genis';
+  }
+
+  // 1 · dar kip
+  try { if (localStorage.getItem('dm-admin-menu-katli') === '1') kok.classList.add('panel-katli'); } catch (e) { /* özel pencere */ }
+
+  // 2 · gruplar
+  var gruplar = oku(GRUPLAR);
+  if (gruplar && typeof gruplar === 'object') {
+    govde.querySelectorAll('.menu-grup').forEach(function (grup) {
+      var acik = gruplar[grup.getAttribute('data-menu-grup')];
+      if (typeof acik !== 'boolean' || grup.hasAttribute('data-aktif')) return;
+      var bas = grup.querySelector(':scope > .menu-grup-bas');
+      var g = grup.querySelector(':scope > .menu-grup-govde');
+      if (!bas || !g) return;
+      bas.setAttribute('aria-expanded', String(acik));
+      g.hidden = !acik;
+    });
+  }
+
+  // 3 · konum
+  var konum = oku(KONUM);
+  if (konum && konum.kip === kip() && typeof konum.y === 'number') govde.scrollTop = konum.y;
+  var aktif = govde.querySelector('a.panel-menu-link.aktif');
+  if (aktif && !aktif.getClientRects().length) {
+    var grup = aktif.closest('.menu-grup');
+    aktif = grup ? grup.querySelector(':scope > .menu-grup-bas') : null;
+  }
+  if (aktif) {
+    var k = govde.getBoundingClientRect();
+    var r = aktif.getBoundingClientRect();
+    if (r.top < k.top) govde.scrollTop -= k.top - r.top;
+    else if (r.bottom > k.bottom) govde.scrollTop += Math.min(r.bottom - k.bottom, r.top - k.top);
+  }
+
+  // 4 · çıkarken
+  window.addEventListener('pagehide', function () {
+    try { sessionStorage.setItem(KONUM, JSON.stringify({ kip: kip(), y: govde.scrollTop })); } catch (e) { /* depo kapalı */ }
+  });
+})();</script><header class="panel-ust">
+  <!-- 🔴 Menünün dar ekrandaki TEK kapısı. ≤1100px'te görünür, geniş
+       ekranda basılmaz (menü zaten orada). -->
+  <button class="panel-ust-dugme panel-ac" type="button" aria-expanded="false" aria-controls="panelMenu" aria-label="Modül menüsünü aç" data-ipucu-eylem="Aç" data-ipucu-nesne="Modül menüsü" data-ipucu="Aç · Modül menüsü">
+    <i class="fa-solid fa-bars" aria-hidden="true"></i>
+  </button>
+  <div class="panel-arama">
+    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+    <input type="search" class="panel-arama-girdi" placeholder="Ekran, kayıt ya da kişi ara" role="combobox" autocomplete="off" aria-label="Yönetimde ara" aria-expanded="false" aria-controls="ustAramaAcilir">
+    <div class="acilir-yuzey" id="ustAramaAcilir" role="listbox" aria-label="Arama sonuçları" hidden="">
+      <div class="acilir-bas">Sonuçlar</div>
+      <a class="acilir-kalem" href="admin-yetkisiz.html" role="option"><i class="fa-solid fa-users"></i>Üyeler<span class="yan">Modül</span></a>
+      <a class="acilir-kalem" href="admin-odemeler.html" role="option"><i class="fa-solid fa-credit-card"></i>Ödemeler<span class="yan">Modül</span></a>
+    </div>
+  </div>
+  <div class="panel-ust-sag">
+    <a class="panel-ust-dugme" href="#" aria-label="Yardım" data-ipucu-eylem="Aç" data-ipucu-nesne="Yardım" data-ipucu="Aç · Yardım"><i class="fa-solid fa-circle-question"></i></a>
+    <div class="acilir-kap">
+      <button class="panel-ust-ben" type="button" aria-expanded="false" aria-controls="hesapAcilir">
+        <span class="kisi-avatar" aria-hidden="true">ÖÜ</span>
+        <span><span class="ad">Yönetim Hesabı</span><span class="rol">Yönetici</span></span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </button>
+      <!-- 🔴 BU YÜZEY EKSİKTİ. Düğme `aria-controls="hesapAcilir"` bildiriyordu
+           ama öyle bir eleman yoktu: ekran okuyucuya var olmayan bir açılır
+           vaat ediliyordu. Davranış sınaması yakaladı. -->
+      <div class="acilir-yuzey saga" id="hesapAcilir" role="menu" aria-label="Hesap" hidden="">
+        <div class="acilir-bas">Yönetim Hesabı</div>
+        <a class="acilir-kalem" href="#" role="menuitem"><i class="fa-solid fa-user"></i>Profilim</a>
+        
+        <a class="acilir-kalem" href="#" role="menuitem"><i class="fa-solid fa-right-from-bracket"></i>Çıkış yap</a>
+      </div>
+    </div>
+  </div>
+</header><main class="panel-govde">
+  <div class="panel-sayfa">
+
+    
+        <a class="geri-bag" href="admin-olcu-birimleri.html">
+      <i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Ölçü Birimleri</a>
+
+    <div class="panel-bas">
+      <div>
+        <h1 id="tfBaslik">Yeni dönüşüm</h1>
+                <p>Bir malzemenin bardak ve kaşık ölçüsünün gram karşılığı. Sitede Ölçü Birimleri sayfasında malzemenin grubunun tablosunda ve dönüştürücüde görünür.</p>
+              </div>
+      <div class="eylem-satiri">
+        <a class="dugme hayalet" id="tfOnizle" href="#" target="_blank" rel="noopener">
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Tabloyu sitede gör</a>
+      <div class="eylem-tasma" hidden=""><button type="button" class="ikon-dugme" aria-haspopup="true" aria-expanded="false" aria-controls="tasma-tfForm" aria-label="Diğer eylemler" data-ipucu-eylem="Aç" data-ipucu-nesne="Diğer eylemler" data-ipucu="Aç · Diğer eylemler"><i class="fa-solid fa-ellipsis" aria-hidden="true"></i></button><div class="eylem-tasma-yuzey" id="tasma-tfForm" hidden=""></div></div></div>
+    </div>
+
+    
+        
+
+    <form novalidate="" method="POST" data-form-standart="" id="tfForm" action="#" data-bildirim="" data-bildirim-tur="basarili">
+      <input type="hidden" name="_token" value="" autocomplete="off"><input type="hidden" name="kayit_id" value="">
+            <div class="form-duzen">
+
+        <!-- ================= ANA KART ================= -->
+        <div class="kart panel">
+                    <div class="form-bolum">
+            <ol class="adim-serit" role="tablist" aria-label="Form bölümleri" data-form-serit="">
+                                          <li role="tab" id="tf-sekme-donusum" aria-controls="tf-pano-donusum" aria-selected="true" tabindex="0" class="aktif">Dönüşüm</li>
+                                          <li role="tab" id="tf-sekme-nitelik" aria-controls="tf-pano-nitelik" aria-selected="false" tabindex="-1">Nitelikler</li>
+                          </ol>
+          </div>
+          <div role="tabpanel" id="tf-pano-donusum" aria-labelledby="tf-sekme-donusum" data-dil-kuruldu="1" data-dil-aktif="tr"><div class="sekmeler dil-sekmeler" role="tablist" aria-label="İçerik dili"><button type="button" class="sekme aktif" role="tab" data-dil-sekme="tr" aria-selected="true" aria-label="Türkçe — 1 alan çevrilmedi">Türkçe<span class="dil-eksik">1</span></button><button type="button" class="sekme" role="tab" data-dil-sekme="en" aria-selected="false" aria-label="İngilizce — 1 alan çevrilmedi">İngilizce<span class="dil-eksik">1</span></button></div>
+
+                    <div class="form-bolum">
+            <h3 class="form-bolum-bas"><i class="fa-solid fa-id-card" aria-hidden="true"></i> Malzeme</h3>
+            <div class="alan-yardim"><span>Listeden bir malzeme seç ya da yeni bir ad yaz. Var olan malzemeye bağlanır; aynı adla ikinci malzeme açılmaz.</span></div>
+            <div class="alan kart-izgara c2">
+              <div class="alan alan-cevrilebilir" data-dil-isaret="tr">
+                <label for="tfAd" class="alan-etiket" data-dil-isaret="tr">Malzeme adı <span class="zorunlu">*</span></label>
+                <input class="alan-girdi" id="tfAd" type="text" maxlength="120" list="dl-malzeme" autocomplete="off" placeholder="Örn. Bulgur" value="" data-dil="" data-dil-ad="ad" data-dil-dizi="0" data-dil-eski-ad="ad" data-dil-su-an="tr"><input type="hidden" data-dil-depo="tr" data-dil-ad="ad" name="ad[tr]" value=""><input type="hidden" data-dil-depo="en" data-dil-ad="ad" name="ad[en]" value="">                                <datalist id="dl-malzeme"><option value="Ahtapot"></option><option value="Alabalık"></option><option value="Ananas"></option><option value="Antrikot"></option><option value="Armut"></option><option value="Arpa"></option><option value="Avokado"></option><option value="Bakla"></option><option value="Barbekü sos"></option><option value="Barbun"></option><option value="Beyaz peynir"></option><option value="Bezelye"></option><option value="Biber"></option><option value="Biberiye"></option><option value="Biftek"></option><option value="Bitkisel süt alternatifleri"></option><option value="Bonfile"></option><option value="Brokoli"></option><option value="Bulgur"></option><option value="Buğday"></option><option value="Bütün tavuk"></option><option value="Bıldırcın eti"></option><option value="Bıldırcın yumurtası"></option><option value="Cheddar"></option><option value="Ciğer"></option><option value="Dana eti"></option><option value="Deniz tarağı"></option><option value="Dereotu"></option><option value="Domates"></option><option value="Elma"></option><option value="Enginar"></option><option value="Erik"></option><option value="Erişte"></option><option value="Fesleğen"></option><option value="Frenk soğanı"></option><option value="Greyfurt"></option><option value="Hamsi"></option><option value="Havuç"></option><option value="Hindi eti"></option><option value="Hindi göğsü"></option><option value="Hindistan cevizi"></option><option value="Ispanak"></option><option value="Istakoz"></option><option value="Kabak"></option><option value="Kaburga"></option><option value="Kalamar"></option><option value="Kalkan"></option><option value="Karides"></option><option value="Karnabahar"></option><option value="Karpuz"></option><option value="Kavun"></option><option value="Kavurma"></option><option value="Kayısı"></option><option value="Kaz eti"></option><option value="Kaşar peyniri"></option><option value="Kekik"></option><option value="Kereviz"></option><option value="Keçi eti"></option><option value="Kiraz"></option><option value="Kişniş"></option><option value="Kontrfile"></option><option value="Koyun eti"></option><option value="Kuzu eti"></option><option value="Kuşbaşı"></option><option value="Köri"></option><option value="Kırmızı toz biber"></option><option value="Kıyma"></option><option value="Labne"></option><option value="Lahana"></option><option value="Levrek"></option><option value="Limon"></option><option value="Lor peyniri"></option><option value="Lüfer"></option><option value="Makarna"></option><option value="Mandalina"></option><option value="Mango"></option><option value="Mantar"></option><option value="Maydanoz"></option><option value="Maş fasulyesi"></option><option value="Mercimek"></option><option value="Mezgit"></option><option value="Midye"></option><option value="Mozzarella"></option><option value="Muskat"></option><option value="Muz"></option><option value="Mısır"></option><option value="Nane"></option><option value="Nar"></option><option value="Noodle"></option><option value="Palamut"></option><option value="Pancar"></option><option value="Parmesan"></option><option value="Pastırma"></option><option value="Patates"></option><option value="Patlıcan"></option><option value="Pesto sos"></option><option value="Pirinç"></option><option value="Pirzola"></option><option value="Portakal"></option><option value="Pırasa"></option><option value="Roka"></option><option value="Safran"></option><option value="Sakatat"></option><option value="Salatalık"></option><option value="Sardalya"></option><option value="Sarımsak"></option><option value="Sirke"></option><option value="Somon"></option><option value="Soya fasulyesi"></option><option value="Soğan"></option><option value="Sucuk"></option><option value="Sumak"></option><option value="Süzme yoğurt"></option><option value="Tavuk but"></option><option value="Tavuk ciğeri"></option><option value="Tavuk göğsü"></option><option value="Tavuk kanat"></option><option value="Tavuk pirzola"></option><option value="Tavuk yumurtası"></option><option value="Taze kekik"></option><option value="Taze nane"></option><option value="Taze soğan"></option><option value="Ton balığı"></option><option value="Tulum peyniri"></option><option value="Turp"></option><option value="Un"></option><option value="Uskumru"></option><option value="Vişne"></option><option value="Yengeç"></option><option value="Yenibahar"></option><option value="Zerdeçal"></option><option value="Çavdar"></option><option value="Çilek"></option><option value="Çipura"></option><option value="Çökelek"></option><option value="Ördek eti"></option><option value="Üzüm"></option><option value="İncik"></option><option value="İncir"></option><option value="İstavrit"></option><option value="Şeftali"></option><option value="Şehriye"></option></datalist>
+                                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Malzeme adı zorunlu.</span>
+              </div>
+              <div class="alan acilir-kap">
+                <label for="tfGrup" class="alan-etiket">Malzeme grubu </label>
+                <select class="alan-secim" id="tfGrup" name="grup_id" aria-haspopup="listbox" aria-expanded="false" data-aranabilir-kuruldu="">
+                  <option value="" selected="">Grup seç…</option>                  <option value="1">Bakliyatlar</option><option value="2">Tahıllar</option><option value="3">Baharatlar</option><option value="4">Hamur ve Pastacılık Malzemeleri</option><option value="5">Kahvaltılık Ürünler</option><option value="6">Kuruyemişler ve Tohumlar</option><option value="7">Sıvılar, Yağlar ve Sirkeler</option><option value="8">Soslar ve Hazır Ürünler</option><option value="9">Süt ve Süt Ürünleri</option><option value="10">Şeker ve Tatlandırıcılar</option><option value="11">Unlar ve Tozlar</option>                </select><div class="acilir-yuzey" id="ars-tfGrup" hidden="" data-aranabilir-yuzey=""><input type="search" class="acilir-arama" placeholder="Ara…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="ars-tfGrup-liste" aria-label="Malzeme grubu — seçeneklerde ara"><div id="ars-tfGrup-liste" role="listbox" aria-label="Malzeme grubu"></div><p class="acilir-bos" hidden="">Eşleşen seçenek yok.</p></div>
+                <div class="alan-yardim"><span>Sitedeki tablonun sekmesi.</span></div>
+                                <div class="alan-yardim"><span>Yalnız ad yazılırsa malzeme kataloğa eklenir, Ölçü Birimleri tablosunda görünmez.</span></div>
+                                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> Malzeme grubunu seç.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-bolum">
+            <h3 class="form-bolum-bas"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> Ölçüler</h3>
+            <div class="alan-yardim"><span>Silme doldurulmuş ölçünün gram karşılığı. Grup seçildiyse en az bir ölçü gerekir; boş bırakılan ölçü tabloda “—” görünür. Çay bardağı su bardağından hesaplanır.</span></div>
+            <div class="alan kart-izgara c2">
+                            <div class="alan">
+                <label for="tfOlcu-su-bardagi" class="alan-etiket">1 su bardağı <span class="istege-bagli">— 200 ml, gram olarak</span></label>
+                <input class="alan-girdi" id="tfOlcu-su-bardagi" name="olcu[su-bardagi]" type="number" inputmode="decimal" min="0" max="5000" step="any" value="">
+                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> </span>
+              </div>
+                            <div class="alan">
+                <label for="tfOlcu-yemek-kasigi" class="alan-etiket">1 yemek kaşığı <span class="istege-bagli">— 15 ml, gram olarak</span></label>
+                <input class="alan-girdi" id="tfOlcu-yemek-kasigi" name="olcu[yemek-kasigi]" type="number" inputmode="decimal" min="0" max="5000" step="any" value="">
+                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> </span>
+              </div>
+                            <div class="alan">
+                <label for="tfOlcu-tatli-kasigi" class="alan-etiket">1 tatlı kaşığı <span class="istege-bagli">— 5 ml, gram olarak</span></label>
+                <input class="alan-girdi" id="tfOlcu-tatli-kasigi" name="olcu[tatli-kasigi]" type="number" inputmode="decimal" min="0" max="5000" step="any" value="">
+                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> </span>
+              </div>
+                            <div class="alan">
+                <label for="tfOlcu-cay-kasigi" class="alan-etiket">1 çay kaşığı <span class="istege-bagli">— 4 ml, gram olarak</span></label>
+                <input class="alan-girdi" id="tfOlcu-cay-kasigi" name="olcu[cay-kasigi]" type="number" inputmode="decimal" min="0" max="5000" step="any" value="">
+                <span class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> </span>
+              </div>
+                          </div>
+            <p class="alan-hata " hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> </p>
+          </div>
+
+          
+      
+          </div>
+
+                    <div role="tabpanel" id="tf-pano-nitelik" aria-labelledby="tf-sekme-nitelik" hidden="">
+          <link rel="stylesheet" href="f5/yonetim-malzeme-nitelikleri.css">
+<script src="f5/yonetim-malzeme-nitelikleri.js" defer=""></script>
+<section class="form-bolum" aria-labelledby="nitelikBaslik" data-malzeme-nitelikleri="">
+    <h3 class="form-bolum-bas" id="nitelikBaslik"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Malzeme nitelikleri ve kaynak</h3>
+    <div class="alan-yardim"><span>Tarif etiketleri bu doğrulanmış bilgilerden hesaplanır. Malzeme adı tek başına kanıt değildir. Bilinmeyen bilgi, yok anlamına gelmez.</span></div>
+        <div class="alan kart-izgara c2">
+      <div class="alan">
+        <label class="alan-etiket" for="nitelikDurum">Bilgi durumu</label>
+        <select class="alan-secim" id="nitelikDurum" name="nitelik[durum]">
+                            <option value="bilinmiyor" selected="">Bilinmiyor — kaynaklı bilgi yok</option>
+                            <option value="kaynakli">Kaynaklı bilgi</option>
+                    </select>
+              </div>
+      <div class="alan">
+        <label class="alan-etiket" for="nitelikHayvansal">Hayvansal kaynak bilgisi</label>
+        <select class="alan-secim" id="nitelikHayvansal" name="nitelik[hayvansal_durum]">
+                            <option value="bilinmiyor" selected="">Bilinmiyor</option>
+                            <option value="yok">Doğrulandı: hayvansal kaynak yok</option>
+                            <option value="var">Hayvansal kaynak var</option>
+                    </select>
+              </div>
+    </div>
+    <div class="alan">
+  <label class="alan-etiket" for="nitelikKaynaklarAra">Doğrulanmış hayvansal kaynaklar</label>
+  <div id="nitelikKaynaklar" class="coklu-secim" data-ad="nitelik[hayvansal_kaynaklar]" data-secenek="[&quot;Et&quot;,&quot;Balık&quot;,&quot;Deniz ürünü&quot;,&quot;Süt&quot;,&quot;Yumurta&quot;,&quot;Bal&quot;,&quot;Diğer hayvansal kaynak&quot;]"><div class="coklu-kutu"><input class="acilir-arama" id="nitelikKaynaklarAra" type="text" placeholder="Kaynak ara…" aria-label="Kaynak ara…" autocomplete="off" role="combobox" aria-expanded="false"></div><div class="acilir-yuzey" role="listbox" hidden=""></div><input type="hidden" data-cs="" name="nitelik[hayvansal_kaynaklar]" value=""><div class="cipler"></div></div>
+    <div class="alan-yardim"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>Malzemede doğrulanan her hayvansal kaynağı seçin.</span></div>  <p class="alan-hata" hidden=""><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i></p>
+</div>
+    <div class="alan kart-izgara c3">
+            <div class="alan">
+        <label class="alan-etiket" for="nitelik-aci">Acı mı?</label>
+        <select class="alan-secim" id="nitelik-aci" name="nitelik[aci]">
+                            <option value="bilinmiyor" selected="">Bilinmiyor</option>
+                            <option value="evet">Evet</option>
+                            <option value="hayir">Hayır</option>
+                    </select>
+              </div>
+            <div class="alan">
+        <label class="alan-etiket" for="nitelik-bilesik">Bileşik ürün mü?</label>
+        <select class="alan-secim" id="nitelik-bilesik" name="nitelik[bilesik]">
+                            <option value="bilinmiyor" selected="">Bilinmiyor</option>
+                            <option value="evet">Evet</option>
+                            <option value="hayir">Hayır</option>
+                    </select>
+              </div>
+            <div class="alan">
+        <label class="alan-etiket" for="nitelik-icerik_tam">İçeriğin tamamı doğrulandı mı?</label>
+        <select class="alan-secim" id="nitelik-icerik_tam" name="nitelik[icerik_tam]">
+                            <option value="bilinmiyor" selected="">Bilinmiyor</option>
+                            <option value="evet">Evet</option>
+                            <option value="hayir">Hayır</option>
+                    </select>
+              </div>
+          </div>
+    <div class="alan">
+        <label class="alan-etiket" for="nitelikDayanak">Kaynak ve doğrulama gerekçesi</label>
+        <textarea class="alan-metin" id="nitelikDayanak" name="nitelik[dayanak]" maxlength="2000" rows="3"></textarea>
+                <div class="alan-yardim"><span>Kaynağı, ürün/formül bilgisini ve doğrulanan kapsamı belirtin. Kaynaklı bilgi için zorunludur.</span></div>
+    </div>
+</section>
+          </div>
+          
+          <div class="kart-alt form-eylem cubuk-sabit">
+            <a class="dugme hayalet" href="admin-olcu-birimleri.html">İptal</a>
+            <button class="dugme birincil" type="submit" id="tfKaydet" name="eylem" value="kaydet">Dönüşümü kaydet</button>
+          </div>
+        </div>
+
+        <!-- ================= YAN KARTLAR ================= -->
+        
+                <aside class="form-yan">
+          <div class="kart panel">
+            <div class="kart-bas"><h2 class="kart-baslik"><i class="fa-solid fa-globe" aria-hidden="true"></i> Sitede</h2></div>
+            <div class="kart-govde">
+              <div class="alan-yardim"><span>Ölçü Birimleri sayfasında malzemenin grubunun tablosunda bir satır ve dönüştürücüde bir seçenek. Tarif sayfalarında bu malzemenin ölçü balonu gram karşılığını bu tablodan okur.</span></div>
+              <div class="eylem-satiri">
+                <a class="dugme hayalet tam-en" href="#" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Ölçü Birimleri sayfası</a>
+              </div>
+            </div>
+            
+          </div>
+        </aside>
+        
+      </div>
+    </form>
+
+  </div>
+</main><script src="panel/panel.js" defer=""></script><script src="vendor/tinymce/7.3.0/tinymce.min.js"></script><script src="vendor/flatpickr/4.6.13/flatpickr.min.js"></script><script src="vendor/flatpickr/4.6.13/l10n/tr.js"></script><script src="kanon/admin-editor-tr.js"></script><script src="kanon/admin-ikon-kutuphane.js" defer=""></script><script src="kanon/admin-veri.js" defer=""></script><script src="panel/panel-dilleri.js" defer=""></script><script src="kanon/admin-kit.js" defer=""></script><script src="kanon/admin-editor.js" defer=""></script><script src="kanon/admin-tarih.js" defer=""></script><script src="panel/gastro-ek.js" defer=""></script><script src="panel/gastro-ek-a.js" defer=""></script><script src="panel/gastro-ek-b.js" defer=""></script><script src="panel/gastro-ek-c.js" defer=""></script><script src="panel/gastro-ek-d.js" defer=""></script>
+<!-- ═══ GASTRO ADMIN · KANONİK KABUK — lead üretti, agent DEĞİŞTİRMEZ.
+     Kaynak: deneme/admin-fit/_ortak/kabuk.html · üretim: scripts/olcum/gadm-kabuk-uret.mjs
+     Şerh ve ikon kaynakları: deneme/admin-gastro/_ortak/kabuk-serh.txt ═══ -->
+<!-- ── SOL EKOSİSTEM RAYI ─────────────────────────────────────────── -->
+
+
+<!-- ── MODÜL MENÜSÜ · DÖRT KATEGORİ ───────────────────────────────── -->
+
+
+<!-- ── ÜST ÇUBUK ──────────────────────────────────────────────────── -->
+
+
+
+<!-- ADMIN-KIT:JS:BAS -->
+
+
+
+
+
+
+
+
+
+<!-- ADMIN-KIT:JS:SON -->
+<!-- GASTRO-EK:JS:BAS -->
+
+
+
+
+
+<!-- GASTRO-EK:JS:SON -->
+<!-- KAYIT KAYNAĞI — form kendi kayıtlarını BİLDİRİR (admin-ui-kit §5b).
+     Anahtar = admin-olcu-birimleri.html satırlarının `data-slug`ı (7 satır, çakışma yok).
+     ad · slug · kategori(grup) · sure(1 su bardağı) · sure_not · üç dönüşüm satırı:
+     hepsi LİSTE SATIRININ KENDİ HÜCRELERİNDEN. `conv_hacim[]` kabın hacmidir ve
+     public `conv-sec`in "Standart Kaplar" listesinden gelir (200/100/15/5/4 ml).
+     `ozet` ve `amac` listede yok — bildirilmedi, kit boş bırakır. -->
+
+
+<div class="flatpickr-calendar animate" tabindex="-1"><div class="flatpickr-months"><span class="flatpickr-prev-month"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></span><div class="flatpickr-month"><div class="flatpickr-current-month"><select class="flatpickr-monthDropdown-months" aria-label="Month" tabindex="-1"><option class="flatpickr-monthDropdown-month" value="0" tabindex="-1">Ocak</option><option class="flatpickr-monthDropdown-month" value="1" tabindex="-1">Şubat</option><option class="flatpickr-monthDropdown-month" value="2" tabindex="-1">Mart</option><option class="flatpickr-monthDropdown-month" value="3" tabindex="-1">Nisan</option><option class="flatpickr-monthDropdown-month" value="4" tabindex="-1">Mayıs</option><option class="flatpickr-monthDropdown-month" value="5" tabindex="-1">Haziran</option><option class="flatpickr-monthDropdown-month" value="6" tabindex="-1">Temmuz</option><option class="flatpickr-monthDropdown-month" value="7" tabindex="-1">Ağustos</option><option class="flatpickr-monthDropdown-month" value="8" tabindex="-1">Eylül</option><option class="flatpickr-monthDropdown-month" value="9" tabindex="-1">Ekim</option><option class="flatpickr-monthDropdown-month" value="10" tabindex="-1">Kasım</option><option class="flatpickr-monthDropdown-month" value="11" tabindex="-1">Aralık</option></select><div class="numInputWrapper"><input class="numInput cur-year" type="number" tabindex="-1" aria-label="Year"><span class="arrowUp"></span><span class="arrowDown"></span></div></div></div><span class="flatpickr-next-month"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></span></div><div class="flatpickr-innerContainer"><div class="flatpickr-rContainer"><div class="flatpickr-weekdays"><div class="flatpickr-weekdaycontainer">
+      <span class="flatpickr-weekday">
+        Pzt</span><span class="flatpickr-weekday">Sal</span><span class="flatpickr-weekday">Çar</span><span class="flatpickr-weekday">Per</span><span class="flatpickr-weekday">Cum</span><span class="flatpickr-weekday">Cmt</span><span class="flatpickr-weekday">Paz
+      </span>
+      </div></div><div class="flatpickr-days" tabindex="-1"><div class="dayContainer"><span class="flatpickr-day prevMonthDay" aria-label="Ağustos 31, 2026" tabindex="-1">31</span><span class="flatpickr-day" aria-label="Eylül 1, 2026" tabindex="-1">1</span><span class="flatpickr-day" aria-label="Eylül 2, 2026" tabindex="-1">2</span><span class="flatpickr-day" aria-label="Eylül 3, 2026" tabindex="-1">3</span><span class="flatpickr-day" aria-label="Eylül 4, 2026" tabindex="-1">4</span><span class="flatpickr-day" aria-label="Eylül 5, 2026" tabindex="-1">5</span><span class="flatpickr-day" aria-label="Eylül 6, 2026" tabindex="-1">6</span><span class="flatpickr-day" aria-label="Eylül 7, 2026" tabindex="-1">7</span><span class="flatpickr-day today" aria-label="Eylül 8, 2026" aria-current="date" tabindex="-1">8</span><span class="flatpickr-day" aria-label="Eylül 9, 2026" tabindex="-1">9</span><span class="flatpickr-day" aria-label="Eylül 10, 2026" tabindex="-1">10</span><span class="flatpickr-day" aria-label="Eylül 11, 2026" tabindex="-1">11</span><span class="flatpickr-day" aria-label="Eylül 12, 2026" tabindex="-1">12</span><span class="flatpickr-day" aria-label="Eylül 13, 2026" tabindex="-1">13</span><span class="flatpickr-day" aria-label="Eylül 14, 2026" tabindex="-1">14</span><span class="flatpickr-day" aria-label="Eylül 15, 2026" tabindex="-1">15</span><span class="flatpickr-day" aria-label="Eylül 16, 2026" tabindex="-1">16</span><span class="flatpickr-day" aria-label="Eylül 17, 2026" tabindex="-1">17</span><span class="flatpickr-day" aria-label="Eylül 18, 2026" tabindex="-1">18</span><span class="flatpickr-day" aria-label="Eylül 19, 2026" tabindex="-1">19</span><span class="flatpickr-day" aria-label="Eylül 20, 2026" tabindex="-1">20</span><span class="flatpickr-day" aria-label="Eylül 21, 2026" tabindex="-1">21</span><span class="flatpickr-day" aria-label="Eylül 22, 2026" tabindex="-1">22</span><span class="flatpickr-day" aria-label="Eylül 23, 2026" tabindex="-1">23</span><span class="flatpickr-day" aria-label="Eylül 24, 2026" tabindex="-1">24</span><span class="flatpickr-day" aria-label="Eylül 25, 2026" tabindex="-1">25</span><span class="flatpickr-day" aria-label="Eylül 26, 2026" tabindex="-1">26</span><span class="flatpickr-day" aria-label="Eylül 27, 2026" tabindex="-1">27</span><span class="flatpickr-day" aria-label="Eylül 28, 2026" tabindex="-1">28</span><span class="flatpickr-day" aria-label="Eylül 29, 2026" tabindex="-1">29</span><span class="flatpickr-day" aria-label="Eylül 30, 2026" tabindex="-1">30</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 1, 2026" tabindex="-1">1</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 2, 2026" tabindex="-1">2</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 3, 2026" tabindex="-1">3</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 4, 2026" tabindex="-1">4</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 5, 2026" tabindex="-1">5</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 6, 2026" tabindex="-1">6</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 7, 2026" tabindex="-1">7</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 8, 2026" tabindex="-1">8</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 9, 2026" tabindex="-1">9</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 10, 2026" tabindex="-1">10</span><span class="flatpickr-day nextMonthDay" aria-label="Ekim 11, 2026" tabindex="-1">11</span></div></div></div></div><div class="fp-kit-ayak"><button type="button" class="dugme hayalet kucuk">Bugün</button><button type="button" class="dugme hayalet kucuk">Temizle</button></div></div>
+<div data-prototip-ornegi style="position:fixed;right:12px;bottom:12px;z-index:9999;background:#fff;color:#5b1a6e;border:1px solid #5b1a6e;border-radius:999px;padding:6px 12px;font:600 12px/1 system-ui,sans-serif">prototip örneği</div></body></html>

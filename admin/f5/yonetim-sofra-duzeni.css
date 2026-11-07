@@ -1,0 +1,31 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   admin-sofra-duzeni · panel liste standardı (patron, 28 Eyl) — sayfanın ekleri.
+   Tarif ve püf listelerinin kalıbı; kanon dosyaları değişmez, ölçüler
+   kanonun jetonlarından.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ── Satır önizlemesi ──────────────────────────────────────────────────────
+   Kare, kapak görseli ortalanıp kaplanır; görsel adresi `data-gorsel`de ve
+   arka planı sayfa betiği kurar. Görseli olmayan satırda sade yer tutucu. */
+.yetkili .sofra-hucre{ display:flex; align-items:center; gap:var(--kit-satir); min-width:0; }
+.yetkili .sofra-onizleme{
+  flex:none; width:40px; height:40px;
+  display:grid; place-items:center;
+  border-radius:var(--yuvarlak-md);
+  background-color:var(--zemin-2);
+  background-position:center; background-size:cover; background-repeat:no-repeat;
+  color:var(--metin-ucuncul); font-size:var(--yazi-14);
+}
+
+/* Türün altındaki dönem satırı: kanonun hücre içi `small`ı gibi alt satırda. */
+.yetkili [data-sofra-liste] td[data-kolon="2"] small{ display:block; }
+
+/* Sonuç sayısı — kanonun `.suzgec-sayac b` görünümü (kit `b`yi ezer, `strong`a dokunmaz). */
+.yetkili [data-sofra-liste] .suzgec-sayac strong{
+  color:var(--murekkep); font-weight:var(--agirlik-ekstra);
+}
+
+/* Kitin adres notu ("… süzgeciyle açıldı · Süzgeci kaldır") burada ikinci bir sonuç
+   söylerdi: liste sunucuda süzülür ve süzgeç şeritte görünür. Betik notu siler; bu
+   kural silinene kadar görünmesini önler. */
+.yetkili [data-sofra-liste] .suzgec-adres-notu{ display:none; }

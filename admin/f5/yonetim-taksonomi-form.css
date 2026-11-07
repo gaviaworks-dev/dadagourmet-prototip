@@ -1,0 +1,13 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   admin-taksonomi-form · Y05 · A3b — kategori formunun SEO panosu.
+   ───────────────────────────────────────────────────────────────────────
+   Yalnız SEO panosu olan formda yüklenir (Blade `@if (isset($alanlar['seo']))`).
+   Renk, ölçü ve çerçeve kanondan; yeni renk ya da ölçü açılmadı.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* PAYLAŞIM ÖNİZLEMESİ — salt okunur görsel kanonun kırpma sahnesi çerçevesinde
+   (`admin.css` · `.kirpma-sahne`). Ölçü ortak görsel alanının önizlemesiyle aynı
+   (`yonetim-gorsel-alani.css` §1): yükseklik sınırlı, kırpılmadan ortalanır. */
+.yetkili [data-paylasim-onizleme] .kirpma-sahne img{
+  max-height:280px; object-fit:contain;
+}

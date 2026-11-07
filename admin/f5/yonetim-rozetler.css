@@ -1,0 +1,19 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   Rozetler ve Kademeler (`/yonetim/rozetler`) — sayfanın ekleri.
+   Kanon dosyaları değişmez; ölçüler kanonun jetonlarından.
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ── Grup satırı ─────────────────────────────────────────────────────────
+   Katalogda aile, merdivende kademe grubu başlığı. Kalıp donörün
+   `admin-paket-form`undaki `tr.grup-satiri`; kanonda kuralı yok. Satır bir
+   kayıt değil başlık olduğu için zemini ayrışır, seçim kutusu taşımaz. */
+.yetkili .tablo tr.grup-satiri > td{
+  background:var(--zemin);
+  font-size:var(--yazi-13);
+  color:var(--metin-ikincil);
+}
+.yetkili .tablo tr.grup-satiri > td b{ color:var(--murekkep); }
+
+/* Merdivendeki eşik girdileri sayı kolonunda sağa yaslı ve dar. */
+.yetkili #rzKademeTablo td.num .alan-girdi{ max-width:160px; margin-left:auto; text-align:right; }
+.yetkili #rzAileTablo td .alan-girdi{ max-width:360px; }

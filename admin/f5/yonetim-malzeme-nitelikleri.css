@@ -1,0 +1,14 @@
+/* ═══════════════════════════════════════════════════════════════════════
+   MALZEME NİTELİKLERİ · "Doğrulanmış hayvansal kaynaklar" (G6 b, plan S6)
+   Parça: `parcalar/yonetim/malzeme-nitelikleri` (Ölçü Birimleri malzeme formu).
+   Alan yalnız "Hayvansal kaynak var" seçiliyken görünür; durum seçimin kendi
+   `:checked` hâlinden okunur, betik yok (kalıp eski `yonetim-puf-form.css`,
+   `e4c71d74e^`). Seçim "Var" değilken de alan iki hâlde açık kalır:
+   · içinde çip duruyorsa — sunucu "Var değil ama kaynak seçili"yi reddeder;
+     kullanıcı neyi kaldıracağını görmeli, gizli bir değer gönderilmez;
+   · hata taşıyorsa (`.alan-hata.goster`) — hata alanının altında okunur.
+   ═══════════════════════════════════════════════════════════════════════ */
+.yetkili [data-malzeme-nitelikleri]:not(:has(#nitelikHayvansal option[value="var"]:checked))
+  .alan:has(> #nitelikKaynaklar):not(:has(> .alan-hata.goster)):not(:has(.cipler [data-deger])){
+  display:none;
+}

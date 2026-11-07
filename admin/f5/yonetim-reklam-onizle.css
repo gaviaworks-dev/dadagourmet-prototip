@@ -1,0 +1,16 @@
+/* REKLAM & SPONSORLUK · "Önizle" penceresi (patron 3 Eki). Kap, başlık, künye satırları ve düğmeler kanonun önizleme
+   penceresinden (`kanon/admin.css` `.onay-ortu` · `.onay-kapi` · `.kit-onizleme`); burada yalnız uzun kayıt için
+   eklenenler: pencere ekran yüksekliğini aşmaz, gövde kendi içinde kayar, başlık ve düğmeler yerinde kalır (1440 · 390).
+   Sayfa arkada kaymaz. Etiket sütunu dar ekranda daralır. */
+.yetkili .rk-onizle .onay-kapi{width:min(520px,100%);max-height:calc(100dvh - 2 * var(--kit-bolum));display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden}
+.yetkili .rk-onizle .onay-kapi h2{display:flex;align-items:baseline;gap:var(--kit-bagli);overflow-wrap:anywhere}
+.yetkili .rk-onizle .kit-onizleme-govde{overflow:auto;overscroll-behavior:contain;min-height:0}
+.yetkili .rk-onizle .kit-onizleme-govde > .satir-kunye > *{min-width:0}
+.yetkili .rk-onizle .kit-onizleme-govde > .satir-kunye > small{overflow-wrap:anywhere}
+.yetkili .rk-onizle .kit-onizleme-govde > .satir-kunye > b .rozet{vertical-align:baseline}
+.yetkili .rk-onizle .eylem-satiri{display:flex;flex-wrap:wrap}
+html.rk-onizle-acik{overflow:hidden}
+@media (max-width:640px){
+  .yetkili .rk-onizle .kit-onizleme-govde > .satir-kunye{grid-template-columns:96px minmax(0,1fr)}
+  .yetkili .rk-onizle .eylem-satiri > *{flex:1 1 0;justify-content:center}
+}
