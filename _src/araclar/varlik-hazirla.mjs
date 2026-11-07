@@ -32,4 +32,6 @@ fs.copyFileSync(KANON,path.join(KOK,'assets/g/kanon/markalar/gourmet.css'));
 fs.rmSync(path.join(KOK,'assets/g/kanon/markalar/gastro.css'),{force:true});
 // Gastro'nun tepe görselleri yerine canlı Gourmet görseli: Gourmet ekranında Gastro fotoğrafı görünmez
 for(const [g,o] of [['varliklar/reference/yasal/yasal.css','legal-restaurant.avif'],['varliklar/reference/iletisim/iletisim.css','contact-kitchen.avif'],['gastro/iletisim.css','contact-kitchen.avif']]){const f=path.join(KOK,'assets/g',g);if(!fs.existsSync(f))continue;const geri='../'.repeat(g.split('/').length);fs.writeFileSync(f,fs.readFileSync(f,'utf8').replace(/url\((["']?)[^"')]*_dis\/images\.unsplash\.com[^"')]*\1\)/g,`url("${geri}o/assets/gourmet-public/img/${o}")`));}
+// Kök göreli dinamik betik yolu alt dizinde kırılır
+{const f=path.join(KOK,'assets/g/f4/uye-ayarlar-erken.js');if(fs.existsSync(f))fs.writeFileSync(f,fs.readFileSync(f,'utf8').replace("s.src = '/f4/uye-avatar.js?v=20260920-1'","s.src = (document.documentElement.dataset.kok || '/') + 'assets/g/f4/uye-avatar.js'"));}
 const yol=path.join(KOK,'assets/g/kanon'); for(const f of yuru(path.join(KOK,'assets/g'))) if(f.endsWith('.css')){const s=fs.readFileSync(f,'utf8');if(s.includes('markalar/gastro.css'))fs.writeFileSync(f,s.replaceAll('markalar/gastro.css','markalar/gourmet.css'));}

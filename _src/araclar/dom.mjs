@@ -16,7 +16,7 @@ export const kapat = () => tarayici?.close();
 // Sayfa içinde kullanılan yardımcılar: bağ kökü, jeton silme, marka metni
 const ORTAK = `
 window.kok=(root)=>{
-  root.querySelectorAll('[href]').forEach(a=>{const h=a.getAttribute('href');const m=h.match(/^(?:https?:\\/\\/(?:www\\.)?(?:dadagourmet\\.com|dadagastro\\.com(?=\\/(?:giris|kayit|yasal|hakkimizda|kunye|iletisim|hesabim)))|)(\\/[^#?]*)?([?#].*)?$/);
+  root.querySelectorAll('[href]').forEach(a=>{const h=a.getAttribute('href');const m=h.match(/^(?:https?:\\/\\/(?:www\\.)?(?:dadagourmet\\.com|127\\.0\\.0\\.1:8971|dadagastro\\.com(?=\\/(?:giris|kayit|yasal|hakkimizda|kunye|iletisim|hesabim)))|)(\\/[^#?]*)?([?#].*)?$/);
     if(!m||h==='#'||h.startsWith('#'))return; let p=(m[1]||'/').replace(/^\\//,'').replace(/\\/$/,''); a.setAttribute('href','{{kok}}'+(p?p+'/':'')+(m[2]||''));});
   root.querySelectorAll('form[action]').forEach(f=>{f.removeAttribute('action');f.setAttribute('data-prototip-form','')});
   root.querySelectorAll('input[name="_token"],input[name="kalkan_zaman"],input[name="kalkan_web"]').forEach(e=>e.remove());

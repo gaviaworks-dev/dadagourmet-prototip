@@ -1,41 +1,28 @@
-<!--{"yol":"hesabim/ayarlar","baslik":"Hesap Ayarları","duzen":"uye","zincir":"giris","css":["gourmet-ekran.css","gourmet-sapma"],"js":["assets/js/sayfa/sekmeler.js"],"donor":"https://gaviaworks-dev.github.io/DadaMentor/Gourmet/go-hesabim.html?auth=1"}-->
-
-<!-- =====================================================================
-     go-hesabim · GÖVDE — DadaGourmet public, FAZ 3
-     ---------------------------------------------------------------------
-     DONÖR : http://127.0.0.1:8792/deneme/fit-hesabim.html?auth=1
-             render DOM · <main class="page-main" id="pageMain"> içi
-     DEĞİŞEN: yalnız metin · veri · kalem sayısı · hedef bağ.
-             Eleman SİLİNMEDİ, eleman EKLENMEDİ (KOPYALAMA-KURALI eksi 1.).
-     ÇIKARILAN: satır içi `style=` (kural), donörün kendi üretim şerhleri.
-             Ölçer değerleri `data-yuzde` ile taşınıyor.
-     SEKME  : ad ve sıra `Ortak profil alanları.pdf`in; anahtar donörünki.
-     ===================================================================== -->
+<!--{"yol":"hesabim/ayarlar","baslik":"Hesap Ayarları","duzen":"uye","zincir":"hesabim","css":["gourmet-sapma"],"js":["assets/js/sayfa/sekmeler.js"],"donor":"yerel Gastro 6700538df4 /hesabim/ayarlar (demo tohum); Bildirim, Dil, Bağlı, Veri, Dondurma: go-hesabim.html?auth=1"}-->
 
 <div class="zebra">
-<section class="bolum kimlik-bant is-editable kabuk-alti">
+<section class="bolum kimlik-bant is-editable kabuk-alti" data-hero-band="">
   <div class="wrap kap">
     <nav class="kirinti pf-crumb" aria-label="Sayfa yolu">
-      <a href="{{kok}}index/" class="crumb-home"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="sr-only">Dada Gourmet ana sayfa</span></a>
+      <a href="{{kok}}" class="crumb-home"><i class="fa-solid fa-house" aria-hidden="true"></i><span class="sr-only">Dada Gourmet ana sayfa</span></a>
       <i class="fa-solid fa-chevron-right"></i>
       <span class="cur">Hesap Ayarları</span>
     </nav>
-    <div class="kapak px-band go-kapak">
-      <div class="px-clip" aria-hidden="true"><div class="px-media"></div></div>
+        <div class="kapak px-band" data-fit-px="" data-kayitli-kapak=""><div class="px-clip" aria-hidden="true" style="--px-r: 24px; --px-shift: -126.9px;"><div class="px-media" style="background-image:url('{{kok}}assets/o/assets/gourmet-public/img/about-dining.avif')"></div></div>
       <span class="kapak-muhur"><i class="fa-solid fa-gear"></i> Hesabım · kişisel alanın</span>
+      
       <button type="button" class="kapak-duzenle" data-photo-edit="kapak" title="JPG veya PNG, en az 1176×240 px, en çok 5 MB. Şerit olarak kırpılır."><i class="fa-solid fa-camera" aria-hidden="true"></i> Kapağı Değiştir</button>
     </div>
     <div class="kimlik">
-      <span class="kimlik-avatar go-avatar-harf">D<button type="button" class="kimlik-avatar-duzenle" data-photo-edit="avatar" aria-label="Profil fotoğrafını değiştir" title="JPG veya PNG, en az 200×200 px, en çok 5 MB. Kare kırpılır."><i class="fa-solid fa-camera" aria-hidden="true"></i></button></span>
-      <div class="kimlik-govde">
-        <h1>Örnek Üye
-          <span class="rozet dolu" data-paket=""><i class="fa-solid fa-crown" aria-hidden="true"></i> Ücretsiz</span>
-          <span class="rozet dolu" data-kademe="" hidden=""></span></h1><span class="ornek-etiket">prototip örneği</span>
-        <span class="kimlik-kullanici">ornek@eposta.com</span>
-        <p class="kimlik-giris">Profilin, bildirim tercihlerin, güvenlik ve bölge tercihlerin burada; hesabını dondurma ve silme de. Paketin ve kademeler <a href="{{kok}}paketlerim/">Paketlerim</a>'de, abonelik · rehber ödemeleri · faturalar · kartlar · iade talepleri <a href="{{kok}}odemelerim/">Ödemelerim</a>'de. Prototipte hesap gerçekten güncellenmez; isim ve tarihler ekran akışını göstermek için konmuş örneklerdir.</p>
+            <span class="kimlik-avatar harf">Ö<button type="button" class="kimlik-avatar-duzenle" data-photo-edit="avatar" aria-label="Profil fotoğrafını değiştir" title="JPG veya PNG, en az 400×400 px, en çok 5 MB. Kare kırpılır."><i class="fa-solid fa-camera" aria-hidden="true"></i></button></span>
+            <div class="kimlik-govde">
+        
+        <h1>Örnek Üye           </h1><span class="ornek-etiket">prototip örneği</span>
+        <span class="kimlik-kullanici"><span class="fp-uad">@ornekuye</span></span>
+        <p class="kimlik-giris">Profilin, keşif ve bildirim tercihlerin, güvenliğin burada; hesabını dondurma ve silme de. Paketin Paketlerim'de, faturaların Ödemelerim'de.</p>
+        
         <div class="kimlik-meta">
-          <span><i class="fa-solid fa-calendar-days"></i> Üyelik başlangıcı: Mart 2026</span>
-          <span data-rozet-sayi=""><i class="fa-solid fa-award" aria-hidden="true"></i> Rozet 0</span>
+          <span><i class="fa-solid fa-calendar-days"></i> Üyelik başlangıcı: Kasım 2026</span>          <span data-rozet-sayi=""><i class="fa-solid fa-award" aria-hidden="true"></i> Rozet 0</span>
         </div>
       </div>
     </div>
@@ -46,8 +33,10 @@
 <div class="pf-tabbar sekme-ray">
   <div class="wrap kap">
     <nav class="sekmeler ortali" role="tablist" data-fit-tabs="hs" aria-label="Hesap ayarları bölümleri">
-      <button class="sekme aktif" type="button" role="tab" id="hs-tab-profil" data-tab="profil" aria-controls="hs-pane-profil" aria-selected="true" tabindex="0"><i class="fa-solid fa-id-card" aria-hidden="true"></i> Profil</button><button class="sekme" type="button" role="tab" id="hs-tab-kesif" data-tab="kesif" aria-controls="hs-pane-kesif" aria-selected="false" tabindex="-1"><i class="fa-solid fa-compass" aria-hidden="true"></i> Keşif Tercihlerim</button>
-      <button class="sekme" type="button" role="tab" id="hs-tab-bildirim" data-tab="bildirim" aria-controls="hs-pane-bildirim" aria-selected="false" tabindex="-1"><i class="fa-regular fa-bell" aria-hidden="true"></i> Bildirim Tercihleri</button>
+      <button class="sekme aktif" type="button" role="tab" id="hs-tab-profil" data-tab="profil" aria-controls="hs-pane-profil" aria-selected="true" tabindex="0"><i class="fa-solid fa-id-card" aria-hidden="true"></i> Profil</button>
+      
+      <button class="sekme" type="button" role="tab" id="hs-tab-tercihler" data-tab="tercihler" aria-controls="hs-pane-tercihler" aria-selected="false" tabindex="-1"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Keşif tercihlerim</button>
+      <button class="sekme" type="button" role="tab" id="hs-tab-bildirim" data-tab="bildirim" aria-controls="hs-pane-bildirim" aria-selected="false" tabindex="-1"><i class="fa-solid fa-bell" aria-hidden="true"></i> Bildirim Tercihleri</button>
       <button class="sekme" type="button" role="tab" id="hs-tab-guvenlik" data-tab="guvenlik" aria-controls="hs-pane-guvenlik" aria-selected="false" tabindex="-1"><i class="fa-solid fa-lock" aria-hidden="true"></i> Güvenlik</button>
       <button class="sekme" type="button" role="tab" id="hs-tab-dil" data-tab="dil" aria-controls="hs-pane-dil" aria-selected="false" tabindex="-1"><i class="fa-solid fa-globe" aria-hidden="true"></i> Dil ve Bölge</button>
       <button class="sekme" type="button" role="tab" id="hs-tab-bagli" data-tab="bagli" aria-controls="hs-pane-bagli" aria-selected="false" tabindex="-1"><i class="fa-solid fa-plug-circle-check" aria-hidden="true"></i> Bağlı Uygulamalar</button>
@@ -65,13 +54,13 @@
             <div>
               <h2 id="profilH" class="kart-baslik"><i class="fa-solid fa-id-card"></i> Profil Bilgilerim</h2>
 
-              <p>Adın ve fotoğrafın değerlendirmelerinde ve herkese açık profilinde görünür.</p>
+              <p>Adın ve fotoğrafın yorumlarında ve herkese açık profilinde görünür.</p>
             </div>
           </div>
           <div class="kart-govde">
 
           
-          <p class="alan-yardim" id="fotoDurum" role="status"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span>Fotoğrafını kartın üstündeki <i class="fa-solid fa-camera" aria-hidden="true"></i> düğmelerinden değiştirebilirsin — JPG veya PNG, en çok 5 MB. Profil fotoğrafı en az 200×200 px (kare kırpılır), kapak en az 1176×240 px (şerit kırpılır).</span></p>
+          <p class="alan-yardim" id="fotoDurum" role="status" style="margin-bottom:22px"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span>          Fotoğrafını kartın üstündeki <i class="fa-solid fa-camera" aria-hidden="true"></i> düğmelerinden değiştirebilirsin — JPG veya PNG, en çok 5 MB. Profil fotoğrafı en az 400×400 px (kare kırpılır), kapak en az 1176×240 px (şerit kırpılır).</span></p>
 
           <div class="alan-izgara c2">
             <div class="alan">
@@ -83,36 +72,20 @@
               <input class="alan-girdi" id="hsSoyad" name="soyad" type="text" autocomplete="family-name" value="Üye" required="">
             </div>
           </div>
-          <div class="alan">
-            <label class="alan-etiket" for="hsHandle">Kullanıcı adı <span class="zorunlu">*</span></label>
-            <input class="alan-girdi" id="hsHandle" name="kullanici-adi" type="text" autocomplete="username" value="ornekuye" required="" aria-describedby="hsHandleHelp">
-            <span class="alan-yardim" id="hsHandleHelp"><i class="fa-solid fa-link" aria-hidden="true"></i> <span>Herkese açık profil adresin: <b>/uye/ornekuye</b> — <a href="{{kok}}rozetlerim/">profilim başkalarına nasıl görünüyor?</a></span></span>
-          </div>
+          
           <div class="alan-izgara c2">
             <div class="alan">
-              <label class="alan-etiket" for="hsEmail">E-posta <span class="zorunlu">*</span></label>
-              <input class="alan-girdi" id="hsEmail" name="eposta" type="email" autocomplete="email" value="ornek@eposta.com" required="" aria-describedby="hsEmailHelp">
-              <span class="alan-yardim" id="hsEmailHelp"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Değiştirirsen yeni adrese doğrulama bağlantısı gönderilir.</span>
+              <label class="alan-etiket" for="hsHandle">Kullanıcı adı <span class="zorunlu">*</span></label>
+              <input class="alan-girdi" id="hsHandle" name="kullanici-adi" type="text" autocomplete="username" value="ornekuye" required="" aria-describedby="hsHandleHelp">
+              <span class="alan-yardim" id="hsHandleHelp"><i class="fa-solid fa-link" aria-hidden="true"></i> <span>Herkese açık profilinin adresi: <b>/uye/ornekuye</b> — <a href="#">profilim başkalarına nasıl görünüyor?</a></span></span>
             </div>
             <div class="alan">
-              <label class="alan-etiket" for="hsTel">Telefon <span class="istege-bagli">(opsiyonel)</span></label>
+              <label class="alan-etiket" id="hsEmailEtiket">E-posta <span class="zorunlu">*</span></label>
               
-              <div class="alan-telefon" data-cc-kok="">
-                <button class="alan-ulke" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Ülke kodu — şu an Türkiye +90">
-                  <span class="alan-ulke-bayrak" aria-hidden="true">🇹🇷</span><span class="alan-ulke-kod">+90</span><i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-                </button>
-                <input class="alan-girdi" id="hsTel" name="telefon" type="tel" autocomplete="tel-national" value="">
-                <input type="hidden" name="telefonUlke" id="hsTelUlke" value="TR">
-                <div class="alan-ulke-katman" role="dialog" aria-label="Ülke seç" hidden="">
-                  <div class="alan-ulke-arama">
-                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-                    <label class="sr-only" for="hsCcAra">Ülke ara</label>
-                    <input id="hsCcAra" type="text" placeholder="Ülke veya kod ara" autocomplete="off">
-                  </div>
-                  <ul class="alan-ulke-liste" role="listbox" aria-label="Ülkeler" tabindex="-1"><li role="option" data-iso="TR" data-dial="90" aria-selected="true" class="on" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇷</span><span class="ad">Türkiye</span><span class="kod">+90</span></li><li role="option" data-iso="DE" data-dial="49" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇩🇪</span><span class="ad">Almanya</span><span class="kod">+49</span></li><li role="option" data-iso="US" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇺🇸</span><span class="ad">Amerika Birleşik Devletleri</span><span class="kod">+1</span></li><li role="option" data-iso="GB" data-dial="44" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇧</span><span class="ad">Birleşik Krallık</span><span class="kod">+44</span></li><li role="option" data-iso="AZ" data-dial="994" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇿</span><span class="ad">Azerbaycan</span><span class="kod">+994</span></li><li role="option" data-iso="NL" data-dial="31" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇱</span><span class="ad">Hollanda</span><span class="kod">+31</span></li><li role="option" data-iso="FR" data-dial="33" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇫🇷</span><span class="ad">Fransa</span><span class="kod">+33</span></li><li role="option" data-iso="AT" data-dial="43" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇹</span><span class="ad">Avusturya</span><span class="kod">+43</span></li><li role="option" data-iso="BE" data-dial="32" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇪</span><span class="ad">Belçika</span><span class="kod">+32</span></li><li role="option" data-iso="CH" data-dial="41" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇭</span><span class="ad">İsviçre</span><span class="kod">+41</span></li><li role="option" data-iso="SE" data-dial="46" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇪</span><span class="ad">İsveç</span><span class="kod">+46</span></li><li role="option" data-iso="NO" data-dial="47" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇴</span><span class="ad">Norveç</span><span class="kod">+47</span></li><li role="option" data-iso="DK" data-dial="45" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇩🇰</span><span class="ad">Danimarka</span><span class="kod">+45</span></li><li role="option" data-iso="FI" data-dial="358" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇫🇮</span><span class="ad">Finlandiya</span><span class="kod">+358</span></li><li role="option" data-iso="IT" data-dial="39" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇹</span><span class="ad">İtalya</span><span class="kod">+39</span></li><li role="option" data-iso="ES" data-dial="34" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇸</span><span class="ad">İspanya</span><span class="kod">+34</span></li><li role="option" data-iso="PT" data-dial="351" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇹</span><span class="ad">Portekiz</span><span class="kod">+351</span></li><li role="option" data-iso="GR" data-dial="30" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇷</span><span class="ad">Yunanistan</span><span class="kod">+30</span></li><li role="option" data-iso="BG" data-dial="359" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇬</span><span class="ad">Bulgaristan</span><span class="kod">+359</span></li><li role="option" data-iso="RO" data-dial="40" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇷🇴</span><span class="ad">Romanya</span><span class="kod">+40</span></li><li role="option" data-iso="RS" data-dial="381" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇷🇸</span><span class="ad">Sırbistan</span><span class="kod">+381</span></li><li role="option" data-iso="HR" data-dial="385" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇭🇷</span><span class="ad">Hırvatistan</span><span class="kod">+385</span></li><li role="option" data-iso="SI" data-dial="386" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇮</span><span class="ad">Slovenya</span><span class="kod">+386</span></li><li role="option" data-iso="BA" data-dial="387" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇦</span><span class="ad">Bosna-Hersek</span><span class="kod">+387</span></li><li role="option" data-iso="MK" data-dial="389" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇰</span><span class="ad">Kuzey Makedonya</span><span class="kod">+389</span></li><li role="option" data-iso="AL" data-dial="355" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇱</span><span class="ad">Arnavutluk</span><span class="kod">+355</span></li><li role="option" data-iso="ME" data-dial="382" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇪</span><span class="ad">Karadağ</span><span class="kod">+382</span></li><li role="option" data-iso="XK" data-dial="383" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇽🇰</span><span class="ad">Kosova</span><span class="kod">+383</span></li><li role="option" data-iso="HU" data-dial="36" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇭🇺</span><span class="ad">Macaristan</span><span class="kod">+36</span></li><li role="option" data-iso="PL" data-dial="48" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇱</span><span class="ad">Polonya</span><span class="kod">+48</span></li><li role="option" data-iso="CZ" data-dial="420" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇿</span><span class="ad">Çekya</span><span class="kod">+420</span></li><li role="option" data-iso="SK" data-dial="421" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇰</span><span class="ad">Slovakya</span><span class="kod">+421</span></li><li role="option" data-iso="UA" data-dial="380" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇺🇦</span><span class="ad">Ukrayna</span><span class="kod">+380</span></li><li role="option" data-iso="RU" data-dial="7" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇷🇺</span><span class="ad">Rusya</span><span class="kod">+7</span></li><li role="option" data-iso="BY" data-dial="375" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇾</span><span class="ad">Belarus</span><span class="kod">+375</span></li><li role="option" data-iso="MD" data-dial="373" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇩</span><span class="ad">Moldova</span><span class="kod">+373</span></li><li role="option" data-iso="GE" data-dial="995" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇪</span><span class="ad">Gürcistan</span><span class="kod">+995</span></li><li role="option" data-iso="AM" data-dial="374" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇲</span><span class="ad">Ermenistan</span><span class="kod">+374</span></li><li role="option" data-iso="KZ" data-dial="7" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇿</span><span class="ad">Kazakistan</span><span class="kod">+7</span></li><li role="option" data-iso="UZ" data-dial="998" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇺🇿</span><span class="ad">Özbekistan</span><span class="kod">+998</span></li><li role="option" data-iso="TM" data-dial="993" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇲</span><span class="ad">Türkmenistan</span><span class="kod">+993</span></li><li role="option" data-iso="KG" data-dial="996" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇬</span><span class="ad">Kırgızistan</span><span class="kod">+996</span></li><li role="option" data-iso="TJ" data-dial="992" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇯</span><span class="ad">Tacikistan</span><span class="kod">+992</span></li><li role="option" data-iso="CY" data-dial="357" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇾</span><span class="ad">Kıbrıs</span><span class="kod">+357</span></li><li role="option" data-iso="IE" data-dial="353" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇪</span><span class="ad">İrlanda</span><span class="kod">+353</span></li><li role="option" data-iso="IS" data-dial="354" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇸</span><span class="ad">İzlanda</span><span class="kod">+354</span></li><li role="option" data-iso="LU" data-dial="352" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇺</span><span class="ad">Lüksemburg</span><span class="kod">+352</span></li><li role="option" data-iso="MT" data-dial="356" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇹</span><span class="ad">Malta</span><span class="kod">+356</span></li><li role="option" data-iso="EE" data-dial="372" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇪</span><span class="ad">Estonya</span><span class="kod">+372</span></li><li role="option" data-iso="LV" data-dial="371" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇻</span><span class="ad">Letonya</span><span class="kod">+371</span></li><li role="option" data-iso="LT" data-dial="370" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇹</span><span class="ad">Litvanya</span><span class="kod">+370</span></li><li role="option" data-iso="QA" data-dial="974" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇶🇦</span><span class="ad">Katar</span><span class="kod">+974</span></li><li role="option" data-iso="AE" data-dial="971" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇪</span><span class="ad">Birleşik Arap Emirlikleri</span><span class="kod">+971</span></li><li role="option" data-iso="SA" data-dial="966" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇦</span><span class="ad">Suudi Arabistan</span><span class="kod">+966</span></li><li role="option" data-iso="KW" data-dial="965" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇼</span><span class="ad">Kuveyt</span><span class="kod">+965</span></li><li role="option" data-iso="BH" data-dial="973" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇭</span><span class="ad">Bahreyn</span><span class="kod">+973</span></li><li role="option" data-iso="OM" data-dial="968" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇴🇲</span><span class="ad">Umman</span><span class="kod">+968</span></li><li role="option" data-iso="JO" data-dial="962" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇯🇴</span><span class="ad">Ürdün</span><span class="kod">+962</span></li><li role="option" data-iso="LB" data-dial="961" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇧</span><span class="ad">Lübnan</span><span class="kod">+961</span></li><li role="option" data-iso="SY" data-dial="963" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇾</span><span class="ad">Suriye</span><span class="kod">+963</span></li><li role="option" data-iso="IQ" data-dial="964" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇶</span><span class="ad">Irak</span><span class="kod">+964</span></li><li role="option" data-iso="IR" data-dial="98" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇷</span><span class="ad">İran</span><span class="kod">+98</span></li><li role="option" data-iso="IL" data-dial="972" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇱</span><span class="ad">İsrail</span><span class="kod">+972</span></li><li role="option" data-iso="PS" data-dial="970" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇸</span><span class="ad">Filistin</span><span class="kod">+970</span></li><li role="option" data-iso="YE" data-dial="967" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇾🇪</span><span class="ad">Yemen</span><span class="kod">+967</span></li><li role="option" data-iso="EG" data-dial="20" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇬</span><span class="ad">Mısır</span><span class="kod">+20</span></li><li role="option" data-iso="LY" data-dial="218" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇾</span><span class="ad">Libya</span><span class="kod">+218</span></li><li role="option" data-iso="TN" data-dial="216" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇳</span><span class="ad">Tunus</span><span class="kod">+216</span></li><li role="option" data-iso="DZ" data-dial="213" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇩🇿</span><span class="ad">Cezayir</span><span class="kod">+213</span></li><li role="option" data-iso="MA" data-dial="212" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇦</span><span class="ad">Fas</span><span class="kod">+212</span></li><li role="option" data-iso="SD" data-dial="249" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇩</span><span class="ad">Sudan</span><span class="kod">+249</span></li><li role="option" data-iso="SS" data-dial="211" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇸</span><span class="ad">Güney Sudan</span><span class="kod">+211</span></li><li role="option" data-iso="ET" data-dial="251" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇹</span><span class="ad">Etiyopya</span><span class="kod">+251</span></li><li role="option" data-iso="SO" data-dial="252" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇴</span><span class="ad">Somali</span><span class="kod">+252</span></li><li role="option" data-iso="KE" data-dial="254" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇪</span><span class="ad">Kenya</span><span class="kod">+254</span></li><li role="option" data-iso="TZ" data-dial="255" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇿</span><span class="ad">Tanzanya</span><span class="kod">+255</span></li><li role="option" data-iso="UG" data-dial="256" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇺🇬</span><span class="ad">Uganda</span><span class="kod">+256</span></li><li role="option" data-iso="RW" data-dial="250" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇷🇼</span><span class="ad">Ruanda</span><span class="kod">+250</span></li><li role="option" data-iso="NG" data-dial="234" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇬</span><span class="ad">Nijerya</span><span class="kod">+234</span></li><li role="option" data-iso="GH" data-dial="233" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇭</span><span class="ad">Gana</span><span class="kod">+233</span></li><li role="option" data-iso="CI" data-dial="225" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇮</span><span class="ad">Fildişi Sahili</span><span class="kod">+225</span></li><li role="option" data-iso="SN" data-dial="221" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇳</span><span class="ad">Senegal</span><span class="kod">+221</span></li><li role="option" data-iso="CM" data-dial="237" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇲</span><span class="ad">Kamerun</span><span class="kod">+237</span></li><li role="option" data-iso="ZA" data-dial="27" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇿🇦</span><span class="ad">Güney Afrika</span><span class="kod">+27</span></li><li role="option" data-iso="ZW" data-dial="263" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇿🇼</span><span class="ad">Zimbabve</span><span class="kod">+263</span></li><li role="option" data-iso="ZM" data-dial="260" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇿🇲</span><span class="ad">Zambiya</span><span class="kod">+260</span></li><li role="option" data-iso="MZ" data-dial="258" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇿</span><span class="ad">Mozambik</span><span class="kod">+258</span></li><li role="option" data-iso="AO" data-dial="244" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇴</span><span class="ad">Angola</span><span class="kod">+244</span></li><li role="option" data-iso="NA" data-dial="264" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇦</span><span class="ad">Namibya</span><span class="kod">+264</span></li><li role="option" data-iso="BW" data-dial="267" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇼</span><span class="ad">Botsvana</span><span class="kod">+267</span></li><li role="option" data-iso="MG" data-dial="261" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇬</span><span class="ad">Madagaskar</span><span class="kod">+261</span></li><li role="option" data-iso="MU" data-dial="230" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇺</span><span class="ad">Mauritius</span><span class="kod">+230</span></li><li role="option" data-iso="CN" data-dial="86" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇳</span><span class="ad">Çin</span><span class="kod">+86</span></li><li role="option" data-iso="JP" data-dial="81" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇯🇵</span><span class="ad">Japonya</span><span class="kod">+81</span></li><li role="option" data-iso="KR" data-dial="82" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇷</span><span class="ad">Güney Kore</span><span class="kod">+82</span></li><li role="option" data-iso="KP" data-dial="850" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇵</span><span class="ad">Kuzey Kore</span><span class="kod">+850</span></li><li role="option" data-iso="IN" data-dial="91" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇳</span><span class="ad">Hindistan</span><span class="kod">+91</span></li><li role="option" data-iso="PK" data-dial="92" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇰</span><span class="ad">Pakistan</span><span class="kod">+92</span></li><li role="option" data-iso="BD" data-dial="880" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇩</span><span class="ad">Bangladeş</span><span class="kod">+880</span></li><li role="option" data-iso="LK" data-dial="94" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇰</span><span class="ad">Sri Lanka</span><span class="kod">+94</span></li><li role="option" data-iso="NP" data-dial="977" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇵</span><span class="ad">Nepal</span><span class="kod">+977</span></li><li role="option" data-iso="AF" data-dial="93" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇫</span><span class="ad">Afganistan</span><span class="kod">+93</span></li><li role="option" data-iso="TH" data-dial="66" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇭</span><span class="ad">Tayland</span><span class="kod">+66</span></li><li role="option" data-iso="VN" data-dial="84" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇻🇳</span><span class="ad">Vietnam</span><span class="kod">+84</span></li><li role="option" data-iso="MY" data-dial="60" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇾</span><span class="ad">Malezya</span><span class="kod">+60</span></li><li role="option" data-iso="SG" data-dial="65" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇬</span><span class="ad">Singapur</span><span class="kod">+65</span></li><li role="option" data-iso="ID" data-dial="62" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇮🇩</span><span class="ad">Endonezya</span><span class="kod">+62</span></li><li role="option" data-iso="PH" data-dial="63" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇭</span><span class="ad">Filipinler</span><span class="kod">+63</span></li><li role="option" data-iso="MM" data-dial="95" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇲</span><span class="ad">Myanmar</span><span class="kod">+95</span></li><li role="option" data-iso="KH" data-dial="855" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇭</span><span class="ad">Kamboçya</span><span class="kod">+855</span></li><li role="option" data-iso="LA" data-dial="856" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇦</span><span class="ad">Laos</span><span class="kod">+856</span></li><li role="option" data-iso="MN" data-dial="976" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇳</span><span class="ad">Moğolistan</span><span class="kod">+976</span></li><li role="option" data-iso="HK" data-dial="852" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇭🇰</span><span class="ad">Hong Kong</span><span class="kod">+852</span></li><li role="option" data-iso="TW" data-dial="886" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇼</span><span class="ad">Tayvan</span><span class="kod">+886</span></li><li role="option" data-iso="MO" data-dial="853" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇴</span><span class="ad">Makao</span><span class="kod">+853</span></li><li role="option" data-iso="AU" data-dial="61" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇺</span><span class="ad">Avustralya</span><span class="kod">+61</span></li><li role="option" data-iso="NZ" data-dial="64" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇿</span><span class="ad">Yeni Zelanda</span><span class="kod">+64</span></li><li role="option" data-iso="FJ" data-dial="679" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇫🇯</span><span class="ad">Fiji</span><span class="kod">+679</span></li><li role="option" data-iso="PG" data-dial="675" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇬</span><span class="ad">Papua Yeni Gine</span><span class="kod">+675</span></li><li role="option" data-iso="CA" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇦</span><span class="ad">Kanada</span><span class="kod">+1</span></li><li role="option" data-iso="MX" data-dial="52" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇽</span><span class="ad">Meksika</span><span class="kod">+52</span></li><li role="option" data-iso="BR" data-dial="55" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇷</span><span class="ad">Brezilya</span><span class="kod">+55</span></li><li role="option" data-iso="AR" data-dial="54" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇷</span><span class="ad">Arjantin</span><span class="kod">+54</span></li><li role="option" data-iso="CL" data-dial="56" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇱</span><span class="ad">Şili</span><span class="kod">+56</span></li><li role="option" data-iso="CO" data-dial="57" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇴</span><span class="ad">Kolombiya</span><span class="kod">+57</span></li><li role="option" data-iso="PE" data-dial="51" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇪</span><span class="ad">Peru</span><span class="kod">+51</span></li><li role="option" data-iso="VE" data-dial="58" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇻🇪</span><span class="ad">Venezuela</span><span class="kod">+58</span></li><li role="option" data-iso="EC" data-dial="593" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇨</span><span class="ad">Ekvador</span><span class="kod">+593</span></li><li role="option" data-iso="BO" data-dial="591" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇴</span><span class="ad">Bolivya</span><span class="kod">+591</span></li><li role="option" data-iso="PY" data-dial="595" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇾</span><span class="ad">Paraguay</span><span class="kod">+595</span></li><li role="option" data-iso="UY" data-dial="598" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇺🇾</span><span class="ad">Uruguay</span><span class="kod">+598</span></li><li role="option" data-iso="CR" data-dial="506" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇷</span><span class="ad">Kosta Rika</span><span class="kod">+506</span></li><li role="option" data-iso="PA" data-dial="507" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇦</span><span class="ad">Panama</span><span class="kod">+507</span></li><li role="option" data-iso="GT" data-dial="502" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇹</span><span class="ad">Guatemala</span><span class="kod">+502</span></li><li role="option" data-iso="HN" data-dial="504" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇭🇳</span><span class="ad">Honduras</span><span class="kod">+504</span></li><li role="option" data-iso="SV" data-dial="503" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇻</span><span class="ad">El Salvador</span><span class="kod">+503</span></li><li role="option" data-iso="NI" data-dial="505" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇮</span><span class="ad">Nikaragua</span><span class="kod">+505</span></li><li role="option" data-iso="CU" data-dial="53" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇺</span><span class="ad">Küba</span><span class="kod">+53</span></li><li role="option" data-iso="DO" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇩🇴</span><span class="ad">Dominik Cumhuriyeti</span><span class="kod">+1</span></li><li role="option" data-iso="JM" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇯🇲</span><span class="ad">Jamaika</span><span class="kod">+1</span></li><li role="option" data-iso="TT" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇹</span><span class="ad">Trinidad ve Tobago</span><span class="kod">+1</span></li><li role="option" data-iso="PR" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇷</span><span class="ad">Porto Riko</span><span class="kod">+1</span></li><li role="option" data-iso="BS" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇸</span><span class="ad">Bahamalar</span><span class="kod">+1</span></li><li role="option" data-iso="BB" data-dial="1" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇧</span><span class="ad">Barbados</span><span class="kod">+1</span></li><li role="option" data-iso="HT" data-dial="509" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇭🇹</span><span class="ad">Haiti</span><span class="kod">+509</span></li><li role="option" data-iso="BZ" data-dial="501" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇿</span><span class="ad">Belize</span><span class="kod">+501</span></li><li role="option" data-iso="GY" data-dial="592" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇾</span><span class="ad">Guyana</span><span class="kod">+592</span></li><li role="option" data-iso="SR" data-dial="597" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇷</span><span class="ad">Surinam</span><span class="kod">+597</span></li><li role="option" data-iso="AD" data-dial="376" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇦🇩</span><span class="ad">Andorra</span><span class="kod">+376</span></li><li role="option" data-iso="MC" data-dial="377" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇨</span><span class="ad">Monako</span><span class="kod">+377</span></li><li role="option" data-iso="SM" data-dial="378" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇲</span><span class="ad">San Marino</span><span class="kod">+378</span></li><li role="option" data-iso="VA" data-dial="379" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇻🇦</span><span class="ad">Vatikan</span><span class="kod">+379</span></li><li role="option" data-iso="LI" data-dial="423" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇮</span><span class="ad">Liechtenstein</span><span class="kod">+423</span></li><li role="option" data-iso="FO" data-dial="298" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇫🇴</span><span class="ad">Faroe Adaları</span><span class="kod">+298</span></li><li role="option" data-iso="GL" data-dial="299" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇱</span><span class="ad">Grönland</span><span class="kod">+299</span></li><li role="option" data-iso="GI" data-dial="350" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇮</span><span class="ad">Cebelitarık</span><span class="kod">+350</span></li><li role="option" data-iso="BN" data-dial="673" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇳</span><span class="ad">Brunei</span><span class="kod">+673</span></li><li role="option" data-iso="BT" data-dial="975" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇹</span><span class="ad">Bhutan</span><span class="kod">+975</span></li><li role="option" data-iso="MV" data-dial="960" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇻</span><span class="ad">Maldivler</span><span class="kod">+960</span></li><li role="option" data-iso="TL" data-dial="670" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇱</span><span class="ad">Doğu Timor</span><span class="kod">+670</span></li><li role="option" data-iso="NC" data-dial="687" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇨</span><span class="ad">Yeni Kaledonya</span><span class="kod">+687</span></li><li role="option" data-iso="PF" data-dial="689" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇫</span><span class="ad">Fransız Polinezyası</span><span class="kod">+689</span></li><li role="option" data-iso="VU" data-dial="678" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇻🇺</span><span class="ad">Vanuatu</span><span class="kod">+678</span></li><li role="option" data-iso="SB" data-dial="677" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇧</span><span class="ad">Solomon Adaları</span><span class="kod">+677</span></li><li role="option" data-iso="TO" data-dial="676" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇴</span><span class="ad">Tonga</span><span class="kod">+676</span></li><li role="option" data-iso="WS" data-dial="685" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇼🇸</span><span class="ad">Samoa</span><span class="kod">+685</span></li><li role="option" data-iso="KI" data-dial="686" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇮</span><span class="ad">Kiribati</span><span class="kod">+686</span></li><li role="option" data-iso="NR" data-dial="674" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇷</span><span class="ad">Nauru</span><span class="kod">+674</span></li><li role="option" data-iso="TV" data-dial="688" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇻</span><span class="ad">Tuvalu</span><span class="kod">+688</span></li><li role="option" data-iso="FM" data-dial="691" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇫🇲</span><span class="ad">Mikronezya</span><span class="kod">+691</span></li><li role="option" data-iso="MH" data-dial="692" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇭</span><span class="ad">Marshall Adaları</span><span class="kod">+692</span></li><li role="option" data-iso="PW" data-dial="680" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇵🇼</span><span class="ad">Palau</span><span class="kod">+680</span></li><li role="option" data-iso="CV" data-dial="238" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇻</span><span class="ad">Yeşil Burun</span><span class="kod">+238</span></li><li role="option" data-iso="GM" data-dial="220" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇲</span><span class="ad">Gambiya</span><span class="kod">+220</span></li><li role="option" data-iso="GN" data-dial="224" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇳</span><span class="ad">Gine</span><span class="kod">+224</span></li><li role="option" data-iso="GW" data-dial="245" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇼</span><span class="ad">Gine-Bissau</span><span class="kod">+245</span></li><li role="option" data-iso="SL" data-dial="232" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇱</span><span class="ad">Sierra Leone</span><span class="kod">+232</span></li><li role="option" data-iso="LR" data-dial="231" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇷</span><span class="ad">Liberya</span><span class="kod">+231</span></li><li role="option" data-iso="TG" data-dial="228" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇬</span><span class="ad">Togo</span><span class="kod">+228</span></li><li role="option" data-iso="BJ" data-dial="229" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇯</span><span class="ad">Benin</span><span class="kod">+229</span></li><li role="option" data-iso="NE" data-dial="227" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇳🇪</span><span class="ad">Nijer</span><span class="kod">+227</span></li><li role="option" data-iso="BF" data-dial="226" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇫</span><span class="ad">Burkina Faso</span><span class="kod">+226</span></li><li role="option" data-iso="ML" data-dial="223" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇱</span><span class="ad">Mali</span><span class="kod">+223</span></li><li role="option" data-iso="MR" data-dial="222" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇷</span><span class="ad">Moritanya</span><span class="kod">+222</span></li><li role="option" data-iso="TD" data-dial="235" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇹🇩</span><span class="ad">Çad</span><span class="kod">+235</span></li><li role="option" data-iso="CF" data-dial="236" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇫</span><span class="ad">Orta Afrika Cumhuriyeti</span><span class="kod">+236</span></li><li role="option" data-iso="CG" data-dial="242" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇬</span><span class="ad">Kongo</span><span class="kod">+242</span></li><li role="option" data-iso="CD" data-dial="243" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇨🇩</span><span class="ad">Demokratik Kongo</span><span class="kod">+243</span></li><li role="option" data-iso="GA" data-dial="241" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇦</span><span class="ad">Gabon</span><span class="kod">+241</span></li><li role="option" data-iso="GQ" data-dial="240" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇬🇶</span><span class="ad">Ekvator Ginesi</span><span class="kod">+240</span></li><li role="option" data-iso="ST" data-dial="239" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇹</span><span class="ad">Sao Tome ve Principe</span><span class="kod">+239</span></li><li role="option" data-iso="BI" data-dial="257" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇧🇮</span><span class="ad">Burundi</span><span class="kod">+257</span></li><li role="option" data-iso="DJ" data-dial="253" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇩🇯</span><span class="ad">Cibuti</span><span class="kod">+253</span></li><li role="option" data-iso="ER" data-dial="291" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇪🇷</span><span class="ad">Eritre</span><span class="kod">+291</span></li><li role="option" data-iso="MW" data-dial="265" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇲🇼</span><span class="ad">Malavi</span><span class="kod">+265</span></li><li role="option" data-iso="LS" data-dial="266" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇱🇸</span><span class="ad">Lesotho</span><span class="kod">+266</span></li><li role="option" data-iso="SZ" data-dial="268" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇿</span><span class="ad">Esvatini</span><span class="kod">+268</span></li><li role="option" data-iso="KM" data-dial="269" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇰🇲</span><span class="ad">Komorlar</span><span class="kod">+269</span></li><li role="option" data-iso="SC" data-dial="248" aria-selected="false" tabindex="-1"><span class="bay" aria-hidden="true">🇸🇨</span><span class="ad">Seyşeller</span><span class="kod">+248</span></li></ul>
-                  <p class="alan-ulke-bos" hidden="">Eşleşen ülke yok.</p>
-                </div>
-              </div>
+              
+              <div class="alan-girdi eposta-ayrik" id="hsEmail" role="textbox" aria-readonly="true" aria-labelledby="hsEmailEtiket" aria-describedby="hsEmailHelp"><span class="eposta-ayrik-kullanici">ornekuye</span><span class="eposta-ayrik-alan"><span class="eposta-ayrik-at">@</span>eposta.com</span></div>
+              <input type="hidden" name="eposta" value="ornek@eposta.com">
+              <span class="alan-yardim" id="hsEmailHelp"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Giriş adresin. E-posta değişikliği henüz açık değil; doğrulama akışı bağlanana kadar bu alan salt okunur.</span>
             </div>
           </div>
           <div class="alan-izgara c2">
@@ -120,8 +93,9 @@
               <label class="alan-etiket" for="hsDogum">Doğum tarihi <span class="istege-bagli">(opsiyonel)</span></label>
               
               <div class="alan-tarih" data-tar-kok="">
-                <input class="alan-girdi" id="hsDogum" name="dogum" type="text" inputmode="numeric" placeholder="gg.aa.yyyy" value="14.03.1992" autocomplete="bday" aria-describedby="hsDogumHelp hsDogumHata">
-                <button class="alan-tarih-dugme" type="button" id="hsDogumAc" aria-haspopup="dialog" aria-expanded="false" aria-controls="hsDogumPop" aria-label="Takvimi aç"><i class="fa-regular fa-calendar" aria-hidden="true"></i></button>
+                
+                <input class="alan-girdi" id="hsDogum" name="dogum" type="text" inputmode="numeric" placeholder="gg.aa.yyyy" value="" autocomplete="bday" disabled="" aria-disabled="true" aria-describedby="hsDogumHelp hsDogumHata">
+                <button class="alan-tarih-dugme" type="button" id="hsDogumAc" aria-haspopup="dialog" aria-expanded="false" aria-controls="hsDogumPop" disabled="" aria-disabled="true" aria-label="Takvimi aç"><i class="fa-solid fa-calendar" aria-hidden="true"></i></button>
                 <div class="alan-tarih-katman" id="hsDogumPop" role="dialog" aria-label="Doğum tarihi seç" hidden="">
                   <div class="alan-tarih-bas">
                     <button class="alan-tarih-ok" type="button" data-ay="-1" aria-label="Önceki ay"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
@@ -140,47 +114,41 @@
                 </div>
               </div>
               <p class="fk-hata" id="hsDogumHata" role="alert"><i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i> <span></span></p>
-              <span class="alan-yardim" id="hsDogumHelp"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Yaş sınırı olan etkinlik ve mekân önerilerini süzmek için kullanılır.</span>
+              <span class="alan-yardim" id="hsDogumHelp"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Doğum tarihi henüz saklanmıyor; alan bağlanana kadar kapalı.</span>
             </div>
-            <div class="alan">
-              <label class="alan-etiket" for="hsCinsiyet">Cinsiyet <span class="istege-bagli">(opsiyonel)</span></label>
-              <select class="alan-secim" id="hsCinsiyet" name="cinsiyet">
-                <option>Belirtmek istemiyorum</option>
-                <option selected="">Kadın</option>
-                <option>Erkek</option>
-              </select>
-            </div>
+            
           </div>
           <div class="alan">
-            <label class="alan-etiket" for="hsBio">Hakkımda <span class="istege-bagli">(opsiyonel)</span> <span class="alan-sayac" id="bioCount" aria-live="polite">119 / 160</span></label>
+            <label class="alan-etiket" for="hsBio">Hakkımda <span class="istege-bagli">(opsiyonel)</span> <span class="alan-sayac" id="bioCount" aria-live="polite">0 / 160</span></label>
             <textarea class="alan-metin" id="hsBio" name="hakkimda" maxlength="160"></textarea>
           </div>
 
           </div>
           <div class="kart-alt">
-            <span class="not">Son güncelleme: 2 gün önce</span>
+            <span class="not">Son güncelleme: 30 dakika önce</span>
             <span class="kaydedildi" role="status"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Kaydedildi</span>
             <button class="dugme birincil" type="submit"><i class="fa-solid fa-floppy-disk"></i> Değişiklikleri Kaydet</button>
           </div>
         </form>
 
-        <form class="kart panel" data-savecard="gorunurluk">
+        
+        <form class="kart panel" data-savecard="gorunurluk" hidden="">
           <div class="kart-bas">
             <div>
               <h2 class="kart-baslik"><i class="fa-solid fa-eye"></i> Profil Görünürlüğü</h2>
-              <p>Profilinin ve ilerlemenin kimlere göründüğünü buradan seç. Konum verisi paylaşımı ve uygulama izinleri <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> bölümünde yönetilir.</p>
+              <p>Profilinin ve keşif geçmişinin kimlere göründüğünü buradan seç. Mekân ve liste verinin dışa aktarımı, saklanması ve silinmesi <a href="{{kok}}hesabim/ayarlar/#veri" style="color:var(--fit-deep);font-weight:700">Veri ve Hesap Yönetimi</a> sekmesinde yönetilir.</p>
             </div>
           </div>
           <div class="kart-govde">
           <div class="ayar-liste">
             <div class="ayar-satir">
-              <span class="as-ikon" aria-hidden="true"><i class="fa-regular fa-id-badge"></i></span>
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-id-badge"></i></span>
               <div class="as-metin"><b>Profilim herkese açık</b><span>Kapatırsan profilini yalnız takip ettiğin ve seni takip edenler görür.</span></div>
               <label class="anahtar" for="vsProfil"><input type="checkbox" id="vsProfil" checked=""><span class="anahtar-ray"></span><span class="sr-only">Profilim herkese açık</span></label>
             </div>
             <div class="ayar-satir">
               <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
-              <div class="as-metin"><b>Keşif geçmişimi kimler görebilir?</b><span>Ziyaret ettiğin mekânlar, tamamladığın rotalar ve keşif görevi kayıtların.</span></div>
+              <div class="as-metin"><b>Keşif geçmişimi kimler görebilir?</b><span>Ziyaret ettiğin mekânlar, yazdığın yorumlar ve listelerin.</span></div>
               <label class="sr-only" for="vsGecmis">Keşif geçmişimi kimler görebilir?</label>
               <select class="alan-secim" id="vsGecmis">
                 <option>Herkes</option>
@@ -190,492 +158,395 @@
             </div>
             <div class="ayar-satir">
               <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-medal"></i></span>
-              <div class="as-metin"><b>Rozetlerim ve keşif özetim profilimde görünsün</b><span>Kapatırsan rozetleri yalnız sen görürsün; <a href="{{kok}}rozetlerim/">Keşif Özetim</a> sayfası etkilenmez.</span></div>
-              <label class="anahtar" for="vsRozet"><input type="checkbox" id="vsRozet" checked=""><span class="anahtar-ray"></span><span class="sr-only">Rozetlerim ve keşif özetim profilimde görünsün</span></label>
+              <div class="as-metin"><b>Rozetlerim ve topluluk puanım profilimde görünsün</b><span>Kapatırsan rozetleri yalnız sen görürsün; <a href="{{kok}}hesabim/rozetlerim/" style="color:var(--fit-deep);font-weight:700">Rozetlerim</a> sayfası etkilenmez.</span></div>
+              <label class="anahtar" for="vsRozet"><input type="checkbox" id="vsRozet" checked=""><span class="anahtar-ray"></span><span class="sr-only">Rozetlerim ve topluluk puanım profilimde görünsün</span></label>
             </div>
 
             <div class="ayar-satir">
               <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-ranking-star"></i></span>
-              <div class="as-metin"><b>Liderlik tablosunda adım görünsün</b><span>Kapatırsan sıralamada "anonim kaşif" olarak yer alırsın. Sıralamayı <a href="{{kok}}rozetlerim/">Rozetlerim › Liderlik</a> sekmesinde görürsün.</span></div>
-              <label class="anahtar" for="vsSira"><input type="checkbox" id="vsSira" checked=""><span class="anahtar-ray"></span><span class="sr-only">Liderlik tablosunda adım görünsün</span></label>
+              <div class="as-metin"><b>Topluluk sıralamalarında adım görünsün</b><span>Kapatırsan sıralamada "anonim üye" olarak yer alırsın. Sıralamayı <a href="{{kok}}hesabim/rozetlerim/#liderlik" style="color:var(--fit-deep);font-weight:700">Rozetlerim › Liderlik</a> sekmesinde görürsün.</span></div>
+              <label class="anahtar" for="vsSira"><input type="checkbox" id="vsSira" checked=""><span class="anahtar-ray"></span><span class="sr-only">Topluluk sıralamalarında adım görünsün</span></label>
             </div>
             <div class="ayar-satir">
               <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></span>
-              <div class="as-metin"><b>Arama motorlarında görün</b><span>Kapalıyken herkese açık profilin arama motorlarına dizinlenmez.</span></div>
+              <div class="as-metin"><b>Arama motorlarında görün</b><span>Kapalıyken herkese açık profilin ve paylaştığın listelerin arama motorlarına dizinlenmez.</span></div>
               <label class="anahtar" for="vsSeo"><input type="checkbox" id="vsSeo"><span class="anahtar-ray"></span><span class="sr-only">Arama motorlarında görün</span></label>
             </div>
           </div>
           </div>
           <div class="kart-alt">
-            <span class="not"><a href="{{kok}}hesabim/">KVKK kapsamında verilerimi indir</a></span>
+            <span class="not"><a href="{{kok}}hesabim/ayarlar/#veri">KVKK kapsamında verilerimi indir</a></span>
             <span class="kaydedildi" role="status"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Kaydedildi</span>
             <button class="dugme birincil" type="submit"><i class="fa-solid fa-floppy-disk"></i> Tercihleri Kaydet</button>
           </div>
         </form>
       </section>
-</div><div id="hs-pane-kesif" class="fit-pane" hidden=""><div class="alt-sekme"><nav class="sekmeler ortali" role="tablist" data-fit-tabs="kesiftercihlerim" aria-label="Keşif Tercihlerim bölümleri">
-      <button class="sekme aktif" type="button" role="tab" id="kesiftercihlerim-tab-kt-mutfak" data-tab="kt-mutfak" aria-controls="kesiftercihlerim-pane-kt-mutfak" aria-selected="true" tabindex="0" aria-current="page"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Sevdiğim Mutfaklar</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-mekan" data-tab="kt-mekan" aria-controls="kesiftercihlerim-pane-kt-mekan" aria-selected="false" tabindex="-1"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Mekân Tercihlerim</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-etkinlik" data-tab="kt-etkinlik" aria-controls="kesiftercihlerim-pane-kt-etkinlik" aria-selected="false" tabindex="-1"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Etkinlik İlgi Alanlarım</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-sehir" data-tab="kt-sehir" aria-controls="kesiftercihlerim-pane-kt-sehir" aria-selected="false" tabindex="-1"><i class="fa-solid fa-city" aria-hidden="true"></i> Şehir ve Bölge Tercihlerim</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-fiyat" data-tab="kt-fiyat" aria-controls="kesiftercihlerim-pane-kt-fiyat" aria-selected="false" tabindex="-1"><i class="fa-solid fa-coins" aria-hidden="true"></i> Fiyat Aralığım</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-beslenme" data-tab="kt-beslenme" aria-controls="kesiftercihlerim-pane-kt-beslenme" aria-selected="false" tabindex="-1"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Beslenme Tercihlerim</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-alerjen" data-tab="kt-alerjen" aria-controls="kesiftercihlerim-pane-kt-alerjen" aria-selected="false" tabindex="-1"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i> Alerjen Tercihlerim</button>
-      <button class="sekme" type="button" role="tab" id="kesiftercihlerim-tab-kt-ortam" data-tab="kt-ortam" aria-controls="kesiftercihlerim-pane-kt-ortam" aria-selected="false" tabindex="-1"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Ortam ve Kullanım Tercihlerim</button>
-    </nav></div>
-<div class="fit-pane" data-pane="kt-mutfak" id="kesiftercihlerim-pane-kt-mutfak" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-mutfak" tabindex="0">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Mutfak</span>
-      <h2>Sevdiğim Mutfaklar</h2>
-      <p class="giris-metni">Hangi mutfakları öne çıkaracağımızı bu belirler. Mekân ve rota önerileri buna göre sıralanır.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="mutfak">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Sevdiğin mutfaklar</h3>
-        <p>Rehberde şu an yayında olan mutfak süzgeçleri.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="mutfak">
-        <span class="as-ikon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Sevdiğin mutfaklar</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="cipler" role="group" aria-label="Sevdiğin mutfaklar" data-alan="mutfak">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Kahvaltı" aria-pressed="false">Kahvaltı</button>
-        <button class="cip suzgec" type="button" data-val="Kebap ve Izgara" aria-pressed="false">Kebap ve Izgara</button>
-        <button class="cip suzgec" type="button" data-val="Balık ve Deniz Ürünleri" aria-pressed="false">Balık ve Deniz Ürünleri</button>
-        <button class="cip suzgec" type="button" data-val="Ev Yemekleri" aria-pressed="false">Ev Yemekleri</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="mutfak"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="mutfak">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Listede yalnız <b>yayında mekânı olan</b> mutfaklar var; yeni mutfak eklendikçe burada belirir. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
 </div>
-</div>
-<div class="fit-pane" data-pane="kt-mekan" id="kesiftercihlerim-pane-kt-mekan" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-mekan" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Konsept</span>
-      <h2>Mekân Tercihlerim</h2>
-      <p class="giris-metni">Ne aradığına göre mekân öneririz — manzaralı sofradan saklı esnaf lokantasına.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="mekan">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Tercih ettiğin konseptler</h3>
-        <p>Mekânlar sayfasındaki konsept şeridinin tamamı.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="mekan">
-        <span class="as-ikon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Mekân konseptlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="alan kt-suzgec">
-        <label class="alan-etiket" for="ktMekanSuzgec">Türe göre daralt</label>
-        <select class="alan-secim" id="ktMekanSuzgec" data-cip-suzgec="mekan" aria-describedby="ktMekanSuzgecNot">
-          <option value="" selected="">Tümü (28)</option>
-          <option value="restoran">Restoran (13)</option>
-          <option value="kahve-cay">Kahve ve çay (4)</option>
-          <option value="firin-tatli">Fırın ve tatlı (4)</option>
-          <option value="kahvalti">Kahvaltı ve brunch (2)</option>
-          <option value="bitkisel">Bitkisel ve sağlıklı (3)</option>
-          <option value="sokak">Sokak ve yöresel (2)</option>
-        </select>
-        <p class="kart-sayac" id="ktMekanSuzgecNot" role="status" aria-live="polite">Listede görünen: <span data-suzgec-sayac="">28 / 28</span></p>
-      </div>
-      <div class="cipler" role="group" aria-label="Mekân konseptlerin" data-alan="mekan">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Aile Restoranı" data-grup="restoran" aria-pressed="false">Aile Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Bahçeli Restoran" data-grup="restoran" aria-pressed="false">Bahçeli Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Brunch Mekânı" data-grup="kahvalti" aria-pressed="false">Brunch Mekânı</button>
-        <button class="cip suzgec" type="button" data-val="Butik Restoran" data-grup="restoran" aria-pressed="false">Butik Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Casual Dining Restoranı" data-grup="restoran" aria-pressed="false">Casual Dining Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Çay Evi" data-grup="kahve-cay" aria-pressed="false">Çay Evi</button>
-        <button class="cip suzgec" type="button" data-val="Çiftlikten Sofraya Restoran" data-grup="restoran" aria-pressed="false">Çiftlikten Sofraya Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Dondurmacı" data-grup="firin-tatli" aria-pressed="false">Dondurmacı</button>
-        <button class="cip suzgec" type="button" data-val="Esnaf Lokantası" data-grup="restoran" aria-pressed="false">Esnaf Lokantası</button>
-        <button class="cip suzgec" type="button" data-val="Fast Casual Restoranı" data-grup="restoran" aria-pressed="false">Fast Casual Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Fine Dining Restoranı" data-grup="restoran" aria-pressed="false">Fine Dining Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Fırın ve Unlu Mamuller" data-grup="firin-tatli" aria-pressed="false">Fırın ve Unlu Mamuller</button>
-        <button class="cip suzgec" type="button" data-val="Hızlı Servis Restoranı" data-grup="restoran" aria-pressed="false">Hızlı Servis Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Kafe" data-grup="kahve-cay" aria-pressed="false">Kafe</button>
-        <button class="cip suzgec" type="button" data-val="Kahvaltı Mekânı" data-grup="kahvalti" aria-pressed="false">Kahvaltı Mekânı</button>
-        <button class="cip suzgec" type="button" data-val="Kahve Dükkânı" data-grup="kahve-cay" aria-pressed="false">Kahve Dükkânı</button>
-        <button class="cip suzgec" type="button" data-val="Lokanta" data-grup="restoran" aria-pressed="false">Lokanta</button>
-        <button class="cip suzgec" type="button" data-val="Pastane" data-grup="firin-tatli" aria-pressed="false">Pastane</button>
-        <button class="cip suzgec" type="button" data-val="Restoran" data-grup="restoran" aria-pressed="false">Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Sağlıklı Beslenme Mekânı" data-grup="bitkisel" aria-pressed="false">Sağlıklı Beslenme Mekânı</button>
-        <button class="cip suzgec" type="button" data-val="Şef Restoranı" data-grup="restoran" aria-pressed="false">Şef Restoranı</button>
-        <button class="cip suzgec" type="button" data-val="Sokak Lezzetleri Noktası" data-grup="sokak" aria-pressed="false">Sokak Lezzetleri Noktası</button>
-        <button class="cip suzgec" type="button" data-val="Tatlıcı" data-grup="firin-tatli" aria-pressed="false">Tatlıcı</button>
-        <button class="cip suzgec" type="button" data-val="Tematik Restoran" data-grup="restoran" aria-pressed="false">Tematik Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Üçüncü Nesil Kahveci" data-grup="kahve-cay" aria-pressed="false">Üçüncü Nesil Kahveci</button>
-        <button class="cip suzgec" type="button" data-val="Vegan Restoran" data-grup="bitkisel" aria-pressed="false">Vegan Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Vejetaryen Restoran" data-grup="bitkisel" aria-pressed="false">Vejetaryen Restoran</button>
-        <button class="cip suzgec" type="button" data-val="Yöresel Lezzet Noktası" data-grup="sokak" aria-pressed="false">Yöresel Lezzet Noktası</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="mekan"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="mekan">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Seçim, Mekânlar sayfasındaki soldaki filtrelerle birlikte çalışır. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-etkinlik" id="kesiftercihlerim-pane-kt-etkinlik" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-etkinlik" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> İlgi</span>
-      <h2>Etkinlik İlgi Alanlarım</h2>
-      <p class="giris-metni">Lezzet Takvimi’nde hangi tür etkinlikleri öne çıkaralım?</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="etkinlik">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">İlgilendiğin etkinlik türleri</h3>
-        <p>Takvimin kendi tür süzgeçleri.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="etkinlik">
-        <span class="as-ikon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Etkinlik türlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="cipler" role="group" aria-label="Etkinlik türlerin" data-alan="etkinlik">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Gastronomi Festivalleri" aria-pressed="false">Gastronomi Festivalleri</button>
-        <button class="cip suzgec" type="button" data-val="Tadım Etkinlikleri" aria-pressed="false">Tadım Etkinlikleri</button>
-        <button class="cip suzgec" type="button" data-val="Mutfak Atölyeleri" aria-pressed="false">Mutfak Atölyeleri</button>
-        <button class="cip suzgec" type="button" data-val="Şef Buluşmaları ve Söyleşiler" aria-pressed="false">Şef Buluşmaları ve Söyleşiler</button>
-        <button class="cip suzgec" type="button" data-val="Özel Menü ve Gastronomi Geceleri" aria-pressed="false">Özel Menü ve Gastronomi Geceleri</button>
-        <button class="cip suzgec" type="button" data-val="Pop-up ve Konuk Şef Etkinlikleri" aria-pressed="false">Pop-up ve Konuk Şef Etkinlikleri</button>
-        <button class="cip suzgec" type="button" data-val="Üretim, Hasat ve Bağ Deneyimleri" aria-pressed="false">Üretim, Hasat ve Bağ Deneyimleri</button>
-        <button class="cip suzgec" type="button" data-val="Gastronomi Eğitimleri" aria-pressed="false">Gastronomi Eğitimleri</button>
-        <button class="cip suzgec" type="button" data-val="Yarışmalar ve Profesyonel Etkinlikler" aria-pressed="false">Yarışmalar ve Profesyonel Etkinlikler</button>
-        <button class="cip suzgec" type="button" data-val="Çocuk ve Aile Etkinlikleri" aria-pressed="false">Çocuk ve Aile Etkinlikleri</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="etkinlik"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="etkinlik">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Seçtiğin türlerde yeni etkinlik açıldığında <b>Bildirimler</b>den haber alabilirsin. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-sehir" id="kesiftercihlerim-pane-kt-sehir" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-sehir" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-city" aria-hidden="true"></i> Bölge</span>
-      <h2>Şehir ve Bölge Tercihlerim</h2>
-      <p class="giris-metni">Hangi şehirlerde arama yaptığını biliyorsak öneriler oraya yaklaşır.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="sehir">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Takip ettiğin şehirler</h3>
-        <p>Rehber <b>81 şehir</b> kapsar; en çok baktığın şehirleri seç.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="sehir">
-        <span class="as-ikon"><i class="fa-solid fa-city" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Şehir tercihlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="alan kt-suzgec">
-        <label class="alan-etiket" for="ktSehirSuzgec">Bölgeye göre daralt</label>
-        <select class="alan-secim" id="ktSehirSuzgec" data-cip-suzgec="sehir" aria-describedby="ktSehirSuzgecNot">
-          <option value="" selected="">Tümü (20)</option>
-          <option value="marmara">Marmara (3)</option>
-          <option value="ic-anadolu">İç Anadolu (5)</option>
-          <option value="ege">Ege (2)</option>
-          <option value="akdeniz">Akdeniz (3)</option>
-          <option value="karadeniz">Karadeniz (3)</option>
-          <option value="guneydogu">Güneydoğu Anadolu (4)</option>
-        </select>
-        <p class="kart-sayac" id="ktSehirSuzgecNot" role="status" aria-live="polite">Listede görünen: <span data-suzgec-sayac="">20 / 20</span></p>
-      </div>
-      <div class="cipler" role="group" aria-label="Şehir tercihlerin" data-alan="sehir">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="İstanbul" data-grup="marmara" aria-pressed="false">İstanbul</button>
-        <button class="cip suzgec" type="button" data-val="Ankara" data-grup="ic-anadolu" aria-pressed="false">Ankara</button>
-        <button class="cip suzgec" type="button" data-val="İzmir" data-grup="ege" aria-pressed="false">İzmir</button>
-        <button class="cip suzgec" type="button" data-val="Antalya" data-grup="akdeniz" aria-pressed="false">Antalya</button>
-        <button class="cip suzgec" type="button" data-val="Bursa" data-grup="marmara" aria-pressed="false">Bursa</button>
-        <button class="cip suzgec" type="button" data-val="Konya" data-grup="ic-anadolu" aria-pressed="false">Konya</button>
-        <button class="cip suzgec" type="button" data-val="Gaziantep" data-grup="guneydogu" aria-pressed="false">Gaziantep</button>
-        <button class="cip suzgec" type="button" data-val="Bolu" data-grup="karadeniz" aria-pressed="false">Bolu</button>
-        <button class="cip suzgec" type="button" data-val="Karabük" data-grup="karadeniz" aria-pressed="false">Karabük</button>
-        <button class="cip suzgec" type="button" data-val="Muğla" data-grup="ege" aria-pressed="false">Muğla</button>
-        <button class="cip suzgec" type="button" data-val="Trabzon" data-grup="karadeniz" aria-pressed="false">Trabzon</button>
-        <button class="cip suzgec" type="button" data-val="Hatay" data-grup="akdeniz" aria-pressed="false">Hatay</button>
-        <button class="cip suzgec" type="button" data-val="Şanlıurfa" data-grup="guneydogu" aria-pressed="false">Şanlıurfa</button>
-        <button class="cip suzgec" type="button" data-val="Adana" data-grup="akdeniz" aria-pressed="false">Adana</button>
-        <button class="cip suzgec" type="button" data-val="Eskişehir" data-grup="ic-anadolu" aria-pressed="false">Eskişehir</button>
-        <button class="cip suzgec" type="button" data-val="Diyarbakır" data-grup="guneydogu" aria-pressed="false">Diyarbakır</button>
-        <button class="cip suzgec" type="button" data-val="Mardin" data-grup="guneydogu" aria-pressed="false">Mardin</button>
-        <button class="cip suzgec" type="button" data-val="Nevşehir" data-grup="ic-anadolu" aria-pressed="false">Nevşehir</button>
-        <button class="cip suzgec" type="button" data-val="Çanakkale" data-grup="marmara" aria-pressed="false">Çanakkale</button>
-        <button class="cip suzgec" type="button" data-val="Kayseri" data-grup="ic-anadolu" aria-pressed="false">Kayseri</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="sehir"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="sehir">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Şehir rehberi yalnız yayında mekânı olan şehirde açılır — şu an <b>0 rehberi olan şehir</b>. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-fiyat" id="kesiftercihlerim-pane-kt-fiyat" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-fiyat" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-coins" aria-hidden="true"></i> Bütçe</span>
-      <h2>Fiyat Aralığım</h2>
-      <p class="giris-metni">Bütçe aralığın öneri sıralamasını belirler. Tek seçim.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="fiyat">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Bütçe aralığın</h3>
-        <p>İşletme başvurusundaki fiyat aralığı ölçeğiyle aynı.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="fiyat">
-        <span class="as-ikon"><i class="fa-solid fa-coins" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Fiyat aralığın</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="alan kt-aralik">
-        <label class="alan-etiket" for="ktFiyatAralik">Bütçe kaydırıcısı</label>
-        <input class="aralik-girdi" id="ktFiyatAralik" type="range" min="0" max="3" step="1" value="0" data-cip-aralik="fiyat" list="ktFiyatUclar" aria-describedby="ktFiyatAralikNot" aria-valuetext="Seçim yok">
-        <datalist id="ktFiyatUclar">
-          <option value="0" label="Seçim yok"></option>
-          <option value="1" label="₺"></option>
-          <option value="2" label="₺₺"></option>
-          <option value="3" label="₺₺₺"></option>
-        </datalist>
-        <p class="kart-sayac" id="ktFiyatAralikNot" role="status" aria-live="polite">Kaydırıcı: <span data-aralik-etiket="">Seçim yok</span></p>
-      </div>
-      <div class="cipler" role="group" aria-label="Fiyat aralığın" data-alan="fiyat" data-tip="tek">
-        <span class="cipler-basligi">Bir tane seç</span>
-        <button class="cip suzgec" type="button" data-val="₺ · Ekonomik" aria-pressed="false">₺ · Ekonomik</button>
-        <button class="cip suzgec" type="button" data-val="₺₺ · Orta" aria-pressed="false">₺₺ · Orta</button>
-        <button class="cip suzgec" type="button" data-val="₺₺₺ · Üst Segment" aria-pressed="false">₺₺₺ · Üst Segment</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="fiyat"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="fiyat">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Fiyat aralığı bir söz değil bir sıralama ipucudur; mekân sayfasında güncel fiyat gösterilmez. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-beslenme" id="kesiftercihlerim-pane-kt-beslenme" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-beslenme" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Beslenme</span>
-      <h2>Beslenme Tercihlerim</h2>
-      <p class="giris-metni">Beslenme tercihin, önerdiğimiz mekân ve menüleri eler.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="beslenme">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Beslenme tercihlerin</h3>
-        <p>Rehberdeki vegan ve vejetaryen konseptleriyle eşleşir.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="beslenme">
-        <span class="as-ikon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Beslenme tercihlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="cipler" role="group" aria-label="Beslenme tercihlerin" data-alan="beslenme">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Vegan" aria-pressed="false">Vegan</button>
-        <button class="cip suzgec" type="button" data-val="Vejetaryen" aria-pressed="false">Vejetaryen</button>
-        <button class="cip suzgec" type="button" data-val="Glutensiz" aria-pressed="false">Glutensiz</button>
-        <button class="cip suzgec" type="button" data-val="Laktozsuz" aria-pressed="false">Laktozsuz</button>
-        <button class="cip suzgec" type="button" data-val="Helal" aria-pressed="false">Helal</button>
-        <button class="cip suzgec" type="button" data-val="Şekersiz" aria-pressed="false">Şekersiz</button>
-        <button class="cip suzgec" type="button" data-val="Düşük karbonhidrat" aria-pressed="false">Düşük karbonhidrat</button>
-        <button class="cip suzgec" type="button" data-val="Fark etmez" aria-pressed="false">Fark etmez</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="beslenme"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="beslenme">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>�� Bu bir sağlık tavsiyesi değildir. Alerjin varsa <b>Alerjen Tercihlerim</b> sekmesini de doldur. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-alerjen" id="kesiftercihlerim-pane-kt-alerjen" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-alerjen" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i> Alerjen</span>
-      <h2>Alerjen Tercihlerim</h2>
-      <p class="giris-metni">Kaçındığın alerjenleri işaretle; bu bilgi önerilerden eleme yapar.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="alerjen">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Kaçındığın alerjenler</h3>
-        <p>İşaretlediklerini içeren menüleri öne çıkarmayız.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="alerjen">
-        <span class="as-ikon"><i class="fa-solid fa-wheat-awn" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Alerjenlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="cipler" role="group" aria-label="Alerjenlerin" data-alan="alerjen">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Gluten" aria-pressed="false">Gluten</button>
-        <button class="cip suzgec" type="button" data-val="Süt ve süt ürünleri" aria-pressed="false">Süt ve süt ürünleri</button>
-        <button class="cip suzgec" type="button" data-val="Yumurta" aria-pressed="false">Yumurta</button>
-        <button class="cip suzgec" type="button" data-val="Fındık ve sert kabuklu yemişler" aria-pressed="false">Fındık ve sert kabuklu yemişler</button>
-        <button class="cip suzgec" type="button" data-val="Yer fıstığı" aria-pressed="false">Yer fıstığı</button>
-        <button class="cip suzgec" type="button" data-val="Susam" aria-pressed="false">Susam</button>
-        <button class="cip suzgec" type="button" data-val="Soya" aria-pressed="false">Soya</button>
-        <button class="cip suzgec" type="button" data-val="Balık" aria-pressed="false">Balık</button>
-        <button class="cip suzgec" type="button" data-val="Kabuklu deniz ürünleri" aria-pressed="false">Kabuklu deniz ürünleri</button>
-        <button class="cip suzgec" type="button" data-val="Hardal" aria-pressed="false">Hardal</button>
-        <button class="cip suzgec" type="button" data-val="Kereviz" aria-pressed="false">Kereviz</button>
-        <button class="cip suzgec" type="button" data-val="Sülfit" aria-pressed="false">Sülfit</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="alerjen"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="alerjen">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>�� Eleme kesin bir güvence değildir — mekânın kendi beyanına dayanır. Ciddi alerjide mekâna doğrudan sor. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
-<div class="fit-pane" data-pane="kt-ortam" id="kesiftercihlerim-pane-kt-ortam" role="tabpanel" aria-labelledby="kesiftercihlerim-tab-kt-ortam" tabindex="-1" hidden="">
-<div class="bolum kap">
-  <div class="bolum-bas">
-    <div>
-      <span class="ust-etiket"><i class="fa-solid fa-list-check" aria-hidden="true"></i> Ortam</span>
-      <h2>Ortam ve Kullanım Tercihlerim</h2>
-      <p class="giris-metni">Senin için önemli olan hizmet ve ortam özellikleri. Mekân kartlarında etiket olarak görünür.</p>
-    </div>
-  </div>
-  <div class="kart form" data-alan-kart="ortam">
-    <div class="kart-bas">
-      <div>
-        <h3 class="kart-baslik">Aradığın özellikler</h3>
-        <p>İşletme başvurusundaki <b>Sunulan Hizmetler</b> listesiyle birebir.</p>
-      </div>
-      <span class="rozet pasif" data-alan-rozet="">Boş</span>
-    </div>
-    <div class="kart-govde">
-      <div class="ayar-satir" data-alan="ortam">
-        <span class="as-ikon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></span>
-        <span class="as-metin">
-          <b>Ortam tercihlerin</b>
-          <span>Henüz yanıtlamadın</span>
-        </span>
-        <span class="as-eylem"><span class="rozet pasif">Boş</span></span>
-      </div>
-      <div class="cipler" role="group" aria-label="Ortam tercihlerin" data-alan="ortam">
-        <span class="cipler-basligi">Birden fazla seçebilirsin</span>
-        <button class="cip suzgec" type="button" data-val="Masada Servis" aria-pressed="false">Masada Servis</button>
-        <button class="cip suzgec" type="button" data-val="Rezervasyon" aria-pressed="false">Rezervasyon</button>
-        <button class="cip suzgec" type="button" data-val="Kahvaltı Servisi" aria-pressed="false">Kahvaltı Servisi</button>
-        <button class="cip suzgec" type="button" data-val="Bahçe / Teras" aria-pressed="false">Bahçe / Teras</button>
-        <button class="cip suzgec" type="button" data-val="Aile Dostu" aria-pressed="false">Aile Dostu</button>
-        <button class="cip suzgec" type="button" data-val="Otopark" aria-pressed="false">Otopark</button>
-        <button class="cip suzgec" type="button" data-val="Kart Geçerli" aria-pressed="false">Kart Geçerli</button>
-        <button class="cip suzgec" type="button" data-val="Engelli Erişimi" aria-pressed="false">Engelli Erişimi</button>
-        <button class="cip suzgec" type="button" data-val="Paket Servis" aria-pressed="false">Paket Servis</button>
-        <button class="cip suzgec" type="button" data-val="Ücretsiz Wi-Fi" aria-pressed="false">Ücretsiz Wi-Fi</button>
-        <button class="cip suzgec" type="button" data-val="Canlı Müzik" aria-pressed="false">Canlı Müzik</button>
-      </div>
-      <p class="kart-sayac">Şu anki yanıtın: <span data-alan-ozet="">Seçim yok</span></p>
-    </div>
-    <div class="kart-alt">
-      <button class="dugme birincil" type="button" data-alan-kaydet="ortam"><i class="fa-solid fa-check" aria-hidden="true"></i> Yanıtı kaydet</button>
-      <button class="dugme hayalet" type="button" data-alan-temizle="ortam">Yanıtı temizle</button>
-    </div>
-  </div>
-  <p class="fpx-durum" role="status" aria-live="polite" data-dm-bildirim="" hidden=""></p>
-  <div class="alt-not"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>İşletmeler profilinde en fazla 5 hizmet etiketi gösterebilir; seçimin sıralamayı etkiler. <span data-t5d-oneri-motoru="">Bu bir <b>hesap ayarı değil</b>: yanıtın Gourmet’in <b>öneri motorunu</b> besler. Bildirim, güvenlik ve veri hakların <a href="go-hesabim.html?auth=1">Hesap Ayarları</a>’nda.</span></span></div>
-</div>
-</div>
+<div class="fit-pane" data-pane="tercihler" id="hs-pane-tercihler" role="tabpanel" aria-labelledby="hs-tab-tercihler" tabindex="-1" hidden="">
+
+
+<section class="hs-sec tercih tercih-hesabim" id="tercihler" tabindex="0" aria-labelledby="tercihlerH">
+        <form class="kart panel" method="post" data-tercih-hesabim="" data-yama="http://127.0.0.1:8971/hesabim/tercihler" data-metinler="{&quot;kayit&quot;:&quot;Kaydedemedik. Bağlantını kontrol edip tekrar dene.&quot;,&quot;oturum&quot;:&quot;Oturumun kapanmış. Sayfayı yenileyip tekrar giriş yap.&quot;}" novalidate="" data-prototip-form="">
+                    <div class="kart-bas">
+            <div>
+              <h2 id="tercihlerH" class="kart-baslik"><i class="fa-solid fa-utensils"></i> Keşif tercihlerim</h2>
+              <p>Mekân listelerini bu tercihlere göre sıralarız; alerjenlerini uymayan mekânları sona alırız.</p>
+            </div>
+          </div>
+          <div class="kart-govde">
+          <div class="ayar-liste">
+            <div class="ayar-satir">
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-arrow-down-wide-short"></i></span>
+              <div class="as-metin"><b>Tercihine göre sıralama</b><span>Açıkken mekân listeleri, arama ve Mekân Bul sonuçları tercihlerine göre sıralanır.</span></div>
+              <label class="anahtar" for="tcKisisel"><input type="checkbox" id="tcKisisel" name="kisisel_siralama" value="1" checked=""><span class="anahtar-ray"></span><span class="sr-only">Tercihine göre sıralama</span></label>
+            </div>
+          </div>
+
+                    <label class="fb-kvkk tercih-riza">
+  <input type="checkbox" name="ozel_veri_rizasi" value="1" data-ozel-veri-rizasi="">
+  <span>Beslenme tercihlerimin ve alerjilerimin, mekânları bana göre süzmek ve sıralamak amacıyla işlenmesine açık rıza veriyorum. Onay vermezsem bu iki alan kaydedilmez. <a href="{{kok}}yasal/kvkk/">KVKK Metni</a> · <a href="{{kok}}yasal/aydinlatma/">Aydınlatma Metni</a></span>
+</label>
+          <details class="tercih-hesabim-alanlar" data-tercih-grup="">
+            <summary class="ayar-satir">
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-leaf"></i></span>
+              <div class="as-metin"><b>Beslenme şeklin</b><span data-ozet="" data-sablon="{n} seçili" data-bos="Seçim yok">Seçim yok</span></div>
+            </summary>
+            <div class="ayar-liste">
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
+                <div class="as-metin"><b>Vegan</b></div>
+                <label class="anahtar" for="tcDiyet-vegan"><input type="checkbox" id="tcDiyet-vegan" name="diyet[]" value="vegan"><span class="anahtar-ray"></span><span class="sr-only">Vegan</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-leaf"></i></span>
+                <div class="as-metin"><b>Vejetaryen</b></div>
+                <label class="anahtar" for="tcDiyet-vejetaryen"><input type="checkbox" id="tcDiyet-vejetaryen" name="diyet[]" value="vejetaryen"><span class="anahtar-ray"></span><span class="sr-only">Vejetaryen</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-fish"></i></span>
+                <div class="as-metin"><b>Pesketaryen</b></div>
+                <label class="anahtar" for="tcDiyet-pesketaryen"><input type="checkbox" id="tcDiyet-pesketaryen" name="diyet[]" value="pesketaryen"><span class="anahtar-ray"></span><span class="sr-only">Pesketaryen</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-cheese"></i></span>
+                <div class="as-metin"><b>Ketojenik</b></div>
+                <label class="anahtar" for="tcDiyet-ketojenik"><input type="checkbox" id="tcDiyet-ketojenik" name="diyet[]" value="ketojenik"><span class="anahtar-ray"></span><span class="sr-only">Ketojenik</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-bowl-food"></i></span>
+                <div class="as-metin"><b>Düşük karbonhidratlı</b></div>
+                <label class="anahtar" for="tcDiyet-dusuk-karbonhidratli"><input type="checkbox" id="tcDiyet-dusuk-karbonhidratli" name="diyet[]" value="dusuk-karbonhidratli"><span class="anahtar-ray"></span><span class="sr-only">Düşük karbonhidratlı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-utensils"></i></span>
+                <div class="as-metin"><b>Kısıtlamam yok</b></div>
+                <label class="anahtar" for="tcDiyet-kisitlamam-yok"><input type="checkbox" id="tcDiyet-kisitlamam-yok" name="diyet[]" value="kisitlamam-yok" data-tek=""><span class="anahtar-ray"></span><span class="sr-only">Kısıtlamam yok</span></label>
+              </div>
+                          </div>
+          </details>
+          
+          <details data-tercih-grup="">
+            <summary class="ayar-satir">
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></span>
+              <div class="as-metin"><b>Alerjenlerin</b><span data-ozet="" data-sablon="{n} seçili" data-bos="Seçim yok">Seçim yok</span></div>
+            </summary>
+            <div class="ayar-liste">
+                          </div>
+          </details>
+
+          
+
+          <details data-tercih-grup="">
+            <summary class="ayar-satir">
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-earth-europe"></i></span>
+              <div class="as-metin"><b>Mutfaklar</b><span data-ozet="" data-sablon="{n} seçili" data-bos="Seçim yok">Seçim yok</span></div>
+            </summary>
+            <div class="ayar-liste">
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/tr.svg" alt=""></span>
+                <div class="as-metin"><b>Türk</b></div>
+                <label class="anahtar" for="tcMutfak-turk-mutfagi"><input type="checkbox" id="tcMutfak-turk-mutfagi" name="mutfak[]" value="turk-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Türk Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/it.svg" alt=""></span>
+                <div class="as-metin"><b>İtalyan</b></div>
+                <label class="anahtar" for="tcMutfak-italyan-mutfagi"><input type="checkbox" id="tcMutfak-italyan-mutfagi" name="mutfak[]" value="italyan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">İtalyan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/fr.svg" alt=""></span>
+                <div class="as-metin"><b>Fransız</b></div>
+                <label class="anahtar" for="tcMutfak-fransiz-mutfagi"><input type="checkbox" id="tcMutfak-fransiz-mutfagi" name="mutfak[]" value="fransiz-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Fransız Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/es.svg" alt=""></span>
+                <div class="as-metin"><b>İspanyol</b></div>
+                <label class="anahtar" for="tcMutfak-ispanyol-mutfagi"><input type="checkbox" id="tcMutfak-ispanyol-mutfagi" name="mutfak[]" value="ispanyol-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">İspanyol Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/gr.svg" alt=""></span>
+                <div class="as-metin"><b>Yunan</b></div>
+                <label class="anahtar" for="tcMutfak-yunan-mutfagi"><input type="checkbox" id="tcMutfak-yunan-mutfagi" name="mutfak[]" value="yunan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Yunan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/lb.svg" alt=""></span>
+                <div class="as-metin"><b>Lübnan</b></div>
+                <label class="anahtar" for="tcMutfak-lubnan-mutfagi"><input type="checkbox" id="tcMutfak-lubnan-mutfagi" name="mutfak[]" value="lubnan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Lübnan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/in.svg" alt=""></span>
+                <div class="as-metin"><b>Hint</b></div>
+                <label class="anahtar" for="tcMutfak-hint-mutfagi"><input type="checkbox" id="tcMutfak-hint-mutfagi" name="mutfak[]" value="hint-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Hint Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/cn.svg" alt=""></span>
+                <div class="as-metin"><b>Çin</b></div>
+                <label class="anahtar" for="tcMutfak-cin-mutfagi"><input type="checkbox" id="tcMutfak-cin-mutfagi" name="mutfak[]" value="cin-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Çin Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/jp.svg" alt=""></span>
+                <div class="as-metin"><b>Japon</b></div>
+                <label class="anahtar" for="tcMutfak-japon-mutfagi"><input type="checkbox" id="tcMutfak-japon-mutfagi" name="mutfak[]" value="japon-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Japon Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/kr.svg" alt=""></span>
+                <div class="as-metin"><b>Kore</b></div>
+                <label class="anahtar" for="tcMutfak-kore-mutfagi"><input type="checkbox" id="tcMutfak-kore-mutfagi" name="mutfak[]" value="kore-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Kore Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/mx.svg" alt=""></span>
+                <div class="as-metin"><b>Meksika</b></div>
+                <label class="anahtar" for="tcMutfak-meksika-mutfagi"><input type="checkbox" id="tcMutfak-meksika-mutfagi" name="mutfak[]" value="meksika-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Meksika Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/us.svg" alt=""></span>
+                <div class="as-metin"><b>Amerikan</b></div>
+                <label class="anahtar" for="tcMutfak-amerikan-mutfagi"><input type="checkbox" id="tcMutfak-amerikan-mutfagi" name="mutfak[]" value="amerikan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Amerikan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/pt.svg" alt=""></span>
+                <div class="as-metin"><b>Portekiz</b></div>
+                <label class="anahtar" for="tcMutfak-portekiz-mutfagi"><input type="checkbox" id="tcMutfak-portekiz-mutfagi" name="mutfak[]" value="portekiz-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Portekiz Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/de.svg" alt=""></span>
+                <div class="as-metin"><b>Alman</b></div>
+                <label class="anahtar" for="tcMutfak-alman-mutfagi"><input type="checkbox" id="tcMutfak-alman-mutfagi" name="mutfak[]" value="alman-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Alman Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/at.svg" alt=""></span>
+                <div class="as-metin"><b>Avusturya</b></div>
+                <label class="anahtar" for="tcMutfak-avusturya-mutfagi"><input type="checkbox" id="tcMutfak-avusturya-mutfagi" name="mutfak[]" value="avusturya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Avusturya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/gb.svg" alt=""></span>
+                <div class="as-metin"><b>İngiliz</b></div>
+                <label class="anahtar" for="tcMutfak-ingiliz-mutfagi"><input type="checkbox" id="tcMutfak-ingiliz-mutfagi" name="mutfak[]" value="ingiliz-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">İngiliz Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ie.svg" alt=""></span>
+                <div class="as-metin"><b>İrlanda</b></div>
+                <label class="anahtar" for="tcMutfak-irlanda-mutfagi"><input type="checkbox" id="tcMutfak-irlanda-mutfagi" name="mutfak[]" value="irlanda-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">İrlanda Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-earth-europe"></i></span>
+                <div class="as-metin"><b>Balkan</b></div>
+                <label class="anahtar" for="tcMutfak-balkan-mutfagi"><input type="checkbox" id="tcMutfak-balkan-mutfagi" name="mutfak[]" value="balkan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Balkan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ru.svg" alt=""></span>
+                <div class="as-metin"><b>Rus</b></div>
+                <label class="anahtar" for="tcMutfak-rus-mutfagi"><input type="checkbox" id="tcMutfak-rus-mutfagi" name="mutfak[]" value="rus-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Rus Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ua.svg" alt=""></span>
+                <div class="as-metin"><b>Ukrayna</b></div>
+                <label class="anahtar" for="tcMutfak-ukrayna-mutfagi"><input type="checkbox" id="tcMutfak-ukrayna-mutfagi" name="mutfak[]" value="ukrayna-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Ukrayna Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ge.svg" alt=""></span>
+                <div class="as-metin"><b>Gürcü</b></div>
+                <label class="anahtar" for="tcMutfak-gurcu-mutfagi"><input type="checkbox" id="tcMutfak-gurcu-mutfagi" name="mutfak[]" value="gurcu-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Gürcü Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/az.svg" alt=""></span>
+                <div class="as-metin"><b>Azerbaycan</b></div>
+                <label class="anahtar" for="tcMutfak-azerbaycan-mutfagi"><input type="checkbox" id="tcMutfak-azerbaycan-mutfagi" name="mutfak[]" value="azerbaycan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Azerbaycan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/am.svg" alt=""></span>
+                <div class="as-metin"><b>Ermeni</b></div>
+                <label class="anahtar" for="tcMutfak-ermeni-mutfagi"><input type="checkbox" id="tcMutfak-ermeni-mutfagi" name="mutfak[]" value="ermeni-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Ermeni Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/kz.svg" alt=""></span>
+                <div class="as-metin"><b>Kazak</b></div>
+                <label class="anahtar" for="tcMutfak-kazak-mutfagi"><input type="checkbox" id="tcMutfak-kazak-mutfagi" name="mutfak[]" value="kazak-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Kazak Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/uz.svg" alt=""></span>
+                <div class="as-metin"><b>Özbek</b></div>
+                <label class="anahtar" for="tcMutfak-ozbek-mutfagi"><input type="checkbox" id="tcMutfak-ozbek-mutfagi" name="mutfak[]" value="ozbek-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Özbek Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ir.svg" alt=""></span>
+                <div class="as-metin"><b>İran</b></div>
+                <label class="anahtar" for="tcMutfak-iran-mutfagi"><input type="checkbox" id="tcMutfak-iran-mutfagi" name="mutfak[]" value="iran-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">İran Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/iq.svg" alt=""></span>
+                <div class="as-metin"><b>Irak</b></div>
+                <label class="anahtar" for="tcMutfak-irak-mutfagi"><input type="checkbox" id="tcMutfak-irak-mutfagi" name="mutfak[]" value="irak-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Irak Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/sy.svg" alt=""></span>
+                <div class="as-metin"><b>Suriye</b></div>
+                <label class="anahtar" for="tcMutfak-suriye-mutfagi"><input type="checkbox" id="tcMutfak-suriye-mutfagi" name="mutfak[]" value="suriye-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Suriye Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/jo.svg" alt=""></span>
+                <div class="as-metin"><b>Ürdün</b></div>
+                <label class="anahtar" for="tcMutfak-urdun-mutfagi"><input type="checkbox" id="tcMutfak-urdun-mutfagi" name="mutfak[]" value="urdun-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Ürdün Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/sa.svg" alt=""></span>
+                <div class="as-metin"><b>Suudi Arabistan</b></div>
+                <label class="anahtar" for="tcMutfak-suudi-arabistan-mutfagi"><input type="checkbox" id="tcMutfak-suudi-arabistan-mutfagi" name="mutfak[]" value="suudi-arabistan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Suudi Arabistan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/eg.svg" alt=""></span>
+                <div class="as-metin"><b>Mısır</b></div>
+                <label class="anahtar" for="tcMutfak-misir-mutfagi"><input type="checkbox" id="tcMutfak-misir-mutfagi" name="mutfak[]" value="misir-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Mısır Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ma.svg" alt=""></span>
+                <div class="as-metin"><b>Fas</b></div>
+                <label class="anahtar" for="tcMutfak-fas-mutfagi"><input type="checkbox" id="tcMutfak-fas-mutfagi" name="mutfak[]" value="fas-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Fas Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/tn.svg" alt=""></span>
+                <div class="as-metin"><b>Tunus</b></div>
+                <label class="anahtar" for="tcMutfak-tunus-mutfagi"><input type="checkbox" id="tcMutfak-tunus-mutfagi" name="mutfak[]" value="tunus-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Tunus Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/et.svg" alt=""></span>
+                <div class="as-metin"><b>Etiyopya</b></div>
+                <label class="anahtar" for="tcMutfak-etiyopya-mutfagi"><input type="checkbox" id="tcMutfak-etiyopya-mutfagi" name="mutfak[]" value="etiyopya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Etiyopya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/za.svg" alt=""></span>
+                <div class="as-metin"><b>Güney Afrika</b></div>
+                <label class="anahtar" for="tcMutfak-guney-afrika-mutfagi"><input type="checkbox" id="tcMutfak-guney-afrika-mutfagi" name="mutfak[]" value="guney-afrika-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Güney Afrika Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/pk.svg" alt=""></span>
+                <div class="as-metin"><b>Pakistan</b></div>
+                <label class="anahtar" for="tcMutfak-pakistan-mutfagi"><input type="checkbox" id="tcMutfak-pakistan-mutfagi" name="mutfak[]" value="pakistan-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Pakistan Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/th.svg" alt=""></span>
+                <div class="as-metin"><b>Tayland</b></div>
+                <label class="anahtar" for="tcMutfak-tayland-mutfagi"><input type="checkbox" id="tcMutfak-tayland-mutfagi" name="mutfak[]" value="tayland-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Tayland Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/vn.svg" alt=""></span>
+                <div class="as-metin"><b>Vietnam</b></div>
+                <label class="anahtar" for="tcMutfak-vietnam-mutfagi"><input type="checkbox" id="tcMutfak-vietnam-mutfagi" name="mutfak[]" value="vietnam-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Vietnam Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/my.svg" alt=""></span>
+                <div class="as-metin"><b>Malezya</b></div>
+                <label class="anahtar" for="tcMutfak-malezya-mutfagi"><input type="checkbox" id="tcMutfak-malezya-mutfagi" name="mutfak[]" value="malezya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Malezya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/id.svg" alt=""></span>
+                <div class="as-metin"><b>Endonezya</b></div>
+                <label class="anahtar" for="tcMutfak-endonezya-mutfagi"><input type="checkbox" id="tcMutfak-endonezya-mutfagi" name="mutfak[]" value="endonezya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Endonezya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ph.svg" alt=""></span>
+                <div class="as-metin"><b>Filipin</b></div>
+                <label class="anahtar" for="tcMutfak-filipin-mutfagi"><input type="checkbox" id="tcMutfak-filipin-mutfagi" name="mutfak[]" value="filipin-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Filipin Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ca.svg" alt=""></span>
+                <div class="as-metin"><b>Kanada</b></div>
+                <label class="anahtar" for="tcMutfak-kanada-mutfagi"><input type="checkbox" id="tcMutfak-kanada-mutfagi" name="mutfak[]" value="kanada-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Kanada Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/br.svg" alt=""></span>
+                <div class="as-metin"><b>Brezilya</b></div>
+                <label class="anahtar" for="tcMutfak-brezilya-mutfagi"><input type="checkbox" id="tcMutfak-brezilya-mutfagi" name="mutfak[]" value="brezilya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Brezilya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/ar.svg" alt=""></span>
+                <div class="as-metin"><b>Arjantin</b></div>
+                <label class="anahtar" for="tcMutfak-arjantin-mutfagi"><input type="checkbox" id="tcMutfak-arjantin-mutfagi" name="mutfak[]" value="arjantin-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Arjantin Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/pe.svg" alt=""></span>
+                <div class="as-metin"><b>Peru</b></div>
+                <label class="anahtar" for="tcMutfak-peru-mutfagi"><input type="checkbox" id="tcMutfak-peru-mutfagi" name="mutfak[]" value="peru-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Peru Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/co.svg" alt=""></span>
+                <div class="as-metin"><b>Kolombiya</b></div>
+                <label class="anahtar" for="tcMutfak-kolombiya-mutfagi"><input type="checkbox" id="tcMutfak-kolombiya-mutfagi" name="mutfak[]" value="kolombiya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Kolombiya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/cu.svg" alt=""></span>
+                <div class="as-metin"><b>Küba</b></div>
+                <label class="anahtar" for="tcMutfak-kuba-mutfagi"><input type="checkbox" id="tcMutfak-kuba-mutfagi" name="mutfak[]" value="kuba-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Küba Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/jm.svg" alt=""></span>
+                <div class="as-metin"><b>Jamaika</b></div>
+                <label class="anahtar" for="tcMutfak-jamaika-mutfagi"><input type="checkbox" id="tcMutfak-jamaika-mutfagi" name="mutfak[]" value="jamaika-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Jamaika Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/au.svg" alt=""></span>
+                <div class="as-metin"><b>Avustralya</b></div>
+                <label class="anahtar" for="tcMutfak-avustralya-mutfagi"><input type="checkbox" id="tcMutfak-avustralya-mutfagi" name="mutfak[]" value="avustralya-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Avustralya Mutfağı</span></label>
+              </div>
+                            <div class="ayar-satir">
+                <span class="as-ikon" aria-hidden="true"><img class="tercih-bayrak" src="{{kok}}assets/g/varliklar/flags/nz.svg" alt=""></span>
+                <div class="as-metin"><b>Yeni Zelanda</b></div>
+                <label class="anahtar" for="tcMutfak-yeni-zelanda-mutfagi"><input type="checkbox" id="tcMutfak-yeni-zelanda-mutfagi" name="mutfak[]" value="yeni-zelanda-mutfagi"><span class="anahtar-ray"></span><span class="sr-only">Yeni Zelanda Mutfağı</span></label>
+              </div>
+                          </div>
+          </details>
+
+          <div class="alan-izgara c2 tercih-hesabim-alanlar">
+            <div class="alan">
+              <label class="alan-etiket" for="tcSeviye">Seviye</label>
+              <select class="alan-secim" id="tcSeviye" name="seviye">
+                <option value="" selected="">Belirtmedim</option>
+                                <option value="cok_kolay">Çok kolay</option>
+                                <option value="kolay">Kolay</option>
+                                <option value="orta">Orta</option>
+                                <option value="zor">Zor</option>
+                                <option value="ustalik">Ustalık</option>
+                              </select>
+            </div>
+            <div class="alan">
+              <label class="alan-etiket" for="tcSure">Süre</label>
+              <select class="alan-secim" id="tcSure" name="sure_ust_dk">
+                                <option value="15">15 dk'ya kadar</option>
+                                <option value="30">30 dk'ya kadar</option>
+                                <option value="45">45 dk'ya kadar</option>
+                                <option value="60">60 dk'ya kadar</option>
+                                <option value="" selected="">Fark etmez</option>
+                              </select>
+            </div>
+          </div>
+          </div>
+          <p class="uyari-kutu tercih-hesabim-hata" role="alert" data-hata="" hidden=""><span data-hata-metin=""></span></p>
+          <div class="kart-alt">
+            <span class="not">Alerjen seçimin bu hesapta saklanır. </span>
+            <span class="kaydedildi" role="status"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Kaydedildi</span>
+            <button class="dugme birincil" type="submit"><i class="fa-solid fa-floppy-disk"></i> Tercihleri kaydet</button>
+          </div>
+        </form>
+</section>
 </div>
 
 <div class="fit-pane" data-pane="bildirim" id="hs-pane-bildirim" role="tabpanel" aria-labelledby="hs-tab-bildirim" tabindex="-1" hidden="">
@@ -756,7 +627,7 @@
             </div>
           </div>
 
-          <div class="alt-not"><i class="fa-regular fa-bell" aria-hidden="true"></i> <span>Gelen bildirimlerini görmek için <a href="{{kok}}bildirimler/">bildirim akışına git</a>. Rezervasyon hatırlatmalarının hangi günlere düştüğü <a href="{{kok}}etkinliklerim/">Etkinlik Takvimim</a> sekmesinden gelir.</span></div>
+          <div class="alt-not"><i class="fa-regular fa-bell" aria-hidden="true"></i> <span>Gelen bildirimlerini görmek için <a href="#">bildirim akışına git</a>. Rezervasyon hatırlatmalarının hangi günlere düştüğü <a href="#">Etkinlik Takvimim</a> sekmesinden gelir.</span></div>
 
           </div>
           <div class="kart-alt">
@@ -768,7 +639,7 @@
       
       <div class="fp-card okuma-kolonu">
       <div class="ozet-bas"><h3><i class="fa-regular fa-bell"></i> Bildirim kategorileri</h3>
-        <a class="fp-act" href="{{kok}}hesabim/">Kanal ayarları <i class="fa-solid fa-arrow-right"></i></a></div>
+        <a class="fp-act" href="#">Kanal ayarları <i class="fa-solid fa-arrow-right"></i></a></div>
       <p>Her kategori ayrı kapatılabilir; sıklığı da kanal ayarlarından belirlersin.</p>
       <div class="fp-toggle">
         <span class="txt"><b>Rezervasyon hatırlatması</b><small>Planladığın günlerde, seçtiğin saatte</small></span>
@@ -800,26 +671,27 @@
             </div>
           </div>
           <div class="kart-govde">
-          <div class="alan">
+          
+                    <div class="alan">
             <label class="alan-etiket" for="pwCur">Mevcut şifren <span class="zorunlu">*</span></label>
             <div class="alan-sifre">
-              <input class="alan-girdi" id="pwCur" type="password" autocomplete="current-password" placeholder="••••••••" required="">
-              <button class="alan-goz" type="button" data-eye="pwCur" aria-label="Mevcut şifreyi göster" aria-pressed="false"><i class="fa-regular fa-eye"></i></button>
+              <input class="alan-girdi" id="pwCur" name="pwCur" type="password" autocomplete="current-password" placeholder="••••••••" required="">
+              <button class="alan-goz" type="button" data-eye="pwCur" aria-label="Mevcut şifreyi göster" aria-pressed="false"><i class="fa-solid fa-eye"></i></button>
             </div>
           </div>
-          <div class="alan-izgara c2">
+                    <div class="alan-izgara c2">
             <div class="alan">
               <label class="alan-etiket" for="pwNew">Yeni şifre <span class="zorunlu">*</span></label>
               <div class="alan-sifre">
-                <input class="alan-girdi" id="pwNew" type="password" autocomplete="new-password" placeholder="En az 8 karakter" required="" aria-describedby="pwHelp">
-                <button class="alan-goz" type="button" data-eye="pwNew" aria-label="Yeni şifreyi göster" aria-pressed="false"><i class="fa-regular fa-eye"></i></button>
+                <input class="alan-girdi" id="pwNew" name="pwNew" type="password" autocomplete="new-password" placeholder="En az 8 karakter" required="" aria-describedby="pwHelp">
+                <button class="alan-goz" type="button" data-eye="pwNew" aria-label="Yeni şifreyi göster" aria-pressed="false"><i class="fa-solid fa-eye"></i></button>
               </div>
             </div>
             <div class="alan">
               <label class="alan-etiket" for="pwNew2">Yeni şifre (tekrar) <span class="zorunlu">*</span></label>
               <div class="alan-sifre">
-                <input class="alan-girdi" id="pwNew2" type="password" autocomplete="new-password" placeholder="Tekrar yaz" required="">
-                <button class="alan-goz" type="button" data-eye="pwNew2" aria-label="Yeni şifreyi tekrar alanını göster" aria-pressed="false"><i class="fa-regular fa-eye"></i></button>
+                <input class="alan-girdi" id="pwNew2" name="pwNew2" type="password" autocomplete="new-password" placeholder="Tekrar yaz" required="">
+                <button class="alan-goz" type="button" data-eye="pwNew2" aria-label="Yeni şifreyi tekrar alanını göster" aria-pressed="false"><i class="fa-solid fa-eye"></i></button>
               </div>
             </div>
           </div>
@@ -832,6 +704,7 @@
           </div>
         </form>
 
+        
         <form class="kart panel" data-savecard="2fa">
           <div class="kart-bas">
             <div>
@@ -841,17 +714,15 @@
           </div>
           <div class="kart-govde">
           <div class="ayar-liste">
-            
-            
-            
             <div class="ayar-satir">
-              <span class="as-ikon" aria-hidden="true"><i class="fa-regular fa-envelope"></i></span>
-              <div class="as-metin"><b>E-posta ile giriş</b><span>ornek@eposta.com — birincil giriş yöntemin.</span></div>
+              <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+              <div class="as-metin"><b>E-posta ile giriş</b><span>ornekuye@eposta.com — birincil giriş yöntemin.</span></div>
               <span class="as-acik"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Aktif</span>
             </div>
             
             
-          </div>
+            
+              </div>
           </div>
         </form>
 
@@ -866,7 +737,7 @@
           <div class="ayar-liste">
             <div class="ayar-satir">
               <span class="as-ikon" aria-hidden="true"><i class="fa-solid fa-mobile-screen"></i></span>
-              <div class="as-metin"><b>iPhone 14 — Dada Gourmet uygulaması</b><span>İstanbul · şu anda aktif — bu cihaz</span></div>
+              <div class="as-metin"><b>iPhone 14 — Safari</b><span>İstanbul · şu anda aktif — bu cihaz</span></div>
               <span class="as-acik"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Bu cihaz</span>
             </div>
             <div class="ayar-satir">
@@ -1012,7 +883,7 @@
         bir kısmı Dada Gourmet'ten dış sisteme <b>gider</b>. Aşağıdaki üç kutu hangisinin
         hangi yönde aktığını açıkça söyler.</p>
         <div class="sec-tools">
-          <a class="see-all" href="{{kok}}hesabim/">Amaç bazlı izinler <i class="fa-solid fa-arrow-right"></i></a>
+          <a class="see-all" href="#">Amaç bazlı izinler <i class="fa-solid fa-arrow-right"></i></a>
         </div>
       </div>
     </div>
@@ -1056,9 +927,9 @@
       <p><b>Bağlantılardan gelen veri bir yer bildirimi değildir ve konumunu kimseyle paylaşmaz.</b>
       Yaklaşık konum ve yol süresi cihazının tahminidir; kesin ölçüm değildir. Mekânın açık olduğu
     saatler, adresi ve rezervasyon şartları için mekânın kendi bilgisini esas al.
-      Ayrıntı: <a href="{{kok}}yasal__konum-verisi/">Konum Verisi Politikası</a> ·
-      Verinin amacı ve saklanması: <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> ·
-      Yasal metin: <a href="{{kok}}yasal__kvkk/">Aydınlatma Metni</a>.</p>
+      Ayrıntı: <a href="#">Konum Verisi Politikası</a> ·
+      Verinin amacı ve saklanması: <a href="#">Veri ve İzinlerim</a> ·
+      Yasal metin: <a href="#">Aydınlatma Metni</a>.</p>
     </div>
 
   </div>
@@ -1103,7 +974,7 @@
           <div class="ba-box">
             <h4><i class="fa-solid fa-plug" aria-hidden="true"></i> Bağlantı durumu</h4>
             <p class="v"><span data-role="durum-txt">Bağlı</span> </p>
-            <small data-role="durum-alt">iPhone 13 · iOS 18.3 · 4 Mart 2026'dan beri bağlı. Telefonunun takvimi buraya yazar; <a href="{{kok}}mekanlarim/">Ziyaret Günlüğü</a>'nde bu kaynak <b>Telefon</b> adıyla görünür.</small>
+            <small data-role="durum-alt">iPhone 13 · iOS 18.3 · 4 Mart 2026'dan beri bağlı. Telefonunun takvimi buraya yazar; <a href="#">Ziyaret Günlüğü</a>'nde bu kaynak <b>Telefon</b> adıyla görünür.</small>
           </div>
           <div class="ba-box">
             <h4><i class="fa-solid fa-rotate" aria-hidden="true"></i> Son senkronizasyon</h4>
@@ -1192,7 +1063,7 @@
             <h4><i class="fa-solid fa-link-slash" aria-hidden="true"></i> Bağlantıyı kesme</h4>
             <p>Kestiğinde tüm izinler aynı anda geri alınır ve okuma da yazma da durur.
             Dada Gourmet'te oluşmuş eski kayıtların silinmez; onları
-            <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> sayfasından silebilirsin.
+            <a href="#">Veri ve İzinlerim</a> sayfasından silebilirsin.
             Bağlantıyı istediğin an yeniden kurabilirsin.</p>
           </div>
           <button class="ba-cut" type="button" data-cut=""><i class="fa-solid fa-link-slash" aria-hidden="true"></i> <span data-role="cut-txt">Bağlantıyı kes</span></button>
@@ -1291,7 +1162,7 @@
             açacağına sen karar verirsin; kestiğinde tüm izinler aynı anda geri alınır.
             Google Takvim tarafındaki izni telefonunun sistem ayarlarından da geri alabilirsin —
             iki taraf birbirinden bağımsızdır. Dada Gourmet'teki eski kayıtların bağlantıdan bağımsızdır;
-            silmek istersen <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> sayfasından silersin.</p>
+            silmek istersen <a href="#">Veri ve İzinlerim</a> sayfasından silersin.</p>
           </div>
           <button class="ba-cut" type="button" data-cut=""><i class="fa-solid fa-link" aria-hidden="true"></i> <span data-role="cut-txt">Google Takvim'e bağlan</span></button>
         </div>
@@ -1310,7 +1181,7 @@
           <div class="ba-box">
             <h4><i class="fa-solid fa-plug" aria-hidden="true"></i> Bağlantı durumu</h4>
             <p class="v"><span data-role="durum-txt">Bağlı</span> </p>
-            <small data-role="durum-alt">Konum izni verildi · 22 Şubat 2026'dan beri açık. <a href="{{kok}}mekanlarim/">Ziyaret Günlüğü</a>'nde bu kaynak <b>Konum servisi</b> adıyla görünür.</small>
+            <small data-role="durum-alt">Konum izni verildi · 22 Şubat 2026'dan beri açık. <a href="#">Ziyaret Günlüğü</a>'nde bu kaynak <b>Konum servisi</b> adıyla görünür.</small>
           </div>
           <div class="ba-box">
             <h4><i class="fa-solid fa-rotate" aria-hidden="true"></i> Son senkronizasyon</h4>
@@ -1382,7 +1253,7 @@
             <h4><i class="fa-solid fa-link-slash" aria-hidden="true"></i> Bağlantıyı kesme</h4>
             <p>Kestiğinde konum servisinin dört izni birden geri alınır ve okuma durur; cihazının kendi
           kayıtlarına dokunulmaz. Dada Gourmet'te oluşmuş eski kayıtların da silinmez —
-            <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> sayfasından silebilirsin.
+            <a href="#">Veri ve İzinlerim</a> sayfasından silebilirsin.
             Konumunu zaten Apple Takvim üzerinden paylaşıyorsan bu bağlantıyı kesip yalnız takvim
           üzerinden de devam edebilirsin.</p>
           </div>
@@ -1403,7 +1274,7 @@
           <div class="ba-box">
             <h4><i class="fa-solid fa-plug" aria-hidden="true"></i> Bağlantı durumu</h4>
             <p class="v"><span data-role="durum-txt">Açık</span> </p>
-            <small data-role="durum-alt">Dış bir sisteme bağlanmaz — <b>bağlantı yok</b>. Takvim bağlantın olmasa da ziyaretini elle kaydedebilirsin. <a href="{{kok}}mekanlarim/">Ziyaret Günlüğü</a>'nde bu kaynak <b>Manuel giriş</b> adıyla görünür.</small>
+            <small data-role="durum-alt">Dış bir sisteme bağlanmaz — <b>bağlantı yok</b>. Takvim bağlantın olmasa da ziyaretini elle kaydedebilirsin. <a href="#">Ziyaret Günlüğü</a>'nde bu kaynak <b>Manuel giriş</b> adıyla görünür.</small>
           </div>
           <div class="ba-box">
             <h4><i class="fa-solid fa-rotate" aria-hidden="true"></i> Son senkronizasyon</h4>
@@ -1476,8 +1347,8 @@
             <p>Kesilecek bir <b>dış</b> bağlantı yok — manuel giriş Dada Gourmet'in kendi içindedir.
             Karşılığı, manuel girişi tamamen kapatmaktır: alanlar günlüğünden kalkar, yazdıkların
     durur. Kayıtları silmek istersen
-            <a href="{{kok}}hesabim/">Veri ve İzinlerim</a> sayfasından silebilir,
-            tek tek düzeltmek istersen <a href="{{kok}}mekanlarim/">Geçmişim</a>
+            <a href="#">Veri ve İzinlerim</a> sayfasından silebilir,
+            tek tek düzeltmek istersen <a href="#">Geçmişim</a>
             sayfasından düzenleyebilirsin.</p>
           </div>
           <button class="ba-cut" type="button" data-cut=""><i class="fa-solid fa-pen-slash" aria-hidden="true"></i> <span data-role="cut-txt">Manuel girişi kapat</span></button>
@@ -1531,20 +1402,20 @@
 
       <div class="fp-card">
         <div class="ozet-bas"><h3><i class="fa-solid fa-shoe-prints"></i> Senkronlanan veri nereye düşer</h3>
-          <a class="fp-act" href="{{kok}}mekanlarim/">Ziyaret Günlüğü <i class="fa-solid fa-arrow-right"></i></a></div>
+          <a class="fp-act" href="#">Ziyaret Günlüğü <i class="fa-solid fa-arrow-right"></i></a></div>
         <div class="fp-list">
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-shoe-prints"></i></span>
             <span class="ks-metin"><b>Ziyaret Günlüğü</b><small>Rezervasyon, etkinlik, ziyaret ve yaklaşık yol süresi gün gün burada listelenir</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}mekanlarim/">Aç</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Aç</a></span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-chart-line"></i></span>
             <span class="ks-metin"><b>Keşif Özetim</b><small>Haftalık keşif dengen ve gelişimin — kendi başlangıcınla kıyaslanır, başkasıyla değil</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}rozetlerim/">Aç</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Aç</a></span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-clock-rotate-left"></i></span>
             <span class="ks-metin"><b>Geçmişim</b><small>Kaydı düzeltmek ya da silmek istediğinde buradan tek tek düzenlersin</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}mekanlarim/">Aç</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Aç</a></span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-shield-halved"></i></span>
             <span class="ks-metin"><b>Veri ve İzinlerim</b><small>Amaç bazlı izinler, rehberinin gördükleri, saklama süresi ve veri silme</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}hesabim/">Aç</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Aç</a></span></div>
         </div>
       </div>
     </div>
@@ -1553,11 +1424,11 @@
       <i class="fa-solid fa-shield-halved"></i>
       <p><b>Bu sayfa yalnız cihaz ve uygulama bağlantılarını yönetir.</b>
       Verinin hangi <b>amaçla</b> tutulduğu, rehberinin ne gördüğü, saklama süresi ve
-      verini indirme/silme işlemleri <a href="{{kok}}hesabim/">Veri ve İzinlerim</a>
+      verini indirme/silme işlemleri <a href="#">Veri ve İzinlerim</a>
       sayfasındadır; iki sayfa aynı ilkeyi paylaşır: izinler isteğe bağlı, geri alınabilir ve
       açıklamalıdır. Bağlı Uygulamalar'daki hiçbir anahtar oradaki amaç izinlerini otomatik açmaz.
-      Hesabın ve paketinle ilgili işlemler için <a href="{{kok}}hesabim/">Hesabım</a>,
-      yasal metinler için <a href="{{kok}}yasal__kvkk/">KVKK Aydınlatma Metni</a>.</p>
+      Hesabın ve paketinle ilgili işlemler için <a href="#">Hesabım</a>,
+      yasal metinler için <a href="#">KVKK Aydınlatma Metni</a>.</p>
     </div>
 
   </div>
@@ -1608,10 +1479,10 @@
           </div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-pen"></i></span>
             <span class="ks-metin"><b>Kaydı düzelt</b><small>Yanlış girdiğin ziyaret ya da değerlendirme kaydını düzeltebilirsin</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}mekanlarim/">Geçmişe git</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Geçmişe git</a></span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-trash-can"></i></span>
             <span class="ks-metin"><b>Veriyi sil</b><small>Yalnız Dada Gourmet verisi ya da tüm hesap — ikisi ayrı seçenektir</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}hesabim/">Sil</a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Sil</a></span></div>
         </div>
       </div>
 
@@ -1626,7 +1497,7 @@
             <span class="ks-uc">Açık</span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-clipboard-list"></i></span>
             <span class="ks-metin"><b>İşlem kaydı</b><small>Verine kimin ne zaman eriştiği tutulur</small></span>
-            <span class="ks-uc"><a class="fp-act" href="{{kok}}hesabim/">Görüntüle <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></span></div>
+            <span class="ks-uc"><a class="fp-act" href="#">Görüntüle <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></span></div>
           <div class="kalem-satiri"><span class="ks-ikon"><i class="fa-solid fa-child"></i></span>
             <span class="ks-metin"><b>Yaş ve veli onayı</b><small>16 yaş altı kullanıcıda veli onayı istenir; alkol servisi yapan mekân önerileri kapalıdır</small></span>
             <span class="ks-uc">Uygulanıyor</span></div>
@@ -1655,7 +1526,7 @@
           <ul class="madde-liste">
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Ziyaret kayıtların, listelerin ve rozetlerin korunur; geri döndüğünde yerinde durur.</span></li>
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Bildirimler ve hatırlatmalar durur.</span></li>
-            <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span><b>Dada Gourmet Pro üyeliği otomatik durmaz.</b> Tahsilatın da durmasını istiyorsan önce <a href="{{kok}}odemelerim/">otomatik yenilemeyi kapat</a> (Ödemelerim › Abonelik).</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span><b>Dada Gourmet Pro üyeliği otomatik durmaz.</b> Tahsilatın da durmasını istiyorsan önce <a href="#">otomatik yenilemeyi kapat</a> (Ödemelerim › Abonelik).</span></li>
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Giriş yaptığın anda hesabın kendiliğinden aktifleşir.</span></li>
           </ul>
 
@@ -1702,7 +1573,7 @@
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>İlk 30 gün içinde giriş yaparsan silme iptal edilir ve hesabın geri gelir.</span></li>
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Aktif Dada Gourmet Pro üyeliğin ve rehber paketlerin silme talebiyle birlikte iptal edilir; kalan dönem için ücret iadesi yapılmaz.</span></li>
             <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Faturaların yasal saklama süresi boyunca muhasebe kaydında kalır (silinemez), fakat profiline bağlı kalmaz.</span></li>
-            <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Silmeden önce <a href="{{kok}}hesabim/">verilerinin bir kopyasını indirebilirsin</a>.</span></li>
+            <li><i class="fa-solid fa-circle" aria-hidden="true"></i> <span>Silmeden önce <a href="#">verilerinin bir kopyasını indirebilirsin</a>.</span></li>
           </ul>
 
           <form class="onay-kapisi" data-confirm="" data-confirm-phrase="HESABIMI SİL">
@@ -1731,7 +1602,7 @@
             </div>
           </form>
 
-          <div class="alt-not"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> <span>Kararsızsan silmek yerine <a href="#bildirim">bildirimleri kapatabilir</a>, <a href="#dondur">hesabını dondurabilir</a> ya da <a href="{{kok}}cozum-merkezi/">bize yazabilirsin</a>.</span></div>
+          <div class="alt-not"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> <span>Kararsızsan silmek yerine <a href="#bildirim">bildirimleri kapatabilir</a>, <a href="#dondur">hesabını dondurabilir</a> ya da <a href="#">bize yazabilirsin</a>.</span></div>
           </div>
         </div>
       </section>
@@ -1739,16 +1610,14 @@
 </div>
 </div>
 
-
-
-
+<!--@main-disi-->
 <div class="fb-overlay" id="fotoOverlay"></div>
-<div class="fb-modal" id="fotoModal" role="dialog" aria-modal="true" aria-labelledby="fotoModalTitle">
+<div class="fb-modal" id="fotoModal" data-avatar-url="" data-kapak-url="" role="dialog" aria-modal="true" aria-labelledby="fotoModalTitle">
   <div class="fb-panel" tabindex="-1">
     <div class="fb-head">
       <div>
         <h3 id="fotoModalTitle">Profil Fotoğrafı</h3>
-        <p id="fotoModalSub">JPG, PNG veya WebP · en az 200×200 px · en çok 5 MB. Kare kırpılır.</p>
+        <p id="fotoModalSub">JPG, PNG veya WebP · en az 400×400 px · en çok 5 MB. Kare kırpılır.</p>
       </div>
       <button class="fb-close" id="fotoClose" type="button" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
     </div>
@@ -1765,7 +1634,8 @@
 
       
       <div class="fy-stage" id="fyStage" hidden="">
-        <div class="fy-frame" id="fyFrame"><img id="fyImg" alt="Seçtiğin fotoğrafın önizlemesi"></div>
+        <div class="fy-frame" id="fyFrame" tabindex="0" role="group" aria-label="Fotoğrafı sürükleyerek veya ok tuşlarıyla konumlandır" aria-describedby="fyOlcekYardim"><img draggable="false" id="fyImg" alt="Seçtiğin fotoğrafın önizlemesi"></div>
+        <button class="btn btn-ghost fy-pick" id="fyDegistir" type="button"><i class="fa-solid fa-folder-open" aria-hidden="true"></i> Başka dosya seç</button>
         <dl class="hs-facts fy-facts">
           <div><dt>Dosya</dt><dd id="fyAd">—</dd></div>
           <div><dt>Boyut</dt><dd id="fyBoyut">—</dd></div>
@@ -1773,22 +1643,21 @@
           <div><dt>Çerçeve</dt><dd id="fyKirp">—</dd></div>
         </dl>
         <div class="fy-zoom">
-          <label class="fk-label" for="fyOlcek">Çerçeveye sığdır</label>
+          <label class="fk-label" for="fyOlcek">Yakınlaştır</label>
           <input class="fy-range" id="fyOlcek" type="range" min="100" max="220" value="100" step="1" aria-describedby="fyOlcekYardim">
-          <span class="fk-help" id="fyOlcekYardim"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Görseli büyütüp çerçevede kalan bölümü seçebilirsin.</span>
+          <span class="fk-help" id="fyOlcekYardim"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Fotoğrafı sürükle; tekerlek, kaydırıcı veya iki parmakla yakınlaştır. Çerçevede görünen alan kaydedilir.</span>
         </div>
       </div>
 
       <p class="hs-state" id="fyDurum" role="status"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> <span>Henüz dosya seçmedin.</span></p>
 
       <div class="pc-foot fy-foot">
-        <span class="note">Bu prototipte dosya sunucuya gönderilmez; değişiklik yalnız bu ekranda görünür ve sayfayı yenileyince geri döner.</span>
+        <span class="note">Uygula ile kaydedilir. Vazgeç mevcut fotoğrafını korur.</span>
         
-        <button class="btn btn-ghost fy-kaldir" type="button" id="fyKaldir"><i class="fa-solid fa-trash-can" aria-hidden="true"></i> <span id="fyKaldirEtiket">Fotoğrafı Kaldır</span></button>
+        <button class="btn btn-ghost fy-kaldir" type="button" id="fyKaldir" hidden=""><i class="fa-solid fa-trash-can" aria-hidden="true"></i> <span id="fyKaldirEtiket">Fotoğrafı Kaldır</span></button>
         <button class="btn btn-ghost" type="button" id="fyVazgec">Vazgeç</button>
         <button class="btn btn-primary" type="button" id="fyUygula" disabled=""><i class="fa-solid fa-check" aria-hidden="true"></i> Uygula</button>
       </div>
     </div>
   </div>
 </div>
-

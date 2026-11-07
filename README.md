@@ -33,6 +33,7 @@ Yöntem `dadadiet-prototip` ile aynıdır.
 Playwright kurulu bir projeyi `PW_KOK=<yol>/package.json` ile gösterin. Yalnız GET yapılır, User-Agent `DadaGourmetKanonBot/1.0`.
 
     node _src/araclar/donor-cek.mjs <cekim> _src/araclar/donor-liste.json
+    node _src/araclar/donor-uye.mjs <cekim> <yerel-gastro> <tohum-e-posta>   # girişli Hesabım render'ı, yerel 8971
     node _src/araclar/varlik-hazirla.mjs <cekim> <gastro>/public/kanon/markalar/gourmet.css
     node _src/araclar/zincir-uret.mjs <cekim>/dom
     node _src/araclar/kabuk-uret.mjs <cekim>/dom

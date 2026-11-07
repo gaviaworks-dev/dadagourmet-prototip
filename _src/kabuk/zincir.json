@@ -1078,6 +1078,136 @@
   "govdeSinif": "has-dark-hero",
   "heroTur": "anasayfa"
  },
+ "hesabim": {
+  "css": [
+   "kabuk/kabuk-kimlik.css",
+   "kabuk/zil-sayaci.css",
+   "kabuk/baslik-zemin.css",
+   "kabuk/kart-standart.css",
+   "kabuk/baslik-revize.css",
+   "kabuk/banner-standart.css",
+   "kabuk/magaza-rozeti.css",
+   "kabuk/altbilgi-marka.css",
+   "kabuk/ust-serit-inert.css",
+   "kabuk/gorus-ek.css",
+   "kabuk/basari-bildirimi.css",
+   "kabuk/cekmece-alt-menu.css",
+   "f6/tarif-bildirim.css",
+   "gastro/tercih/ortak.css",
+   "kanon/gomulu/s-87b1c5be9aa3.css",
+   "kanon/tokenlar.css",
+   "kanon/markalar/gourmet.css",
+   "kanon/bilesenler.css",
+   "gastro/hesap-eposta.css",
+   "f4/uye-avatar.css",
+   "varliklar/reference/shared/dm-kabuk.css",
+   "kanon/alt-cubuk.css",
+   "kanon/hero.css",
+   "varliklar/reference/shared/dm-hero.css",
+   "varliklar/reference/shared/dm-pagi.css",
+   "varliklar/reference/shared/dm-profil-ritim.css",
+   "varliklar/reference/shared/dm-p3.css",
+   "alan/mega-serit.css",
+   "revize/tur7/p-pencere.css"
+  ],
+  "js": [
+   {
+    "y": "kabuk/avatar-yedek.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/yer-tutucu.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/depo-kapisi.js",
+    "modul": false
+   },
+   {
+    "y": "f4/uye-ayarlar-erken.js",
+    "modul": false
+   },
+   {
+    "y": "f4/uye-avatar.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/yol-koprusu.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/dada-kabuk.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/basari-bildirimi.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/gorus-girisleri.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/cekmece-alt-menu.js",
+    "modul": false
+   },
+   {
+    "y": "gastro/gorsel-hazirla.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/gorus-gonder.js",
+    "modul": false
+   },
+   {
+    "y": "f6/telefon-maskesi.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/px-kaydirma.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/baslik-zemin.js",
+    "modul": false
+   },
+   {
+    "y": "kabuk/zil-sayaci.js",
+    "modul": false
+   },
+   {
+    "y": "f4/uye-ayarlar.js",
+    "modul": false
+   },
+   {
+    "y": "f4/uye-ayarlar-tercihler.js",
+    "modul": false
+   },
+   {
+    "y": "gastro/sayi-kisaltma.js",
+    "modul": false
+   },
+   {
+    "y": "f7/dil-menusu.js",
+    "modul": false
+   },
+   {
+    "y": "alan/mega-serit.js",
+    "modul": false
+   },
+   {
+    "y": "varliklar/reference/shared/dm-gorus.js",
+    "modul": false
+   },
+   {
+    "y": "varliklar/reference/shared/dm-kabuk.js",
+    "modul": false
+   }
+  ],
+  "baslikZemin": "acik",
+  "govdeSinif": "is-auth",
+  "heroTur": "profil"
+ },
  "rota": {
   "css": [
    "varliklar/fontawesome/css/all.min.css"

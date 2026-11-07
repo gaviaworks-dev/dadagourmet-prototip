@@ -86,26 +86,41 @@ const rezervasyon = ref.overlay + '\n' + ref.modal.replace(/http:\/\/127\.0\.0\.
 const takvim = `<script type="application/json" id="mdCalendarData">{}</script>`;
 yaz('mekan/mikla/index', { baslik: 'Mikla', aktif: 'mekanlar', zincir: 'hakkimizda', gourmet: true, css: ['mekan-detay.css', 'shared/scroll-affordance.css', 'mekan-detay-uyarlama.css', 'mekan-karti-uyarlama.css', 'gourmet-sapma'], js: ['assets/vendor/maplibre/maplibre-gl.js', 'assets/js/harita.js', 'assets/o/assets/gourmet-public/js/shared/scroll-affordance.js', 'assets/js/sayfa/rez-takvim.js', 'assets/o/assets/gourmet-public/js/mekan-detay.js'], govdeSinif: 'pg-mekan-detay', donor: 'https://dadagourmet.com/mekan/mikla + Backend Projects/dadagourmet/docs/referans-mekan-detay/sayfa-dom.html (K2)' }, detay + '\n<!--@main-disi-->\n' + katman + '\n' + rezervasyon + '\n' + takvim);
 
-// --- Hesabım: Gastro sekme kümesi; Gourmet donör ekranı. 2FA arayüzü yok (K4) ---
-p = await ac(dom('op-kesif'));
-const kesif = await p.evaluate(() => { const m = document.querySelector('main'); return { nav: m.querySelector('nav.sekmeler').outerHTML, gov: m.querySelector('.modul-govde').innerHTML }; });
+// --- Hesabım: yerel Gastro 6700538df4 demo üye render'ı, 8 sekme. Marka içeriği olan beş pane (Bildirim, Dil, Bağlı, Veri, Dondurma) Gourmet donöründen; 2FA yok (K4) ---
 p = await ac(dom('op-hesabim'));
-yaz('hesabim/ayarlar/index', { baslik: 'Hesap Ayarları', duzen: 'uye', zincir: 'giris', css: ['gourmet-ekran.css', 'gourmet-sapma'], js: ['assets/js/sayfa/sekmeler.js'], donor: 'https://gaviaworks-dev.github.io/DadaMentor/Gourmet/go-hesabim.html?auth=1' }, await p.evaluate(({ kesif }) => { const m = document.querySelector('main'); m.querySelectorAll('#tfaOverlay,#tfaModal').forEach((e) => e.remove());
-  m.querySelectorAll('a[href]').forEach((a) => { const h = a.getAttribute('href'); if (/\.html/.test(h)) a.setAttribute('href', '{{kok}}' + h.replace(/\?.*$/, '').replace(/^go-|\.html$/g, '').replace('anasayfa', '').replace(/^(.+)$/, '$1/').replace(/\/+$/, '/')); });
-  // Güvenlik: iki adımlı satırlar ve bağlı olmayan sosyal sağlayıcılar kalkar
-  const g = m.querySelector('#guvenlik'); [...g.querySelectorAll('.ayar-satir')].forEach((s) => { if (/İki adımlı|Kurtarma kod|Google hesabı|Apple hesabı|Facebook hesabı/.test(s.textContent)) s.remove(); });
-  metin(g, /İki Adımlı Doğrulama ve Giriş Yöntemleri/, 'Giriş Yöntemleri'); metin(g, /Hesabına giriş yollarını ve ek doğrulama katmanını yönet\./, 'Hesabına giriş yollarını yönet.'); metin(g, /Şifreni değiştir, iki adımlı doğrulamayı yönet, açık oturumlarını gör\./, 'Şifreni değiştir, açık oturumlarını gör.'); metin(m, /şifre değişikliği ve iki adımlı doğrulama işlemleri/g, 'şifre değişikliği işlemleri');
-  // Sekme kümesi: Gastro sırası (Profil, tercih, Bildirim, Güvenlik, Dil, Bağlı, Veri, Dondurma). "Mutfak tercihlerim" yuvası Keşif Tercihlerim
-  const nav = m.querySelector('nav.sekmeler'); const bs = [...nav.querySelectorAll('.sekme')]; const yeni = bs[1].cloneNode(true); yeni.classList.remove('aktif'); yeni.id = 'hs-tab-kesif'; yeni.dataset.tab = 'kesif'; yeni.setAttribute('aria-controls', 'hs-pane-kesif'); yeni.setAttribute('aria-selected', 'false'); yeni.innerHTML = '<i class="fa-solid fa-compass" aria-hidden="true"></i> Keşif Tercihlerim'; bs[0].after(yeni);
-  m.querySelector('#hs-pane-profil').insertAdjacentHTML('afterend', `<div id="hs-pane-kesif" class="fit-pane" hidden><div class="alt-sekme">${kesif.nav}</div>${kesif.gov}</div>`);
-  metin(m, /DadaGourmet/g, 'Dada Gourmet'); metin(m, /demo@dadagourmet\.test/g, 'ornek@eposta.com'); metin(m, /\bDemo\b/g, 'Örnek Üye');
-  const ornek = { Elif: 'Örnek', 'Şahin': 'Üye', demo: 'ornekuye', 'demo@dadagourmet.test': 'ornek@eposta.com' };
-  m.querySelectorAll('input[value]').forEach((i) => { const v = i.getAttribute('value'); if (ornek[v]) i.setAttribute('value', ornek[v]); });
-  m.querySelectorAll('input[type="tel"]').forEach((i) => i.setAttribute('value', ''));
-  m.querySelectorAll('textarea').forEach((t) => { t.textContent = ''; });
-  metin(m, /\/uye\/demo/g, '/uye/ornekuye'); metin(m, /\bdemo\b/g, 'ornekuye');
-  m.querySelector('.kimlik-govde h1')?.insertAdjacentHTML('afterend', '<span class="ornek-etiket">prototip örneği</span>');
-  return m.innerHTML.replace(/\$\{[^}]*\}/g, ''); }, { kesif }));
+const oh = await p.evaluate(() => { const m = document.querySelector('main'); const al = (id) => { const e = m.querySelector(id); e.querySelectorAll('a[href]').forEach((a) => { const h = a.getAttribute('href'); if (/\.html/.test(h)) a.setAttribute('href', '#'); }); return e.innerHTML; }; return { bildirim: al('#hs-pane-bildirim'), bagli: al('#hs-pane-bagli'), dil: al('#hs-pane-dil'), veri: al('#hs-pane-veri'), dondur: al('#hs-pane-dondur') }; });
+p = await ac(dom('gl-hesabim'));
+const hesap = await p.evaluate(({ oh }) => { kok(document.body); const m = document.querySelector('main'); const $ = (s, r = m) => r.querySelector(s), $$ = (s, r = m) => [...r.querySelectorAll(s)];
+  const sil = (e) => e.parentNode?.removeChild(e);
+  ['bildirim', 'bagli', 'dil', 'veri', 'dondur'].forEach((a) => { $('#hs-pane-' + a).innerHTML = oh[a]; });
+  $$('link,style').forEach(sil);
+  const kp = $('.kimlik-bant .kapak'); kp.removeAttribute('style'); kp.classList.remove('is-bos');
+  $$('a[href*="sefler/"]').forEach((a) => a.setAttribute('href', '#'));
+  // Kimlik: tohum kişi depoya girmez
+  const k = $('.kimlik'); $$('.kimlik-avatar,.kimlik-avatar *', k).forEach((e) => { if (e.children.length === 0 && e.textContent.trim().length === 1) e.textContent = 'Ö'; });
+  $('h1', k).childNodes.forEach((n) => { if (n.nodeType === 3 && n.textContent.trim()) n.textContent = 'Örnek Üye '; }); $$('h1 .rozet', k).forEach(sil);
+  $('h1', k).insertAdjacentHTML('afterend', '<span class="ornek-etiket">prototip örneği</span>');
+  metin(m, /^\s*S\s*$/, 'Ö'); metin(k, /Rozet \d+/, 'Rozet 0'); metin(m, /dadagastro\.test/g, 'eposta.com'); metin(m, /^\s*\d+ \/ 160\s*$/, '0 / 160');
+  $$('.alan').forEach((a) => { if (/Uzmanlık alanım/.test(a.textContent)) sil(a); });
+  const g = $('.kimlik-giris', k); if (g) g.textContent = 'Profilin, keşif ve bildirim tercihlerin, güvenliğin burada; hesabını dondurma ve silme de. Paketin Paketlerim\'de, faturaların Ödemelerim\'de.';
+  $$('input').forEach((i) => { const v = i.getAttribute('value') ?? ''; if (/selin|Selin|Aydın/.test(v)) i.setAttribute('value', { ad: 'Örnek', soyad: 'Üye' }[i.name] ?? (/@/.test(v) ? 'ornek@eposta.com' : 'ornekuye')); });
+  $$('textarea').forEach((t) => { t.textContent = ''; t.removeAttribute('value'); });
+  // Keşif tercihlerim: Gastro'nun "Mutfak tercihlerim" yuvası ve DOM'u. Malzeme alanı mekân keşfinde karşılıksız, çıkar
+  const tb = $('nav.sekmeler [data-tab="tercihler"]'); [...tb.childNodes].forEach((n) => { if (n.nodeType === 3 && n.textContent.trim()) n.textContent = ' Keşif tercihlerim'; });
+  const tp = $('#hs-pane-tercihler'); $$('fieldset,details,.ayar-grup,.tercih-grup,.tercih-bolum', tp).forEach((e) => { if (/Sevmediklerin|Sihirbazda malzeme/.test(e.textContent) && !/Beslenme şeklin/.test(e.textContent)) sil(e); });
+  $$('a,button', tp).forEach((e) => { if (/sihirbaz/i.test(e.textContent)) sil(e); });
+  // Güvenlik: bağlı olmayan sosyal sağlayıcı görünmez; uygulama olmadığı için cihaz adı değişir
+  $$('#guvenlik .ayar-satir').forEach((s) => { if (/Google hesabı|Facebook hesabı|Apple hesabı/.test(s.textContent)) sil(s); });
+  const degis = [[/DadaGastro uygulaması/g, 'Safari'], [/selinaydin@dadagastro\.test/g, 'ornek@eposta.com'], [/\/sefler\/selinaydin/g, '/uye/ornekuye'], [/selinaydin/g, 'ornekuye'], [/Selin Aydın/g, 'Örnek Üye'], [/şifre değişikliği ve iki adımlı doğrulama işlemleri/g, 'şifre değişikliği işlemleri'],
+    [/Adın ve fotoğrafın yayımladığın tariflerde, yorumlarında ve herkese açık şef profilinde görünür/g, 'Adın ve fotoğrafın yorumlarında ve herkese açık profilinde görünür'], [/Herkese açık şef profilinin adresi/g, 'Herkese açık profilinin adresi'], [/\bşef profilinde\b/g, 'profilinde'],
+    [/Mutfak geçmişimi/g, 'Keşif geçmişimi'], [/mutfak geçmişinin/g, 'keşif geçmişinin'], [/Denediğin tarifler, yazdığın yorumlar ve oluş[^.]*/g, 'Ziyaret ettiğin mekânlar, yazdığın yorumlar ve listelerin'], [/Tarif ve menü verinin/g, 'Mekân ve liste verinin'],
+    [/Tarif listelerini/g, 'Mekân listelerini'], [/tarif listeleri, arama ve Ne Pişirsem/g, 'mekân listeleri, arama ve Mekân Bul'], [/tarif listeleri/g, 'mekân listeleri'], [/içeren tarifleri gizleriz/g, 'uymayan mekânları sona alırız'], [/tarifleri bana göre/g, 'mekânları bana göre'], [/Alerjen seçimin Dada Gastro Health ile ortaktır/g, 'Alerjen seçimin bu hesapta saklanır'], [/Mutfak tercihlerim/g, 'Keşif tercihlerim'], [/yayındaki tariflerin/g, 'paylaştığın listelerin'],
+    [/DadaGastro/g, 'Dada Gourmet'], [/Dada Gastro/g, 'Dada Gourmet'], [/DadaGourmet/g, 'Dada Gourmet'], [/demo@dadagourmet\.test/g, 'ornek@eposta.com']];
+  degis.forEach(([a, b]) => metin(m, a, b));
+  $$('[title],[placeholder],[aria-label],[data-eposta]').forEach((e) => { ['title', 'placeholder', 'aria-label', 'data-eposta'].forEach((a) => { const v = e.getAttribute(a); if (v && /selin|Gastro/i.test(v)) e.setAttribute(a, v.replace(/selinaydin@dadagastro\.test/g, 'ornek@eposta.com').replace(/selinaydin/g, 'ornekuye').replace(/Dada ?Gastro/g, 'Dada Gourmet')); }); });
+  const foto = ['#fotoOverlay', '#fotoModal'].map((s) => document.querySelector(s)?.outerHTML ?? '').join('\n');
+  return { gov: m.innerHTML, foto }; }, { oh });
+yaz('hesabim/ayarlar/index', { baslik: 'Hesap Ayarları', duzen: 'uye', zincir: 'hesabim', css: ['gourmet-sapma'], js: ['assets/js/sayfa/sekmeler.js'], donor: 'yerel Gastro 6700538df4 /hesabim/ayarlar (demo tohum); Bildirim, Dil, Bağlı, Veri, Dondurma: go-hesabim.html?auth=1' }, hesap.gov.replace(/"\/varliklar\/flags\//g, '"{{kok}}assets/g/varliklar/flags/').replace(/\/varliklar\/_dis\/images\.unsplash\.com\/photo-1466637574441-749b8f19452f\.avif/g, 'https://dadagourmet.com/assets/gourmet-public/img/about-dining.avif') + '\n<!--@main-disi-->\n' + hesap.foto);
 
 // --- Gurme Panelim: K3, ayrı alan, 6 sekme ---
 p = await ac(dom('op-mekanlarim'));

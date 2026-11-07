@@ -33,7 +33,6 @@
 .dg-pin.kare{border-radius:4px}.dg-pin.vurgulu{width:22px;height:22px;z-index:3}
 /* Gurme Panelim, Puan Durumu yapısı */
 .puan-yapi{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:16px}
-.alt-sekme{max-width:1176px;margin:0 auto;padding:16px 16px 0;overflow-x:auto}
 /* Dada Route katman paneli */
 .rota-harita{position:absolute;inset:0}
 .yg-katman{margin:18px 0}.yg-katman-liste{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
@@ -45,3 +44,6 @@
 .mke-birincil{white-space:nowrap;font-size:12.5px;padding:9px 6px}
 /* Gourmet katmanları Gastro başlığının altında kalıyordu: rezervasyon ve ışık kutusu başlığın üstüne alınır */
 .rsv-overlay{z-index:1400}.rsv-modal{z-index:1401}.lightbox{z-index:1402}
+/* Hesabım kapağı: Gastro tohum görseli yerine canlı Gourmet görseli */
+.kimlik-bant .kapak{background:#1d1321 url("../o/assets/gourmet-public/img/about-dining.avif") center/cover no-repeat}
+.kimlik-bant .kimlik-avatar:not(:empty){display:grid;place-items:center;background:var(--marka,#742982);color:#fff;font-size:34px;font-weight:700}

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr" data-kok="../../" class="sg-js" data-kabuk-kimlik="yazildi" data-baslik-zemin="koyu">
+<html lang="tr" data-kok="../../" class="sg-js" data-kabuk-kimlik="yazildi" data-baslik-zemin="acik">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -21,15 +21,13 @@
 <link rel="stylesheet" href="../../assets/g/kabuk/basari-bildirimi.css">
 <link rel="stylesheet" href="../../assets/g/kabuk/cekmece-alt-menu.css">
 <link rel="stylesheet" href="../../assets/g/f6/tarif-bildirim.css">
-<link rel="stylesheet" href="../../assets/g/kabuk/cerez-bandi.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/fontawesome/css/all.min.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/build/assets/tokens-n1Tp8NEY.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/build/assets/portal-DQfW7by7.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/build/assets/kart-fMfp465y.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/build/assets/parallax-S2t5vFDm.css">
+<link rel="stylesheet" href="../../assets/g/gastro/tercih/ortak.css">
+<link rel="stylesheet" href="../../assets/g/kanon/gomulu/s-87b1c5be9aa3.css">
 <link rel="stylesheet" href="../../assets/g/kanon/tokenlar.css">
 <link rel="stylesheet" href="../../assets/g/kanon/markalar/gourmet.css">
 <link rel="stylesheet" href="../../assets/g/kanon/bilesenler.css">
+<link rel="stylesheet" href="../../assets/g/gastro/hesap-eposta.css">
+<link rel="stylesheet" href="../../assets/g/f4/uye-avatar.css">
 <link rel="stylesheet" href="../../assets/g/varliklar/reference/shared/dm-kabuk.css">
 <link rel="stylesheet" href="../../assets/g/kanon/alt-cubuk.css">
 <link rel="stylesheet" href="../../assets/g/kanon/hero.css">
@@ -37,17 +35,16 @@
 <link rel="stylesheet" href="../../assets/g/varliklar/reference/shared/dm-pagi.css">
 <link rel="stylesheet" href="../../assets/g/varliklar/reference/shared/dm-profil-ritim.css">
 <link rel="stylesheet" href="../../assets/g/varliklar/reference/shared/dm-p3.css">
-<link rel="stylesheet" href="../../assets/g/f5/kimlik-auth.css">
-<link rel="stylesheet" href="../../assets/g/gastro/altbilgi-perde.css">
 <link rel="stylesheet" href="../../assets/g/alan/mega-serit.css">
-<link rel="stylesheet" href="../../assets/g/varliklar/reference/shared/bottom-clearance.css">
-<link rel="stylesheet" href="../../assets/o/assets/gourmet-public/css/gourmet-ekran.css">
+<link rel="stylesheet" href="../../assets/g/revize/tur7/p-pencere.css">
 <link rel="stylesheet" href="../../assets/css/gourmet-sapma.css">
 <link rel="stylesheet" href="../../assets/css/prototip.css">
 <script src="../../assets/js/prototip.js"></script>
 <script defer src="../../assets/g/kabuk/avatar-yedek.js"></script>
 <script defer src="../../assets/g/kabuk/yer-tutucu.js"></script>
 <script defer src="../../assets/g/kabuk/depo-kapisi.js"></script>
+<script defer src="../../assets/g/f4/uye-ayarlar-erken.js"></script>
+<script defer src="../../assets/g/f4/uye-avatar.js"></script>
 <script defer src="../../assets/g/kabuk/yol-koprusu.js"></script>
 <script defer src="../../assets/g/kabuk/dada-kabuk.js"></script>
 <script defer src="../../assets/g/kabuk/basari-bildirimi.js"></script>
@@ -58,18 +55,16 @@
 <script defer src="../../assets/g/f6/telefon-maskesi.js"></script>
 <script defer src="../../assets/g/kabuk/px-kaydirma.js"></script>
 <script defer src="../../assets/g/kabuk/baslik-zemin.js"></script>
+<script defer src="../../assets/g/kabuk/zil-sayaci.js"></script>
+<script defer src="../../assets/g/f4/uye-ayarlar.js"></script>
+<script defer src="../../assets/g/f4/uye-ayarlar-tercihler.js"></script>
 <script defer src="../../assets/g/gastro/sayi-kisaltma.js"></script>
-<script type="module" src="../../assets/g/varliklar/build/assets/app-Dsop9IcY.js"></script>
-<script type="module" src="../../assets/g/varliklar/build/assets/portal-Co4op6F_.js"></script>
-<script type="module" src="../../assets/g/varliklar/build/assets/parallax-DWpYIxig.js"></script>
 <script defer src="../../assets/g/f7/dil-menusu.js"></script>
 <script defer src="../../assets/g/alan/mega-serit.js"></script>
-<script defer src="../../assets/g/varliklar/reference/shared/bottom-clearance.js"></script>
-<script defer src="../../assets/g/gastro/altbilgi-perde.js"></script>
-<script defer src="../../assets/g/varliklar/reference/shared/dm-kabuk.js"></script>
 <script defer src="../../assets/g/varliklar/reference/shared/dm-gorus.js"></script>
+<script defer src="../../assets/g/varliklar/reference/shared/dm-kabuk.js"></script>
 </head>
-<body data-brand="gourmet" data-fit-hero-kind="auth" class="has-dark-hero is-auth" data-oturum="1">
+<body data-brand="gourmet" data-fit-hero-kind="profil" class="is-auth is-auth" data-oturum="1">
 <div class="topbar ust-bant">
   <div class="wrap kap">
     <div class="tb-left"><a href="../../mekanlar/"><i class="fa-solid fa-location-dot" style="color:var(--marka)"></i> 203 mekân</a></div>
@@ -186,7 +181,7 @@
       <span class="kapak-muhur"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i> Dada Gourmet · kişisel alanın</span>
     </div>
     <div class="kimlik">
-      <span class="kimlik-avatar" aria-hidden="true"></span>
+      <span class="kimlik-avatar" aria-hidden="true">Ö</span>
       <div class="kimlik-govde">
         <h1>Örnek Üye <span class="rozet dolu"><i class="fa-solid fa-crown" aria-hidden="true"></i> Ücretsiz</span></h1>
         <span class="kimlik-kullanici"><span class="fp-uad">ornek@eposta.com</span></span>
