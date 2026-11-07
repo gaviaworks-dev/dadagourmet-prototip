@@ -34,6 +34,16 @@ Kısaltma: G = dadagastro.com canlı render, O = dadagourmet.com canlı render, 
 | Hukuki örnek | `/yasal/kvkk` | O gövde, G zinciri | Yer tutuculara görünür etiket | K5 |
 | Ekran haritası | `/ekranlar` | Yok, derleyici çıktısı | Yeni | Onay turu için liste |
 
+## Altbilgi perdesi
+
+Gastro kanonu: 641 px ve üstünde altbilgi `position:fixed`, `#pageMain` alt boşluğu altbilgi boyuna eşit; içerik kaydıkça altından açılır. Tam sayfa görüntüde bu boşluk boş görünür, altbilgi görünmez. Altbilgi pencereden uzunsa `altbilgi-akista` ile akışa döner; 640 ve altı zaten akıştadır.
+
+Üye zincirinde `portal` ve `altbilgi-perde` yüklenmediği için 7 üye sayfasında alt boşluk 0 kalıyor, altbilgi hiç açılmıyordu. Davranış `assets/js/prototip.js` ve `prototip.css` ile tamamlandı.
+
+## Lead kararları (7 Kas)
+
+Hesabım 8 sekme ve Keşif tercihlerim kalır. Kayıt Gastro alan setinde kalır. Bilgi Hatası Bildir tetiği eklenmez (A4). Mekân Öner örneği kalır. Görünen metinde yazım her yerde "Mekân"; derleyici tek noktada düzeltir, bağ ve sınıf adlarına dokunmaz.
+
 ## K2 ölçümü: sekme şeridi ve kapak boyu
 
 Canlı render, `getBoundingClientRect` ve `position:sticky` taraması, 7 Kas.

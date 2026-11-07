@@ -85,13 +85,18 @@ if (!alan) {
 if (!alan) fs.writeFileSync(path.join(SRC, 'sayfa-listesi.json'), JSON.stringify(uretilen.sort((a, b) => a.yol.localeCompare(b.yol, 'tr')), null, 1));
 // Bu turda yapılmamış ekrana giden iç bağlar 404 açmaz; `data-yakinda` ile görünür uyarı verir.
 const varOlan = new Set([...uretilen.map((u) => u.yol), 'ekranlar']);
+// Yazım: görünen metinde her yerde "Mekân". Bağ, sınıf, kimlik ve betik içeriğine dokunmaz.
+const mekan = (t) => t.replace(/(^|[^\p{L}\p{N}_-])([Mm])ekan(?![\p{N}_-])/gu, '$1$2ekân');
+const yazimDuzelt = (h) => h.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->)/).map((p, i) => (i % 2 ? p : p
+  .replace(/>([^<]+)</g, (m, t) => `>${mekan(t)}<`)
+  .replace(/\b(placeholder|aria-label|title|alt|data-lg-title|data-lg-desc|data-def-desc|data-def-title|data-sosyal-onay-uyari|data-alan)="([^"]*)"/g, (m, a, v) => `${a}="${mekan(v)}"`))).join('');
 const uretimDosyalari = [...uretilen.map((u) => u.yol), 'ekranlar'].map((y) => path.join(KOK, y, 'index.html'));
 for (const f of uretimDosyalari) {
   const s = fs.readFileSync(f, 'utf8').replace(/href="((?:\.\.\/)*|\.\/)([a-z0-9][^"#?]*?)\/?((?:[?#][^"]*)?)"/g, (m, on, y, ek) => {
     if (y.startsWith('assets/') || y === 'dada-route/?durak' || /\.[a-z0-9]+$/i.test(y) || varOlan.has(y)) return m;
     return `href="#" data-yakinda="${y}"`;
   });
-  fs.writeFileSync(f, s);
+  fs.writeFileSync(f, yazimDuzelt(s));
 }
 console.log(uretilen.length + ' sayfa üretildi');
 if (hatalar.length) { console.error('HATALAR:\n' + hatalar.join('\n')); process.exitCode = 1; }

@@ -21,6 +21,8 @@ yaz('index', { yol: '', baslik: 'Lezzetin rotasını keşfet', zincir: 'hakkimiz
   const sira = ['Yerel Lezzet Noktası', 'Tarihi', 'Geleneksel', 'Taş Konak', 'Doğa İçinde', 'Butik', 'Bahçeli', 'Şef Restoranı', 'Modern', 'Manzaralı', 'Deniz Kenarı', 'Teraslı', 'Lüks', 'Sanat ve Kültür', 'Dağ / Yayla'];
   const yer = (k) => { const i = sira.findIndex((s) => k.textContent.includes(s)); return i < 0 ? 99 : i; };
   [...t.children].sort((a, b) => yer(a) - yer(b)).forEach((k) => t.appendChild(k));
+  // K6 ve K8: Esnaf çipi kalkar; Kahvaltı mutfak seçeneği 0 sonuçlu, sayaçlı kullanım amacına gider
+  m.querySelectorAll('.gm-facet').forEach((a) => { if (/Esnaf/.test(a.textContent)) a.parentNode.removeChild(a); else if (/Kahvaltı/.test(a.textContent)) a.setAttribute('href', '{{kok}}mekanlar/?vesile=kahvalti'); });
   // W1.3a: vitrinde önce Türkiye'deki etkinlikler
   if (trKart.length) m.querySelector('#evTrack').innerHTML = trKart.join('');
   return m.innerHTML; }, { trKart }));
